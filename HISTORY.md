@@ -450,6 +450,30 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-11-28 to 2026-11-30 (phone session)
+
+Health at the end: `events.json` 621 events, max id 2189; notes-lint and bilingual-lint clean; self-test 92/92;
+`check_docs.py` clean; duplicate scan 3 known findings.
+
+- **Events added (all from organisers' own posts or pages):** Novato Holiday Crafts Faire (2180 Fri Dec 4, 6-9 PM;
+  2181 Sat Dec 5, 10 AM-4 PM; Margaret Todd Senior Center; free assumed; novato.gov blocks automated access); American
+  Red Cross Adult & Pediatric CPR, AED & First Aid (2183, Tue Dec 29, 9 AM-12 PM, Margaret Todd Senior Center,
+  Grown-Ups Only!, 14+, cost "Paid · register" until the price is known); Chanukah Celebration at Strawberry Village
+  (2184, Tue Dec 8, 4-6 PM, hosted by Jewish Tiburon); Night Lights at Piper Park (2185, Fri Dec 11, 5-8 PM, Larkspur
+  Recreation); Santa Saturdays at Bon Air (2186-2188, Sat Dec 5, 12, 19, 12-3 PM; Dec 5 carries the St. Vincent de Paul
+  comfort-kit donation ask); Latkes & Lights at Bon Air (2189, Wed Dec 9, 5:30 PM, from @bonaircenter's graphic;
+  bonair.com/event-list still shows the 2025 date).
+- **Already in the app, nothing changed:** Bouncy Ball New Year (923), the Civic Center Narnia movie (1726), Milkweed's
+  Music with Megan Dec 5/19 (covered by 1353's 1st and 3rd Saturdays).
+- **Skipped by Alexandra:** Ebb & Flow Collective Sunday Community Dips (Sausalito, 7 AM, adults; beach unknown);
+  Pronzini Trees & Greens at Bon Air (a tree lot, not an event).
+- **Rule (2026-11-26):** always use Pacific time, never UTC (CLAUDE.md cloud standing instructions).
+- **Instagram:** the Sun Nov 29, 5 PM week-ahead post (Metricool 443737031) **did not publish**: Metricool returned
+  "You have reached your Metricool account limit." Slides and caption were sent to Alexandra to post by hand. Giving
+  Tuesday (Dec 1, 9 AM, 439872036) and the four later December posts still showed as pending on Nov 29.
+- **Sponsors:** Alexandra asked on Nov 28 why the Metta and Phoenix cards were not showing; the desktop launched both
+  the same day (section below).
+
 ## 2026-11-28 (desktop): The Phoenix and Metta Featured cards launched
 
 - Alexandra: "launch everything for the Phoenix and Metta, now live. We will start billing as of 12/1."
