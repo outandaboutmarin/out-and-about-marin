@@ -19437,6 +19437,35 @@
       "location_group": "Mill Valley",
       "county": "",
       "internal_notes": "Added 2026-11-30 (Pacific) from Strawberry Village's own Instagram post (@strawberryvillagemv), sent by Alexandra. Hosted by @jewishtiburon."
+    },
+    {
+      "id": 2185,
+      "organization": "Larkspur Recreation",
+      "venue": "Piper Park",
+      "event_name": "Night Lights at Piper Park",
+      "event_name_es": "Noche de luces en Piper Park",
+      "type": "Community Event",
+      "day": "Friday",
+      "time": "5:00 PM – 8:00 PM",
+      "time_of_day": "Evening",
+      "town": "Larkspur",
+      "address": "250 Doherty Dr, Larkspur, CA 94939",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2026-12-11",
+      "expires": "2026-12-11",
+      "status": "Active",
+      "featured": false,
+      "description": "A festive evening with Larkspur Recreation: holiday lights, hot cocoa, free train rides, fun activities and community cheer. Sponsored by the Larkspur Community Foundation.",
+      "description_es": "Una noche festiva con Larkspur Recreation: luces navideñas, chocolate caliente, paseos gratis en tren, actividades divertidas y ambiente comunitario. Patrocinada por la Larkspur Community Foundation.",
+      "registration": "Not required",
+      "website": "https://www.instagram.com/cityoflarkspur/",
+      "location_group": "Larkspur/Greenbrae/Kentfield",
+      "county": "",
+      "internal_notes": "Added 2026-11-30 (Pacific) from the City of Larkspur's own Instagram post (@cityoflarkspur), sent by Alexandra. Post names only 'Piper Park'; address is the park's standard one. Free entry assumed (post says train rides are free)."
     }
   ]
 }
