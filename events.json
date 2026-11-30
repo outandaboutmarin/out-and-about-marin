@@ -19408,6 +19408,35 @@
       "location_group": "Novato",
       "county": "",
       "internal_notes": "Added 2026-11-30 (Pacific) from a @novatofun Instagram post Alexandra sent; typed Grown-Ups Only! per Alexandra. Price not stated on the post and novato.gov blocks automated access, so cost left as 'Paid · register'."
+    },
+    {
+      "id": 2184,
+      "organization": "Jewish Tiburon",
+      "venue": "Strawberry Village",
+      "event_name": "Chanukah Celebration at Strawberry Village",
+      "event_name_es": "Celebración de Janucá en Strawberry Village",
+      "type": "Community Event",
+      "day": "Tuesday",
+      "time": "4:00 PM – 6:00 PM",
+      "time_of_day": "Afternoon",
+      "town": "Mill Valley",
+      "address": "800 Redwood Hwy, Mill Valley, CA 94941",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2026-12-08",
+      "expires": "2026-12-08",
+      "status": "Active",
+      "featured": false,
+      "description": "Marin's annual Chanukah celebration, hosted by Jewish Tiburon: Chanukah crafts, live music, a giant menorah lighting, a hot latke bar and a children's fun zone.",
+      "description_es": "La celebración anual de Janucá de Marin, organizada por Jewish Tiburon: manualidades de Janucá, música en vivo, encendido de una menorá gigante, una barra de latkes calientes y una zona de diversión para niños.",
+      "registration": "Not required",
+      "website": "https://www.instagram.com/strawberryvillagemv/",
+      "location_group": "Mill Valley",
+      "county": "",
+      "internal_notes": "Added 2026-11-30 (Pacific) from Strawberry Village's own Instagram post (@strawberryvillagemv), sent by Alexandra. Hosted by @jewishtiburon."
     }
   ]
 }
