@@ -19378,6 +19378,36 @@
       "cost": "$35 drop-in · first class free; memberships & discounted packages available",
       "notes": "First class free for new students (pre and postnatal classes), then $35 drop-in. Memberships and discounted packages available.",
       "internal_notes": "Added 2026-11-28 at Alexandra's request (Fri 9:15 AM Prenatal, on mettayogastudio.com/mama, read 2026-11-28); copied from the Tuesday Prenatal Yoga record 2176. Metta Mama is a Featured Partner (card live 11/28/2026, billing from 12/01/2026). Weekly sweep source #54 re-checks times, days, locations and adds/removals. Sponsor link rule: website = /mama."
+    },
+    {
+      "id": 2183,
+      "organization": "City of Novato Parks & Recreation",
+      "venue": "Margaret Todd Senior Center",
+      "event_name": "American Red Cross Adult & Pediatric CPR, AED & First Aid",
+      "event_name_es": "RCP, DEA y primeros auxilios para adultos y niños de la Cruz Roja Americana",
+      "type": "Grown-Ups Only!",
+      "day": "Tuesday",
+      "time": "9:00 AM – 12:00 PM",
+      "time_of_day": "Morning",
+      "town": "Novato",
+      "address": "1560 Hill Rd, Novato, CA 94947",
+      "ages": "14+",
+      "cost": "Paid · register",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Active",
+      "cadence": "One-off",
+      "event_date": "2026-12-29",
+      "expires": "2026-12-29",
+      "status": "Active",
+      "featured": false,
+      "description": "A hands-on American Red Cross class in CPR, AED use and first aid for both adults and children, with practice on adult and infant mannequins. Useful for parents, grandparents and babysitters.",
+      "description_es": "Una clase práctica de la Cruz Roja Americana sobre RCP, uso del DEA y primeros auxilios para adultos y niños, con práctica en maniquíes de adulto y de bebé. Útil para padres, abuelos y niñeras.",
+      "registration": "Required: register at novato.gov/regforfun",
+      "website": "https://novato.gov/regforfun",
+      "notes": "Registration required.",
+      "location_group": "Novato",
+      "county": "",
+      "internal_notes": "Added 2026-11-30 (Pacific) from a @novatofun Instagram post Alexandra sent; typed Grown-Ups Only! per Alexandra. Price not stated on the post and novato.gov blocks automated access, so cost left as 'Paid · register'."
     }
   ]
 }
