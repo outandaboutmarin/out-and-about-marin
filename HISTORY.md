@@ -450,6 +450,15 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-01 (desktop): weekly sweep, Dec 2 - Jan 4 (built, awaiting review)
+
+- Phone sync first: nothing pending in the phone inbox; only the daily update and the Home Depot title change (435) since Nov 30.
+- All 54 sources attested (`check_docs.py --attestation`: complete). Raw feeds wherever they exist (MCFL, both LibCals, BelTib, Strawberry, JCC, Marin Humane, Ronnie's, Reuse Alliance, Luma, Mill Valley and San Anselmo iCal); browsers for the Mart, Village, Klub, Marin Magazine, Kitsch (images), Glofox (week by week via the date picker) and both Sausalito list views (headless read them in full, not stripped); real Chrome for Barnes & Noble (every day cell, Nov 29 - Feb 6: no events) and the Klub/Kitsch Instagram.
+- Not read in full: #1 (the Dec 4-6 Marin Mommies roundup is not published yet; Nov 27-29 read), #9 (Cloudflare), #42 (no December Learning Bus PDF yet).
+- Workbook `daily_sweep_2026-12-01_review.xlsx`: 12 candidates (South Novato Ingrid Dec 23/30, Inverness Library 40th, Ross Winterfest, Nick's Cove Santa (Marin Mommies only), Call of the Sea Science Saturday, Slide Ranch Paper Making, Flora & Henri petting zoo at the Mart, four Lark Theater holiday screenings), 11 questions (BelTib Friday Toddler Storytime absent from the calendar, Novato Chess Club for Kids absent all window, FIT4MOM 2053 + new Playgroup/Hauke Park, Kitsch placeholders, Klub Bluey times, Metta comparison, JCC MusicBabies winter, the Lark as a source, two Holiday Happenings items, borderline candidates), 12 record fixes (holiday-break 'No session listed' alerts found by the MCFL reverse check, and a duplicate JymBabies alert).
+- Venue check removed one would-be candidate: Goodie's Dec 12 holiday wreath is the 2nd-Saturday session of record 208.
+- Dec 24/25/31 and Jan 1 gaps were not turned into fixes: the app's holiday banner already covers those dates.
+
 ## 2026-11-30 (desktop): Belvedere Tiburon Library December newsletter
 
 - Alexandra sent the library's December 2026 Kids Room newsletter (libraryaware.com) and said "Add all": Nutcracker Puppet Show (2195, Thu Dec 10, 4 PM), Holiday Cookie Decorating Crafternoon (2196, Tue Dec 15, 3:30 PM; weekly Crafternoon 39 skips that day), Pokémon Club (2197, Wed Dec 9, 3:30-4:30 PM), THE HANGOUT! Dec 2, 9, 16 (2198-2200, 2-4 PM), Mandarin Storytime Dec 30 (2201). Friday Toddler Storytime (5) back to Active (the Nov 26 sweep had paused it). Open: the Hangout and the Afterschool Lounge (1734, 1913, 1918) share Wednesday afternoons; the newsletter lists only the Hangout; recheck the library calendar next sweep.
