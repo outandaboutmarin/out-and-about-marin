@@ -450,6 +450,10 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-11-30 (desktop): Belvedere Tiburon Library December newsletter
+
+- Alexandra sent the library's December 2026 Kids Room newsletter (libraryaware.com) and said "Add all": Nutcracker Puppet Show (2195, Thu Dec 10, 4 PM), Holiday Cookie Decorating Crafternoon (2196, Tue Dec 15, 3:30 PM; weekly Crafternoon 39 skips that day), Pokémon Club (2197, Wed Dec 9, 3:30-4:30 PM), THE HANGOUT! Dec 2, 9, 16 (2198-2200, 2-4 PM), Mandarin Storytime Dec 30 (2201). Friday Toddler Storytime (5) back to Active (the Nov 26 sweep had paused it). Open: the Hangout and the Afterschool Lounge (1734, 1913, 1918) share Wednesday afternoons; the newsletter lists only the Hangout; recheck the library calendar next sweep.
+
 ## 2026-11-28 to 2026-11-30 (phone session)
 
 Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingual-lint clean; self-test 92/92;
