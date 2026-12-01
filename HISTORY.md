@@ -452,7 +452,7 @@ which made the fix easy to trust.
 
 ## 2026-11-28 to 2026-11-30 (phone session)
 
-Health at the end: `events.json` 621 events, max id 2189; notes-lint and bilingual-lint clean; self-test 92/92;
+Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingual-lint clean; self-test 92/92;
 `check_docs.py` clean; duplicate scan 3 known findings.
 
 - **Events added (all from organisers' own posts or pages):** Novato Holiday Crafts Faire (2180 Fri Dec 4, 6-9 PM;
@@ -463,6 +463,15 @@ Health at the end: `events.json` 621 events, max id 2189; notes-lint and bilingu
   Recreation); Santa Saturdays at Bon Air (2186-2188, Sat Dec 5, 12, 19, 12-3 PM; Dec 5 carries the St. Vincent de Paul
   comfort-kit donation ask); Latkes & Lights at Bon Air (2189, Wed Dec 9, 5:30 PM, from @bonaircenter's graphic;
   bonair.com/event-list still shows the 2025 date).
+- **The Social Klub (sponsor, source #46), Nov 30:** Alexandra sent the Klub's December Instagram post and asked why
+  none of it was in the app. Added as partner listings: Meet Bluey (2190, Fri Dec 11, 10 AM; Bluey also at 12:30 and
+  3 PM; $30 open play), Gingerbread Decorating with Babaloo Bakes (2191 1:30 PM, 2192 3 PM, Fri Dec 18, $42 incl. open
+  play; **times from the website**, the Instagram post said 2:30 and 3 PM; Alexandra chose the website), hiccapop Play
+  Lab (2193, Mon Dec 14, 3-5 PM, free) and Free Play Day (2194, Tue Dec 22, 9/10/11 AM, free, bookings open Dec 20).
+  The last two were on Instagram only, not the Klub's website. Santa's mailbox was already on Resources -> Holiday
+  Happenings (Nov 26 sweep). Bluey and the gingerbread class were on the website on Nov 30 but no listing had been made
+  in the Nov 26 sweep: why is for the desktop to check in that workbook (phone inbox), along with adding the Klub's
+  Instagram to source #46.
 - **Already in the app, nothing changed:** Bouncy Ball New Year (923), the Civic Center Narnia movie (1726), Milkweed's
   Music with Megan Dec 5/19 (covered by 1353's 1st and 3rd Saturdays).
 - **Skipped by Alexandra:** Ebb & Flow Collective Sunday Community Dips (Sausalito, 7 AM, adults; beach unknown);
