@@ -491,9 +491,8 @@ Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingu
   retitled "Kids Craft Workshop @ Home Depot"; added Free Pet Photos with Santa at The Dapper Dog (2202, Sat Dec 5,
   10 AM-2 PM, Mill Valley). **Holiday weekend #1 carousel (Dec 4-6) drafted and approved**: 5 slides (cover, Fri, Sat,
   Sun, end; one slide per day, as the Halloween weekend post), cover "Holiday weekend #1 in Marin / Tinsel, trees and
-  tons to do.", silver star, holiday-light garland; 38 events. Staged in `ig/holiday_weekend_dec4/` with caption, first
-  comment, event ids and builder. Not scheduled. Three holiday events the desktop sweep added afterwards (2203, 2204,
-  2208) are not on the slides yet.
+  tons to do.", silver star, holiday-light garland; 41 events (2203, 2204 and 2208 from the desktop's sweep added at Alexandra's request). Staged in
+  `ig/holiday_weekend_dec4/` with caption, first comment, event ids and builder. Not scheduled.
 - **Already in the app, nothing changed:** Bouncy Ball New Year (923), the Civic Center Narnia movie (1726), Milkweed's
   Music with Megan Dec 5/19 (covered by 1353's 1st and 3rd Saturdays).
 - **Skipped by Alexandra:** Ebb & Flow Collective Sunday Community Dips (Sausalito, 7 AM, adults; beach unknown);
