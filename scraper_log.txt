@@ -1,9 +1,9 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-01
-Time: 03:19:05
+Time: 09:20:24
 
-Total events in events.json: 617
-Active events: 550
+Total events in events.json: 629
+Active events: 563
 Temp. closed: 0
 
 Events by type:
@@ -12,8 +12,8 @@ Events by type:
   Festival: 30
   Fitness: 25
   Grown-Ups Only!: 57
-  Kids Programs: 110
-  Library: 148
+  Kids Programs: 120
+  Library: 150
   Music and Movies: 72
 
 Events by town:
@@ -43,17 +43,16 @@ Events by town:
   San Anselmo: 16
   San Geronimo: 2
   San Rafael: 85
-  Sausalito: 24
+  Sausalito: 29
   St. Helena: 25
   Telluride: 29
-  Tiburon: 45
+  Tiburon: 52
   Tomales: 1
   Virtual: 4
   Yountville: 7
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
-  🔔 PAGE CHANGED: Mill Valley Public Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
