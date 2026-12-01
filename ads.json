@@ -507,12 +507,36 @@
             "en": "Sat",
             "es": "Sáb"
           },
+          "time": "9:00 AM",
+          "name": {
+            "en": "Prenatal Yoga",
+            "es": "Yoga prenatal"
+          },
+          "place": "San Rafael"
+        },
+        {
+          "days": {
+            "en": "Sat",
+            "es": "Sáb"
+          },
           "time": "10:30 AM",
           "name": {
             "en": "Yoga for Mom & Tots",
             "es": "Yoga para mamá y pequeños"
           },
           "place": "San Rafael"
+        },
+        {
+          "days": {
+            "en": "Sun",
+            "es": "Dom"
+          },
+          "time": "1:00 PM",
+          "name": {
+            "en": "Prenatal Yoga",
+            "es": "Yoga prenatal"
+          },
+          "place": "Cloudbreak"
         }
       ],
       "about": {
@@ -589,7 +613,7 @@
       "website": "https://www.mettayogastudio.com/mama",
       "website_label": "website",
       "instagram": "mettamamamarin",
-      "internal_notes": "Posted 2026-11-27 at Alexandra's go ('I approve of the Featured Partner Carousel, please commit'); live 2026-12-01 to 2027-02-28 (3-month Featured Partner; billing from 12/01/2026). Built from mockup v11 (OAA Sponsorship and Partners/Metta). Tile: bold navy outline 4px, blue #6E97A8 at 26% tint, 60% glow (new per-ad fields). Free first class offer from mettayogastudio.com/google-ads-intro-offer-metta-mama-free-class. Weekly classes are partner events 2168-2179; kids series 2167. Sweep source #54. 2026-11-28: card rebuilt to match mockup v11 exactly (Alexandra): order About, Weekly classes table, Contact, Where (two locations), Offer (with the $59 intro line), Details pills; uses the new optional fields order, hours_style 'table', locations, tag_style 'pill'. 2026-11-28: $59 intro-offer line removed from the offer box (Alexandra). 2026-11-28: offer wording 'reserve your spot on the schedule' (not all classes are in San Rafael); Fri 9:15 AM Prenatal Yoga added (Alexandra; on mettayogastudio.com/mama).",
+      "internal_notes": "Posted 2026-11-27 at Alexandra's go ('I approve of the Featured Partner Carousel, please commit'); live 2026-12-01 to 2027-02-28 (3-month Featured Partner; billing from 12/01/2026). Built from mockup v11 (OAA Sponsorship and Partners/Metta). Tile: bold navy outline 4px, blue #6E97A8 at 26% tint, 60% glow (new per-ad fields). Free first class offer from mettayogastudio.com/google-ads-intro-offer-metta-mama-free-class. Weekly classes are partner events 2168-2179; kids series 2167. Sweep source #54. 2026-11-28: card rebuilt to match mockup v11 exactly (Alexandra): order About, Weekly classes table, Contact, Where (two locations), Offer (with the $59 intro line), Details pills; uses the new optional fields order, hours_style 'table', locations, tag_style 'pill'. 2026-11-28: $59 intro-offer line removed from the offer box (Alexandra). 2026-11-28: offer wording 'reserve your spot on the schedule' (not all classes are in San Rafael); Fri 9:15 AM Prenatal Yoga added (Alexandra; on mettayogastudio.com/mama). 2026-12-01: Sat 9:00 AM Prenatal (San Rafael) and Sun 1:00 PM Prenatal (Cloudbreak) added (Dec 1 sweep, Alexandra; records 2212, 2213).",
       "order": [
         "about",
         "hours",
