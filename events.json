@@ -2829,7 +2829,7 @@
       "id": 435,
       "organization": "The Home Depot",
       "venue": "The Home Depot — San Rafael",
-      "event_name": "Kids Workshop",
+      "event_name": "Kids Craft Workshop at The Home Depot",
       "type": "Kids Programs",
       "day": "Saturday",
       "time": "9:00 AM – 12:00 PM",
@@ -2852,8 +2852,9 @@
       "website": "https://www.homedepot.com/c/kids-workshop",
       "notes": "First Saturday of each month, 9 a.m.–noon. Free; supplies are limited, so registration is recommended to reserve a kit: homedepot.com/workshops. San Rafael store #657. An extra workshop is also held November 21, 2026. 2026 themes (project varies monthly): Feb 7 Penguin Mailbox; Mar 7 Leprechaun Trap; Apr 4 Farm Planter; May 2 Keepsake Box; Jun 6 Goalie Game; Jul 4 Go Kart; Aug 1 Rocket Game; Sep 5 School Bus Organizer; Oct 3 Witch Candy Box; Nov 7 Dump Truck; Dec 5 Holiday Train; Jan 2 2027 Claw Machine Bank.",
       "location_group": "San Rafael",
-      "event_name_es": "Taller para Niños de Home Depot",
-      "description_es": "Taller práctico y gratuito de bricolaje para niños de 5 a 12 años. Cada niño construye un proyecto de madera para llevar a casa, con todas las herramientas y materiales incluidos, y recibe un delantal, un pin de logro y un certificado. Cada mes hay un proyecto diferente (por ejemplo, Goalie Game en junio, Go Kart en julio). Se realiza el primer sábado de cada mes; pueden llegar en cualquier momento de 9 a. m. a mediodía, hasta agotar existencias. Un padre o tutor debe ayudar al niño. Se recomienda registrarse para reservar un kit."
+      "event_name_es": "Taller de manualidades para niños en The Home Depot",
+      "description_es": "Taller práctico y gratuito de bricolaje para niños de 5 a 12 años. Cada niño construye un proyecto de madera para llevar a casa, con todas las herramientas y materiales incluidos, y recibe un delantal, un pin de logro y un certificado. Cada mes hay un proyecto diferente (por ejemplo, Goalie Game en junio, Go Kart en julio). Se realiza el primer sábado de cada mes; pueden llegar en cualquier momento de 9 a. m. a mediodía, hasta agotar existencias. Un padre o tutor debe ayudar al niño. Se recomienda registrarse para reservar un kit.",
+      "internal_notes": "Title changed 2026-12-01 at Alexandra's request (was 'Kids Workshop')."
     },
     {
       "id": 436,
