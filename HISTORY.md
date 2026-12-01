@@ -487,6 +487,13 @@ Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingu
   in the Nov 26 sweep: why is for the desktop to check in that workbook (phone inbox), along with adding the Klub's
   Instagram to source #46.
 - **Desktop check, 2026-11-30:** the Nov 26 sweep workbook (`daily_sweep_2026-11-26_review.xlsx`, Attestation Log row 46) read thesocialklub.com/events-and-activities in headless Chromium and recorded "none new: dated items are past (E is for Etiquette Nov 17, ceramics Nov 19, Hiccapop Play Lab Nov 23)"; Questions row 14 also says "No new dated Klub events are posted". So Bluey and the gingerbread class were not on the page the sweep saw. Either the Klub posted them after Nov 26 or the headless read stopped short of them; there is no way to tell now. Fix: source #46 now also reads @the.social.klub on Instagram every sweep, and the events page is read in a real browser and scrolled to the bottom.
+- **Dec 1 (phone):** Muir Beach Holiday Arts Fair Sunday hours set to 10 AM-4 PM (2008, from the fair's flyer); 435
+  retitled "Kids Craft Workshop @ Home Depot"; added Free Pet Photos with Santa at The Dapper Dog (2202, Sat Dec 5,
+  10 AM-2 PM, Mill Valley). **Holiday weekend #1 carousel (Dec 4-6) drafted and approved**: 5 slides (cover, Fri, Sat,
+  Sun, end; one slide per day, as the Halloween weekend post), cover "Holiday weekend #1 in Marin / Tinsel, trees and
+  tons to do.", silver star, holiday-light garland; 38 events. Staged in `ig/holiday_weekend_dec4/` with caption, first
+  comment, event ids and builder. Not scheduled. Three holiday events the desktop sweep added afterwards (2203, 2204,
+  2208) are not on the slides yet.
 - **Already in the app, nothing changed:** Bouncy Ball New Year (923), the Civic Center Narnia movie (1726), Milkweed's
   Music with Megan Dec 5/19 (covered by 1353's 1st and 3rd Saturdays).
 - **Skipped by Alexandra:** Ebb & Flow Collective Sunday Community Dips (Sausalito, 7 AM, adults; beach unknown);

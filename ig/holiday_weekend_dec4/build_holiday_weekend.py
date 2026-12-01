@@ -1,0 +1,132 @@
+import html
+NAVY="#0E1C40"; GOLD="#D4B26A"; RED="#B0413E"; PINE="#3E6B57"
+FRI=[("10:30–11 AM","Chanukah Storytime","Larkspur"),
+("4–7 PM","Lark Creek Winter Wonderland","Larkspur"),
+("4–7 PM","Sleepy Hollow Holiday Market","San Anselmo"),
+("4–8 PM","Dance Palace Craft Fair","Point Reyes"),
+("5–8:30 PM","Chanukah Shabbat & Candles","San Rafael"),
+("6–9 PM","Novato Holiday Crafts Faire","Novato")]
+SAT1=[("8:30 AM","Breakfast with Santa","Sausalito"),
+("10 AM–12 PM","Santa at the Crafts Faire","Novato"),
+("10 AM–12 PM","Little Hands, Big Wreaths","Novato"),
+("10 AM–1 PM","Photos with Santa at the Mart","Larkspur"),
+("10 AM–2 PM","Pet Photos with Santa","Mill Valley"),
+("10 AM–4 PM","Holiday Craft Fair","Mill Valley"),
+("10 AM–4 PM","Dance Palace Craft Fair","Point Reyes"),
+("10 AM–4 PM","Novato Holiday Crafts Faire","Novato"),
+("10 AM–5 PM","Muir Beach Holiday Arts Fair","Muir Beach"),
+("11 AM–6 PM","Holiday Magic on Magnolia","Larkspur")]
+SAT2=[("11:30–3:30 PM","Rocking Holiday Art Show","Mill Valley"),
+("12–3 PM","Santa Saturdays at Bon Air","Greenbrae"),
+("1–4 PM","Santa Selfies & Hot Cocoa","Fairfax"),
+("1–6 PM","Holiday of Lights","San Rafael"),
+("1:30–3 PM","Gingerbread Decorating","Tiburon"),
+("2–5 PM","Tiburon Holiday Festival","Tiburon"),
+("4–7:30 PM","Novato Tree Lighting","Novato"),
+("5 PM","San Anselmo Tree Lighting","San Anselmo"),
+("5–7 PM","Winter Lights Lanterns","San Rafael")]
+SUN1=[("9–10:30 AM","Sensory Santa at The Village","Corte Madera"),
+("10 AM–4 PM","Dance Palace Craft Fair","Point Reyes"),
+("10 AM–4 PM","Muir Beach Holiday Arts Fair","Muir Beach"),
+("11 AM–2 PM","Gingerbread House Party","Mill Valley"),
+("11 AM–2 PM","Festival of Lights","San Rafael"),
+("11 AM–2 PM","Santa at West End Nursery","San Rafael"),
+("11 AM–4 PM","Marin, Local for the Holidays","Ross")]
+SUN2=[("11 AM–6 PM","Holiday Magic on Magnolia","Larkspur"),
+("1–4:30 PM","Winterfest","Mill Valley"),
+("3–5 PM","San Anselmo Chanukah Festival","San Anselmo"),
+("5 PM","Chanukah Celebration of Light","Mill Valley"),
+("5 PM","Grand Menorah Lighting","Novato"),
+("5–6:30 PM","Menorah Lighting & Gelt Drop","San Rafael")]
+def flake(x,y,s,c,o=1,w=2):
+    arms="".join(f'<g transform="rotate({a})"><line x1="0" y1="0" x2="0" y2="-{s}"/><line x1="0" y1="-{s*.55}" x2="-{s*.22}" y2="-{s*.75}"/><line x1="0" y1="-{s*.55}" x2="{s*.22}" y2="-{s*.75}"/></g>' for a in range(0,360,60))
+    return f'<g transform="translate({x},{y})" stroke="{c}" stroke-width="{w}" stroke-linecap="round" fill="none" opacity="{o}">{arms}</g>'
+def garland(width,dark):
+    # string of lights along the top
+    pts=[]; n=13
+    path=f'<path d="M -10 18 Q {width*0.25} 70 {width*0.5} 30 T {width+10} 22" stroke="{ "#5A6A8C" if dark else "#9AA6BF"}" stroke-width="2.5" fill="none"/>'
+    cols=[GOLD,RED,PINE,GOLD,"#7FA6C9"]
+    bulbs=""
+    import math
+    for i in range(n):
+        t=(i+0.5)/n; x=t*width
+        # approximate the curve y
+        if t<0.5: y=18+ (1-(2*t-1)**2)*40 if False else 18+52*math.sin(math.pi*t*2)*0.9
+        else: y=30+ -8*math.sin(math.pi*(t-0.5)*2)
+        c=cols[i%len(cols)]
+        bulbs+=f'<g transform="translate({x:.0f},{y+6:.0f}) rotate({(i%3-1)*12})"><rect x="-5" y="-6" width="10" height="8" rx="2" fill="#8892A8"/><ellipse cx="0" cy="12" rx="9" ry="13" fill="{c}"/></g>'
+    return f'<svg class="garland" width="{width}" height="110" viewBox="0 0 {width} 110">{path}{bulbs}</svg>'
+def tree(x,y,s,c,o,sw=3):
+    return f'<g transform="translate({x},{y}) scale({s})" fill="none" stroke="{c}" stroke-width="{sw/s:.2f}" stroke-linejoin="round" opacity="{o}"><path d="M0 -120 L45 -60 L22 -60 L60 -10 L30 -10 L70 40 L-70 40 L-30 -10 L-60 -10 L-22 -60 L-45 -60 Z"/><line x1="0" y1="40" x2="0" y2="62"/><path d="M0 -138 l5 11 12 1 -9 8 3 12 -11 -7 -11 7 3 -12 -9 -8 12 -1z" fill="url(#silver)" stroke="#FFFFFF" stroke-width="{0.8/s:.2f}"/><g stroke="#FFFFFF" stroke-linecap="round" stroke-width="{1.4/s:.2f}" opacity=".9"><line x1="18" y1="-146" x2="18" y2="-134"/><line x1="12" y1="-140" x2="24" y2="-140"/><line x1="-20" y1="-150" x2="-20" y2="-142"/><line x1="-24" y1="-146" x2="-16" y2="-146"/><line x1="-16" y1="-118" x2="-16" y2="-112"/><line x1="-19" y1="-115" x2="-13" y2="-115"/><line x1="22" y1="-120" x2="22" y2="-114"/><line x1="19" y1="-117" x2="25" y2="-117"/></g></g>'
+CSS=f"""
+*{{box-sizing:border-box;margin:0;padding:0}}
+body{{background:#555;font-family:'Jost',sans-serif}}
+.slide{{width:1080px;height:1350px;position:relative;overflow:hidden;margin:20px}}
+.dark{{background:{NAVY};color:#F4F1EA}}
+.light{{background:#FFFFFF;color:{NAVY}}}
+.brand{{font-family:'Playfair Display',serif;font-weight:700;font-size:40px}}
+.brand small{{font-size:24px;letter-spacing:1px}}
+.kicker{{letter-spacing:5px;text-transform:uppercase;font-size:27px}}
+.cover h1{{font-family:'Playfair Display',serif;font-weight:700;font-size:118px;line-height:1.06}}
+.cover .kicker{{font-size:33px}}
+.cover .sub{{font-size:50px;line-height:1.4}}
+.cover .brand{{font-size:46px}}
+.cover .brand small{{font-size:28px}}
+.cover .page{{font-size:30px}}
+.cover h1 i{{font-weight:600}}
+.rule{{width:130px;height:3px;background:#F4F1EA;margin:40px 0}}
+.sub{{font-size:36px;font-weight:300;line-height:1.55}}
+.page{{position:absolute;right:78px;bottom:34px;font-size:26px;letter-spacing:4px;opacity:.75}}
+.garland{{position:absolute;top:0;left:0}}
+.dayhead{{display:flex;gap:44px;align-items:flex-end;margin:34px 0 22px}}
+.badge{{width:156px;height:152px;background:{NAVY};color:#fff;border-radius:18px;transform:rotate(-3deg);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}}
+.badge b{{font-size:27px;letter-spacing:4px;font-weight:600}}
+.badge span{{font-family:'Playfair Display',serif;font-size:64px;line-height:1}}
+.badge .bow{{position:absolute;top:-18px;right:-14px}}
+.dayname{{font-family:'Playfair Display',serif;font-style:italic;font-size:110px;line-height:.95}}
+.meta{{letter-spacing:5px;font-size:27px;margin-bottom:12px;color:#334}}
+table{{width:100%;border-collapse:collapse;background:#E5E8F0;border-radius:22px;overflow:hidden}}
+td{{padding:0 0;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;height:var(--rh)}}
+tr:first-child td{{border-top:none}}
+td.t{{padding-left:38px;width:255px;color:#2C3A5E;font-weight:500;white-space:nowrap}}
+td.n{{font-weight:500;font-size:var(--fs);padding-right:14px}}
+td.w{{text-align:right;padding-right:36px;color:#4A577A;font-weight:300;white-space:nowrap}}
+.cta{{margin-top:28px;border:3px dashed {NAVY};border-radius:20px;padding:26px 36px;display:flex;justify-content:space-between;font-size:30px}}
+.cta b{{letter-spacing:5px;font-weight:600}}
+"""
+def dayslide(abbr,num,name,rows,label,page,total,cont=""):
+    rh=86 if len(rows)<=7 else (57 if len(rows)<=13 else (43 if len(rows)<=18 else 41))
+    fs=31 if len(rows)<=9 else (29 if len(rows)<=13 else 25)
+    trs="".join(f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n)}</td><td class="w">{html.escape(w)}</td></tr>' for t,n,w in rows)
+    bow=f'<svg class="bow" width="58" height="46" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
+    deco=f'<svg style="position:absolute;right:40px;top:210px" width="160" height="200">{flake(110,60,34,"#C7CEDD",1,3)}{flake(40,150,20,"#C7CEDD",1,2.5)}</svg>'
+    return f'''<div class="slide light" style="--rh:{rh}px;--fs:{fs}px;padding:118px 70px 0">{garland(1080,False)}{deco}
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Holiday weekend</div></div>
+<div class="dayhead"><div class="badge">{bow}<b>{abbr}</b><span>{num}</span></div><div><div class="meta">DEC {num} · {label}</div><div class="dayname">{name}{cont}</div></div></div>
+<table>{trs}</table>
+<div class="cta"><span>+ Costs, ages &amp; addresses</span><b>IN THE WEB APP →</b></div></div>'''
+T=5
+snow="".join(flake(x,y,s,"#F4F1EA",o,w) for x,y,s,o,w in [(880,120,44,.85,5),(990,300,26,.75,4.5),(780,330,18,.7,4),(960,520,34,.8,5),(700,190,15,.65,3.5),(1010,80,17,.65,3.5),(640,420,23,.6,4)])
+cover=f'''<div class="slide dark cover" style="padding:90px 76px">
+<svg style="position:absolute;inset:0" width="1080" height="1350"><defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#D9DEE7"/><stop offset=".6" stop-color="#9EA7B6"/><stop offset=".8" stop-color="#E9EDF3"/><stop offset="1" stop-color="#B7BFCC"/></linearGradient></defs>{tree(800,490,2.2,"#7383AD",1,6)}{snow}</svg>
+<div style="position:relative" class="brand">Out <small>AND</small> About Marin</div>
+<div class="kicker" style="position:absolute;left:76px;top:330px;font-size:46px;line-height:1.45;letter-spacing:6px;opacity:.92">Holiday<br>weekend #1<br>in Marin</div>
+<div style="position:absolute;left:76px;right:50px;top:660px">
+<h1>Tinsel, trees and<br><i>tons to do.</i></h1>
+<div class="rule"></div>
+<div class="sub">Tree lightings, menorah lightings, Santa on a fire truck and more craft fairs than you have gift lists.</div>
+<div class="kicker" style="margin-top:44px;opacity:.85">Fri 4 to Sun 6 December</div></div>
+<div class="page">1 / {T}</div></div>'''
+end=f'''<div class="slide dark" style="padding:90px 76px">
+<svg style="position:absolute;inset:0" width="1080" height="1350"><defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#D9DEE7"/><stop offset=".6" stop-color="#9EA7B6"/><stop offset=".8" stop-color="#E9EDF3"/><stop offset="1" stop-color="#B7BFCC"/></linearGradient></defs>{tree(860,1250,1.5,"#26365E",1)}{flake(180,1150,34,"#F4F1EA",.25,3)}{flake(930,200,28,"#F4F1EA",.3,3)}</svg>
+<div style="position:relative;display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Marin County</div></div>
+<div style="position:relative;margin-top:240px">
+<h1 style="font-family:'Playfair Display',serif;font-size:88px;line-height:1.12;font-weight:700">Want more? <i>It's<br>all in the web app.</i></h1>
+<div class="sub" style="margin-top:44px">Storytimes, playgroups, markets and holiday happenings all over Marin. Filter by your town, your kids' ages, the day and the cost. Link in bio.</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
+slides=[cover,
+ dayslide("FRI","4","Friday",FRI,"6 EVENTS",2,T),
+ dayslide("SAT","5","Saturday",SAT1+SAT2,"19 EVENTS",3,T),
+ dayslide("SUN","6","Sunday",SUN1+SUN2,"13 EVENTS",4,T),
+ end]
+open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')

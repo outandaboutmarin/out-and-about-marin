@@ -10,3 +10,4 @@ Current folders and when to delete them:
 - `storytime_gift_nov26/`: "Dear Santa, more storytime, please." library storytime gift guide (5 slides), Fri Nov 27, 4 PM. Delete once published.
 - `week_of_nov26/`: Template A, weekend roundup fri-1..5 (Fri Nov 27, 7 PM) and week ahead sun-1..5 (Sun Nov 29, 5 PM). Delete after Nov 29.
 - `giving_tuesday_dec1/`: Giving Tuesday post for the Postpartum Support Center (2 slides, collaborator @postpartumsupportcenter), Tue Dec 1, 9 AM. Delete once published.
+- `holiday_weekend_dec4/`: Holiday weekend #1 carousel (Fri Dec 4 - Sun Dec 6, 5 slides) with caption.md, builder and render script; drafted on the phone 2026-12-01, NOT scheduled. Delete once published.
