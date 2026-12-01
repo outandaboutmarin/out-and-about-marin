@@ -1,5 +1,5 @@
 {
-  "sweep_date": "2026-11-30",
+  "sweep_date": "2026-12-01",
   "suggested_events": [
     {
       "date": "TBD",
@@ -159,6 +159,26 @@
       "website": "https://parks.marincounty.gov/discoverlearn/events-calendar"
     },
     {
+      "date": "2027-02-14",
+      "day_label": "Sunday, 2027-02-14",
+      "title": "Nature Journaling",
+      "time": "9:00 AM",
+      "location": "Roy&#39\\;s Redwoods Preserve",
+      "description": "Directions: Meet at the Roy's Redwoods Loop trailhead on Nicasio Valley Rd in San Geronimo. From Hwy 101 in Larkspur, take the exit for Sir Francis Drake Blvd, go west 10.8 miles, then turn right onto",
+      "source": "Marin County Parks (Trumba iCal)",
+      "website": "https://parks.marincounty.gov/discoverlearn/events-calendar"
+    },
+    {
+      "date": "2027-02-21",
+      "day_label": "Sunday, 2027-02-21",
+      "title": "Junior Rangers: Wild Reads (Bilingual)",
+      "time": "10:00 AM",
+      "location": "Roy&#39\\;s Redwoods Preserve",
+      "description": "Directions: Meet at the Roy's Redwoods Loop trailhead on Nicasio Valley Rd in San Geronimo. From Hwy 101 in Larkspur, take the exit for Sir Francis Drake Blvd, go west 10.8 miles, then turn right onto",
+      "source": "Marin County Parks (Trumba iCal)",
+      "website": "https://parks.marincounty.gov/discoverlearn/events-calendar"
+    },
+    {
       "date": "2027-02-24",
       "day_label": "Wednesday, 2027-02-24",
       "title": "Senior Stroll: Bothin Marsh",
@@ -273,7 +293,7 @@
       "title": "Teen Advisory Board",
       "time": "All day",
       "location": "Creekside Room",
-      "description": "TAB meetings will be in-person at the library\u2019s Conference room, the 2nd Tuesday of every. More days will be added based on programs or outreach events teens are currently planning. Email Jasmyn, teen@cityofmillvalley.org if you have any questions. Visit www.millvalleylibrary.org/teen for all TAB in",
+      "description": "TAB meetings will be in-person at the library\u2019s creekside room, the 2nd Tuesday of every. More days will be added based on programs or outreach events teens are currently planning. Email Jasmyn, teen@cityofmillvalley.org if you have any questions. Visit www.millvalleylibrary.org/teen for all TAB inf",
       "source": "https://millvalleylibrary.libcal.com/event/17266948",
       "website": "https://millvalleylibrary.libcal.com/event/17266948",
       "source_type": "AUTO"

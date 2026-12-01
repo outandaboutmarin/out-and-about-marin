@@ -1,10 +1,14 @@
 {
-  "audit_date": "2026-11-01",
-  "total_audited": 275,
+  "audit_date": "2026-12-01",
+  "total_audited": 294,
   "confirmed": [
     {
       "id": 2,
       "name": "Tuesday Toddler Storytime"
+    },
+    {
+      "id": 3,
+      "name": "Preschool Storytime"
     },
     {
       "id": 4,
@@ -27,8 +31,12 @@
       "name": "Family Storytime"
     },
     {
-      "id": 13,
-      "name": "Canta Conmigo!"
+      "id": 11,
+      "name": "Stories & Rhyme Wiggle Time"
+    },
+    {
+      "id": 12,
+      "name": "Musica y Movimiento"
     },
     {
       "id": 16,
@@ -45,10 +53,6 @@
     {
       "id": 24,
       "name": "Downtown Storytime / Hora de Cuentos"
-    },
-    {
-      "id": 25,
-      "name": "Lego Saturdays / Sabados de Lego"
     },
     {
       "id": 33,
@@ -99,10 +103,6 @@
       "name": "Point Reyes Farmers Market"
     },
     {
-      "id": 74,
-      "name": "San Rafael Summer Market"
-    },
-    {
       "id": 80,
       "name": "Rainbow Playgroup"
     },
@@ -119,32 +119,32 @@
       "name": "Battery Townsley Open House"
     },
     {
+      "id": 175,
+      "name": "Saturdays at the Library: Crafts and Play"
+    },
+    {
       "id": 176,
       "name": "Lego Club \u2014 Bolinas Library"
-    },
-    {
-      "id": 180,
-      "name": "Mosaic Monday \u2014 Sidewalk Chalk"
-    },
-    {
-      "id": 181,
-      "name": "Family StoryTUNES \u2014 Belvedere-Tiburon Library"
     },
     {
       "id": 208,
       "name": "Goodie's Kids' Club Workshop \u2014 Goodman Building Supply"
     },
     {
+      "id": 286,
+      "name": "Reading Buddies / Compa\u00f1eros de Leer \u2014 Point Reyes"
+    },
+    {
       "id": 334,
       "name": "Marin County Cars and Coffee"
     },
     {
-      "id": 837,
-      "name": "Bilingual Storytime / Hora del cuento biling\u00fce"
+      "id": 494,
+      "name": "M\u00fasica y Movimiento con Colores del Espa\u00f1ol \u2014 South Novato Library"
     },
     {
-      "id": 838,
-      "name": "Baby Bounce \u2014 Novato"
+      "id": 837,
+      "name": "Bilingual Storytime / Hora del cuento biling\u00fce"
     },
     {
       "id": 876,
@@ -191,24 +191,12 @@
       "name": "Book Passage Storytime \u2014 Corte Madera"
     },
     {
-      "id": 1108,
-      "name": "Storytime is calling"
-    },
-    {
-      "id": 1110,
-      "name": "Stories and Palabras for Growing Readers!"
-    },
-    {
       "id": 1140,
       "name": "Homework Helpers \u2014 San Anselmo"
     },
     {
       "id": 1163,
       "name": "Mart Littles Music \u2014 Wednesdays at Poppy"
-    },
-    {
-      "id": 1287,
-      "name": "The Young Readers Project"
     },
     {
       "id": 1371,
@@ -227,20 +215,12 @@
       "name": "Shabbat ShaBabies \u2014 Mill Valley"
     },
     {
-      "id": 1723,
-      "name": "Downtown San Rafael Elf Hunt"
-    },
-    {
-      "id": 1724,
-      "name": "Downtown San Rafael Elf Hunt"
-    },
-    {
       "id": 1737,
       "name": "Tween Dungeons & Dragons Club (Ages 10-14)"
     },
     {
-      "id": 1740,
-      "name": "Photos with Santa at The Village"
+      "id": 1914,
+      "name": "Tween Hangout (Ages 9-13)"
     }
   ],
   "not_found": [
@@ -251,28 +231,16 @@
       "url": "https://www.beltiblibrary.org/events"
     },
     {
-      "id": 3,
-      "name": "Preschool Storytime",
-      "source": "Belvedere-Tiburon Library",
-      "url": "https://www.beltiblibrary.org/events"
-    },
-    {
       "id": 10,
       "name": "Wiggles & Wonder Storytime",
       "source": "MCFL Marin City",
       "url": "https://marinlibrary.org/locations/mc/"
     },
     {
-      "id": 11,
-      "name": "Stories & Rhyme Wiggle Time",
-      "source": "MCFL Novato",
-      "url": "https://marinlibrary.org/locations/mn/"
-    },
-    {
-      "id": 12,
-      "name": "Musica y Movimiento",
-      "source": "MCFL Novato",
-      "url": "https://marinlibrary.org/locations/mn/"
+      "id": 13,
+      "name": "Canta Conmigo!",
+      "source": "MCFL Point Reyes",
+      "url": "https://marinlibrary.org/locations/mp/"
     },
     {
       "id": 14,
@@ -291,6 +259,12 @@
       "name": "Sing & Stomp",
       "source": "Mill Valley Library iCal",
       "url": "https://millvalleylibrary.libcal.com/ical_subscribe.php?src=p&cid=17002&aud=5670,5671"
+    },
+    {
+      "id": 25,
+      "name": "Lego Saturdays / Sabados de Lego",
+      "source": "SRPL Events",
+      "url": "https://srpubliclibrary.org/events/"
     },
     {
       "id": 26,
@@ -347,6 +321,12 @@
       "url": "https://srpubliclibrary.org/events/"
     },
     {
+      "id": 74,
+      "name": "San Rafael Summer Market",
+      "source": "SRPL Events",
+      "url": "https://srpubliclibrary.org/events/"
+    },
+    {
       "id": 82,
       "name": "Sing & Stomp with Emily Bonn",
       "source": "San Anselmo Library",
@@ -359,34 +339,28 @@
       "url": "https://srpubliclibrary.org/events/"
     },
     {
-      "id": 175,
-      "name": "Saturdays at the Library: Crafts and Play",
-      "source": "MCFL Bolinas",
-      "url": "https://marinlibrary.org/locations/mb/"
-    },
-    {
       "id": 177,
       "name": "Read to a Dog \u2014 Belvedere-Tiburon Library",
       "source": "Belvedere-Tiburon Library",
       "url": "https://www.beltiblibrary.org/events"
     },
     {
-      "id": 286,
-      "name": "Reading Buddies / Compa\u00f1eros de Leer \u2014 Point Reyes",
-      "source": "MCFL Point Reyes",
-      "url": "https://marinlibrary.org/locations/mp/"
+      "id": 180,
+      "name": "Mosaic Monday \u2014 Sidewalk Chalk",
+      "source": "Belvedere-Tiburon Library",
+      "url": "https://www.beltiblibrary.org/events"
+    },
+    {
+      "id": 181,
+      "name": "Family StoryTUNES \u2014 Belvedere-Tiburon Library",
+      "source": "Belvedere-Tiburon Library",
+      "url": "https://www.beltiblibrary.org/events"
     },
     {
       "id": 433,
       "name": "Movie Nights at the Mart",
       "source": "Marin Country Mart",
       "url": "https://marincountrymart.com/events"
-    },
-    {
-      "id": 494,
-      "name": "M\u00fasica y Movimiento con Colores del Espa\u00f1ol \u2014 South Novato Library",
-      "source": "MCFL Novato",
-      "url": "https://marinlibrary.org/locations/mn/"
     },
     {
       "id": 705,
@@ -419,6 +393,12 @@
       "url": "https://marinlibrary.org/locations/mm/"
     },
     {
+      "id": 750,
+      "name": "Pottery Barn Kids Weekly Storytime",
+      "source": "MCFL Corte Madera",
+      "url": "https://marinlibrary.org/locations/mm/"
+    },
+    {
       "id": 765,
       "name": "Wednesday Kids' Club!",
       "source": "MCFL Fairfax",
@@ -435,6 +415,12 @@
       "name": "Pok\u00e9mon Club",
       "source": "SRPL Events",
       "url": "https://srpubliclibrary.org/events/"
+    },
+    {
+      "id": 838,
+      "name": "Baby Bounce \u2014 Novato",
+      "source": "MCFL Novato",
+      "url": "https://marinlibrary.org/locations/mn/"
     },
     {
       "id": 853,
@@ -509,6 +495,18 @@
       "url": "https://marinlibrary.org/locations/mn/"
     },
     {
+      "id": 1108,
+      "name": "Storytime is calling",
+      "source": "MCFL Inverness",
+      "url": "https://marinlibrary.org/locations/mi/"
+    },
+    {
+      "id": 1110,
+      "name": "Stories and Palabras for Growing Readers!",
+      "source": "MCFL Inverness",
+      "url": "https://marinlibrary.org/locations/mi/"
+    },
+    {
       "id": 1117,
       "name": "Meet the Makers",
       "source": "MCFL Novato",
@@ -557,6 +555,12 @@
       "url": "https://marincountrymart.com/events"
     },
     {
+      "id": 1287,
+      "name": "The Young Readers Project",
+      "source": "SRPL Events",
+      "url": "https://srpubliclibrary.org/events/"
+    },
+    {
       "id": 1368,
       "name": "Kids Activities with Good Fun Stuff in Bolinas Park",
       "source": "MCFL Bolinas",
@@ -573,6 +577,12 @@
       "name": "Music with Megan @ Sports Basement (11:30 session)",
       "source": "MCFL Novato",
       "url": "https://marinlibrary.org/locations/mn/"
+    },
+    {
+      "id": 1410,
+      "name": "Puzzle Swap: Bring One, Take One",
+      "source": "MCFL Civic Center",
+      "url": "https://marinlibrary.org/locations/mb/"
     },
     {
       "id": 1445,
@@ -615,6 +625,18 @@
       "name": "Sunday Football @ Kitsch + Sync",
       "source": "MCFL Novato",
       "url": "https://marinlibrary.org/locations/mn/"
+    },
+    {
+      "id": 1892,
+      "name": "Bookworms Book Club (Grades 3-5)",
+      "source": "San Anselmo Library",
+      "url": "https://www.sananselmo.gov/624/Storytime-Programs"
+    },
+    {
+      "id": 2133,
+      "name": "The French Market Marin",
+      "source": "MCFL Civic Center",
+      "url": "https://marinlibrary.org/locations/mb/"
     }
   ],
   "manual_check": [
@@ -1310,7 +1332,7 @@
     },
     {
       "id": 1817,
-      "name": "Monflower Jazz Duo at Hydro Bar & Grill",
+      "name": "Moonflower Jazz Duo at Hydro Bar & Grill",
       "reason": "MANUAL \u2014 no auto-fetch configured (website: https://hydrogrillnapavalley.com/)"
     },
     {
@@ -1352,6 +1374,91 @@
       "id": 1852,
       "name": "Tinsel Tea with a Princess at Merry Meritage",
       "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.meritageresort.com/merry-meritage/)"
+    },
+    {
+      "id": 1954,
+      "name": "Hilltop Yoga & Coffee at the Lodge at Marconi",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.instagram.com/lodgeatmarconi/)"
+    },
+    {
+      "id": 1996,
+      "name": "Sunday Storytime with Children's Author Tracy Tandy",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://sausalitobooksbythebay.com)"
+    },
+    {
+      "id": 2026,
+      "name": "Larkspur Landing parkrun",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.parkrun.us/larkspurlanding/)"
+    },
+    {
+      "id": 2167,
+      "name": "Fall Kids Yoga Series (PreK-2nd Grade)",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2168,
+      "name": "Mom & Baby Postnatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2169,
+      "name": "Mom & Baby Postnatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2170,
+      "name": "Baby Wearing Bootcamp (Postnatal)",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2171,
+      "name": "Baby Wearing Bootcamp (Postnatal)",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2172,
+      "name": "Yoga for Mom & Tots",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2173,
+      "name": "Yoga for Mom & Tots",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2174,
+      "name": "Yoga for Mom & Tots",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2175,
+      "name": "Gentle Prenatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2176,
+      "name": "Prenatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2177,
+      "name": "Prenatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2178,
+      "name": "Birth Prep Prenatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2179,
+      "name": "Preparing the Body for Pregnancy: Preconception & Fertility Yoga Series",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
+    },
+    {
+      "id": 2182,
+      "name": "Prenatal Yoga",
+      "reason": "MANUAL \u2014 no auto-fetch configured (website: https://www.mettayogastudio.com/mama)"
     }
   ],
   "fetch_failed": [
