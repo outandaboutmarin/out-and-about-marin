@@ -19873,6 +19873,35 @@
       "time_of_day": "Afternoon",
       "notes": "",
       "internal_notes": "Added 2026-11-30 at Alexandra's go ('Add all') from the Belvedere Tiburon Library December 2026 Kids Room newsletter (https://libraryaware.com/141/NewsletterIssues/ViewIssue/1ac42868-7bdd-4ee9-98de-b0a2a5f0b345); copied from 1921 (Dec 16)."
+    },
+    {
+      "id": 2202,
+      "organization": "The Dapper Dog Salon",
+      "venue": "The Dapper Dog Salon",
+      "event_name": "Free Pet Photos with Santa at The Dapper Dog",
+      "event_name_es": "Fotos gratis de mascotas con Santa en The Dapper Dog",
+      "type": "Community Event",
+      "day": "Saturday",
+      "time": "10:00 AM – 2:00 PM",
+      "time_of_day": "Morning",
+      "town": "Mill Valley",
+      "address": "9 E Blithedale Ave, Mill Valley, CA 94941",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2026-12-05",
+      "expires": "2026-12-05",
+      "status": "Active",
+      "featured": false,
+      "description": "Your pup's holiday card starts here: stop by The Dapper Dog for a free photo with Santa and a whole lot of holiday cheer.",
+      "description_es": "La tarjeta navideña de tu perrito empieza aquí: pasa por The Dapper Dog para una foto gratis con Santa y mucha alegría navideña.",
+      "registration": "Not required",
+      "website": "https://www.instagram.com/mydapperdoglife/",
+      "location_group": "Mill Valley",
+      "county": "",
+      "internal_notes": "Added 2026-12-01 (Pacific) from @mydapperdoglife's flyer (via a @mill_valley_living_magazine story), sent by Alexandra. The story mentions 'a great cause' but names none."
     }
   ]
 }
