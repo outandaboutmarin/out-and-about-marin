@@ -20284,6 +20284,38 @@
       "county": "",
       "season_start": "",
       "season_end": ""
+    },
+    {
+      "organization": "Gallery Route One and the Dance Palace",
+      "venue": "Downtown Point Reyes Station (Gallery Route One to the Dance Palace)",
+      "address": "503 B Street, Point Reyes Station, CA 94956",
+      "town": "Point Reyes Station",
+      "location_group": "West Marin",
+      "county": "",
+      "event_name": "Path of Lights & Tree Lighting — Point Reyes Station",
+      "event_name_es": "Sendero de Luces y Encendido del Árbol — Point Reyes Station",
+      "type": "Festival",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2026-12-04",
+      "expires": "2026-12-04",
+      "day": "Friday",
+      "time": "4:00 PM – 8:00 PM",
+      "time_of_day": "Afternoon",
+      "status": "Active",
+      "featured": false,
+      "registration": "Not required",
+      "website": "https://www.ptreyeslight.com/calendar/",
+      "season_start": "",
+      "season_end": "",
+      "description": "Point Reyes Station's beloved holiday night: luminaria light the way from Gallery Route One through town to the Dance Palace holiday fair, shops stay open late, and Santa arrives for photos. The Christmas tree is lit at 6 PM with children's caroling, plus pozole, eggnog, hot cocoa and pop-up food vendors.",
+      "description_es": "La noche navideña más querida de Point Reyes Station: luminarias iluminan el camino desde Gallery Route One por el pueblo hasta la feria navideña del Dance Palace, las tiendas abren hasta tarde y llega Santa para tomarse fotos. El árbol de Navidad se enciende a las 6 PM con villancicos de niños, además de pozole, ponche de huevo, chocolate caliente y puestos de comida.",
+      "notes": "Tree lighting at 6 PM. Bring a new unwrapped toy for the Marin County Sheriff's Office Toy Drive barrel at the pharmacy.",
+      "internal_notes": "Added 2026-12-02 (Pacific) at Alexandra's request from a Marin Buzz Instagram roundup (discovery only). Confirmed for 2026 on the Point Reyes Light calendar (independent local paper; listing names the 54th Dance Palace fair): luminaria from 4 PM, fair open to 8 PM, tree lighting 6 PM with children's caroling, Santa photos, food, Sheriff's toy drive barrel at the pharmacy. Presented by Gallery Route One and the Dance Palace in past years (Marin Arts 2025 listing); neither organiser's site lists 2026 yet. Not added to the Dec 4-6 carousel (Alexandra). Fair itself is id 2002.",
+      "id": 2220
     }
   ]
 }
