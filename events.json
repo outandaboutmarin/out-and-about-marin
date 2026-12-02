@@ -456,11 +456,11 @@
       "description": "Thirty minutes of Spanish songs and stories for babies, toddlers, preschoolers and their grown-ups, with books, rhymes, puppets, toys and guitar. A great way to introduce a new language or strengthen Spanish at home.",
       "registration": "Not required",
       "website": "https://millvalleylibrary.org",
-      "notes": "Indoors in the Creekside Room for the winter. skip: 2026-10-12",
+      "notes": "Indoors in the Creekside Room for the winter. skip: 2026-10-12 skip: 2026-12-21 skip: 2026-12-28 skip: 2027-01-04 skip: 2027-01-18",
       "location_group": "Mill Valley",
       "event_name_es": "Hora de cuentos en español con Ingrid",
       "description_es": "Treinta minutos de canciones y cuentos en español para bebés, niños pequeños, preescolares y sus adultos, con libros, rimas, títeres, juguetes y guitarra. Una gran manera de introducir un nuevo idioma o reforzar el español en casa.",
-      "internal_notes": "Venue label normalized 2026-07-29 (was 'Old Mill Park Amphitheater') to match the ~20 other Mill Valley records for this same location. Aug 3-12 these programs temporarily move to the library's Smart Garden per libcal. 2026-09-03 (action item 7): added skip: 2026-10-12. Mill Valley's calendar shows 'Canceled - Cuentos con Ritmo' on Mon Oct 12 (Indigenous Peoples' Day). The record already handled Sep 7 but nothing covered October. 2026-10-08: Renamed from \"Cuentos con Ritmo\": LibCal lists the Monday 10:15 slot as Ingrid's Spanish Storytime from Oct 5 (Oct 8 sweep, approved). Stale Sep 7 Labor Day ALERT removed from notes. 2026-12-01 (Pacific): venue changed from Outdoor Amphitheater to Creekside Room at Alexandra's request; LibCal lists the Creekside Room for Dec 2, 7 and 9. Move back to the amphitheater (and update notes) when LibCal shows it outdoors again, probably spring."
+      "internal_notes": "Venue label normalized 2026-07-29 (was 'Old Mill Park Amphitheater') to match the ~20 other Mill Valley records for this same location. Aug 3-12 these programs temporarily move to the library's Smart Garden per libcal. 2026-09-03 (action item 7): added skip: 2026-10-12. Mill Valley's calendar shows 'Canceled - Cuentos con Ritmo' on Mon Oct 12 (Indigenous Peoples' Day). The record already handled Sep 7 but nothing covered October. 2026-10-08: Renamed from \"Cuentos con Ritmo\": LibCal lists the Monday 10:15 slot as Ingrid's Spanish Storytime from Oct 5 (Oct 8 sweep, approved). Stale Sep 7 Labor Day ALERT removed from notes. 2026-12-01 (Pacific): venue changed from Outdoor Amphitheater to Creekside Room at Alexandra's request; LibCal lists the Creekside Room for Dec 2, 7 and 9. Move back to the amphitheater (and update notes) when LibCal shows it outdoors again, probably spring. 2026-12-01 (Pacific): skips added at Alexandra's request; LibCal lists these dates as Canceled (or library closed, MLK Day Jan 18)."
     },
     {
       "id": 17,
@@ -919,11 +919,11 @@
       "description": "Interactive storytime with books, songs, and stories. Builds early literacy skills through rhythm, repetition, and movement. Caregivers learn simple ways to support learning at home. No sign-up necessary.",
       "registration": "Not required",
       "website": "https://millvalleylibrary.org",
-      "notes": "Indoors in the Creekside Room for the winter. skip: 2026-11-11",
+      "notes": "Indoors in the Creekside Room for the winter. skip: 2026-11-11 skip: 2026-12-23 skip: 2026-12-30",
       "location_group": "Mill Valley",
       "event_name_es": "Toddler Storytime with Miranda",
       "description_es": "Cuentos interactivos con libros, canciones e historias. Desarrolla las primeras habilidades de lectura a través del ritmo, la repetición y el movimiento. Los adultos aprenden formas sencillas de apoyar el aprendizaje en casa. No es necesario inscribirse.",
-      "internal_notes": "Venue label normalized 2026-07-29 (was 'Old Mill Park Amphitheater') to match the ~20 other Mill Valley records for this same location. Aug 3-12 2026 these programs temporarily moved to the library's Smart Garden per libcal. 2026-10-01 (sweep 2026-09-30, Alexandra approved): MV library closed Wed Nov 11 (Veterans Day). 2026-10-08: Indoor move note added (Oct 8 sweep). 2026-12-01 (Pacific): venue changed from Outdoor Amphitheater to Creekside Room at Alexandra's request; LibCal lists the Creekside Room for Dec 2, 7 and 9. Move back to the amphitheater (and update notes) when LibCal shows it outdoors again, probably spring."
+      "internal_notes": "Venue label normalized 2026-07-29 (was 'Old Mill Park Amphitheater') to match the ~20 other Mill Valley records for this same location. Aug 3-12 2026 these programs temporarily moved to the library's Smart Garden per libcal. 2026-10-01 (sweep 2026-09-30, Alexandra approved): MV library closed Wed Nov 11 (Veterans Day). 2026-10-08: Indoor move note added (Oct 8 sweep). 2026-12-01 (Pacific): venue changed from Outdoor Amphitheater to Creekside Room at Alexandra's request; LibCal lists the Creekside Room for Dec 2, 7 and 9. Move back to the amphitheater (and update notes) when LibCal shows it outdoors again, probably spring. 2026-12-01 (Pacific): skips added at Alexandra's request; LibCal lists these dates as Canceled (or library closed, MLK Day Jan 18)."
     },
     {
       "id": 38,
@@ -7334,7 +7334,7 @@
       "season_end": "12/31",
       "status": "Active",
       "featured": false,
-      "notes": "",
+      "notes": "skip: 2026-12-23 skip: 2026-12-30",
       "cadence": "Seasonal",
       "event_date": "",
       "expires": "",
@@ -7357,7 +7357,7 @@
       "description_es": "Una segunda Hora de cuentos para niños pequeños a las 11:15 AM, después de la de las 10:15: libros, canciones y rimas para los pequeños y sus adultos.",
       "registration": "Not required",
       "website": "https://millvalleylibrary.libcal.com/calendar",
-      "internal_notes": "Added 2026-10-08 from the Oct 8 weekly sweep (daily_sweep_2026-10-08_review.xlsx, approved by Alexandra). Replaces one-off 1199 (retired). LibCal: Nov 4, 18, 25, Dec 2 (library closed Nov 11, Veterans Day; per Alexandra 2026-10-08 the app's holiday banner covers that, no skip). Season 11/03-12/31 because LibCal lists the 11:15 session only through early December; extend when the January schedule posts.",
+      "internal_notes": "Added 2026-10-08 from the Oct 8 weekly sweep (daily_sweep_2026-10-08_review.xlsx, approved by Alexandra). Replaces one-off 1199 (retired). LibCal: Nov 4, 18, 25, Dec 2 (library closed Nov 11, Veterans Day; per Alexandra 2026-10-08 the app's holiday banner covers that, no skip). Season 11/03-12/31 because LibCal lists the 11:15 session only through early December; extend when the January schedule posts. 2026-12-01 (Pacific): skips added at Alexandra's request; LibCal lists these dates as Canceled (or library closed, MLK Day Jan 18).",
       "id": 1417
     },
     {
