@@ -1,6 +1,7 @@
 import html
 NAVY="#0E1C40"; GOLD="#D4B26A"; RED="#B0413E"; PINE="#3E6B57"
 FRI=[("10:30–11 AM","Chanukah Storytime","Larkspur"),
+("10:30–4:30 PM","Children's Book Festival","San Rafael"),
 ("4 & 6:30 PM","Polar Express Pajama Party","Larkspur"),
 ("4–7 PM","Lark Creek Winter Wonderland","Larkspur"),
 ("4–7 PM","Sleepy Hollow Holiday Market","San Anselmo"),
@@ -16,6 +17,7 @@ SAT1=[("8:30 AM","Breakfast with Santa","Sausalito"),
 ("10 AM–4 PM","Dance Palace Craft Fair","Point Reyes"),
 ("10 AM–4 PM","Novato Holiday Crafts Faire","Novato"),
 ("10 AM–5 PM","Muir Beach Holiday Arts Fair","Muir Beach"),
+("10:30–4:30 PM","Children's Book Festival","San Rafael"),
 ("11 AM–6 PM","Holiday Magic on Magnolia","Larkspur")]
 SAT2=[("11:30–3:30 PM","Rocking Holiday Art Show","Mill Valley"),
 ("12–3 PM","Santa Saturdays at Bon Air","Greenbrae"),
@@ -91,7 +93,7 @@ body{{background:#555;font-family:'Jost',sans-serif}}
 table{{width:100%;border-collapse:collapse;background:#E5E8F0;border-radius:22px;overflow:hidden}}
 td{{padding:0 0;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;height:var(--rh)}}
 tr:first-child td{{border-top:none}}
-td.t{{padding-left:38px;width:255px;color:#2C3A5E;font-weight:500;white-space:nowrap}}
+td.t{{padding-left:38px;width:255px;color:#2C3A5E;font-weight:500;white-space:nowrap;padding-right:22px}}
 td.n{{font-weight:500;font-size:var(--fs);padding-right:14px}}
 td.w{{text-align:right;padding-right:36px;color:#4A577A;font-weight:300;white-space:nowrap}}
 .cta{{margin-top:28px;border:3px dashed {NAVY};border-radius:20px;padding:26px 36px;display:flex;justify-content:space-between;font-size:30px}}
@@ -128,8 +130,8 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div class="sub" style="margin-top:44px">Storytimes, playgroups, markets and holiday happenings all over Marin. Filter by your town, your kids' ages, the day and the cost. Link in bio.</div>
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
 slides=[cover,
- dayslide("FRI","4","Friday",FRI,"7 EVENTS",2,T),
- dayslide("SAT","5","Saturday",SAT1+SAT2,"20 EVENTS",3,T),
+ dayslide("FRI","4","Friday",FRI,"8 EVENTS",2,T),
+ dayslide("SAT","5","Saturday",SAT1+SAT2,"21 EVENTS",3,T),
  dayslide("SUN","6","Sunday",SUN1+SUN2,"14 EVENTS",4,T),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
