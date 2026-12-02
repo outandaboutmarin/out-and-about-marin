@@ -63,7 +63,7 @@ phone session.
   `git checkout -B <session branch> origin/main`. The desktop and the nightly bot push to `main` too, and `next_id()`
   hands out a duplicate id from a stale copy.
 - **Routine event changes go straight to `main`** once the checks pass: `python3 check_duplicates.py`,
-  `--venue "<venue>"` for every new candidate (rule 18), `--notes-lint`, `--bilingual-lint`. Commit, then
+  `--venue "<venue>"` for every new candidate (rule 18), `--notes-lint`, `--bilingual-lint`, `--location-lint` (rule 30). Commit, then
   `git push origin HEAD:main`, then `git push origin HEAD:<session branch>` so the session branch matches (otherwise a
   stop-hook warning about "unpushed commits" keeps firing). Cloud sessions are given a `claude/…` branch by default;
   **this standing instruction is the permission to push to `main`.** App changes (`index.html`) still follow the
@@ -557,6 +557,35 @@ Always follow these when adding or editing events — they exist because of spec
     alone. This extends rule 1 and the "third-party listings are not evidence" lesson: Ronnie's has served a 2017 page as
     current before (see rule 26).
 
+30. **THE CARD'S LOCATION AND THE TEXT'S LOCATION MUST ALWAYS MATCH. Lint with `check_duplicates.py --location-lint`
+    before every commit that touches `events.json`.** Added 2026-12-02 at Alexandra's request, after she spotted id 37
+    (Toddler Storytime, Mill Valley) on the live site still saying "Outdoor Amphitheater" in December. Its notes had
+    said since October that the storytime moves to the Creekside Room for the winter; only the prose was updated. The
+    audit that followed found the same shape on 16 (Mill Valley), whose **address** still read "Old Mill Park
+    Amphitheater", and on 21, 33 and 82 (San Anselmo: venue Imagination Park, prose "moves to the Town Council Chambers
+    from November through March"). 37's Spanish description had also kept the amphitheater after the venue moved.
+    Every other scan passed all five records.
+
+    **The rule: when a place changes, change it everywhere at once:** `venue`, `address`, `description`,
+    `description_es` and `notes`, plus `indoor_outdoor` if it flips. When the source says a program moves for a
+    season, **move the record** (venue and address) for that season and say in the prose where it goes next ("Indoors at
+    the Town Council Chambers through March; back outside in Imagination Park from April"). Never leave the move in the
+    prose alone, and leave an `internal_notes` reminder (plus a phone inbox / open item) to move it back.
+
+    The lint has two halves:
+    - **MOVED-PROSE** (no history needed): the prose says the event moves, relocates or *se traslada* to a place the
+      venue/address does not name. Moves "in bad weather" / "if needed" are ignored.
+    - **STALE-PROSE** (compares with git, `HEAD` by default; pass another revision as `--location-lint <rev>`): the
+      venue or address changed, and `description`, `description_es`, `notes` or the address still names the old place
+      without naming the new one. Prose naming **both** passes, because that is a seasonal explanation. Run it
+      **before** committing, since it compares the working file with the last commit. With no git (the partner's
+      download folder) it says so and runs the first half only.
+
+    Replayed over all 606 saves of `events.json` it flags 13 records, including id 41 (rule 20's South Novato error)
+    and the Piccolo Pavilion leftovers; the rest are street directions that legitimately name a road. **Read each
+    finding; fix the record, never the lint** (rule 28). Self-tests cover both halves, the address case, the weather
+    exception and the id 1000 false alarm ("moving into their first chapter books").
+
 ## Regions (Marin, Napa, Telluride+)
 
 The app has three regions, chosen with the Profile **Region** toggle. Every record's region comes from its `county`
@@ -794,6 +823,10 @@ Required before committing:
 ```bash
 python C:\Users\AWalter\Code\out-and-about-marin\check_duplicates.py --notes-lint --all
 ```
+
+**Also run the location lint before committing** (added 2026-12-02, rule 30): `python check_duplicates.py --location-lint`.
+It fails when a card's venue/address and the place its description, Spanish description or notes describe disagree,
+including a venue changed since the last commit whose old name survives in the text.
 
 **Also run the bilingual lint before committing** (added 2026-09-03):
 

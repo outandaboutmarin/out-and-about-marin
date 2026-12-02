@@ -33,6 +33,7 @@ Usage:
     python check_duplicates.py --quiet      # exit code only (0 clean, 1 findings)
     python check_duplicates.py --venue "Marin City Library"
     python check_duplicates.py --notes-lint [--all]   # rule 19 public-notes leak check
+    python check_duplicates.py --location-lint [REV]  # rule 30: card location vs prose (REV default HEAD)
                                             # also verifies internal_notes has
                                             # not swallowed a control pattern
                                             # BEFORE proposing a sweep candidate:
@@ -851,6 +852,40 @@ def self_test(events):
     expect([e["id"] for e in venue_scan([_retired], "Mill Valley")] == [9002],
            "venue_scan must still surface a RETIRED record - rule 18 asks a different question")
 
+    # --location-lint (rule 30, 2026-12-02). Each half must be able to fire.
+    _mv = {"id": 9101, "event_name": "Toddler Storytime", "venue": "Mill Valley Public Library — Outdoor Amphitheater",
+           "address": "375 Throckmorton Ave, Mill Valley, CA 94941", "town": "Mill Valley", "status": "Active",
+           "cadence": "Weekly", "day": "Wednesday",
+           "notes": "Outdoors at the amphitheater through October; from November, it moves to the Creekside Room.",
+           "description": "Storytime.", "description_es": "Cuentos al aire libre en el Anfiteatro del Parque Old Mill."}
+    expect(any("MOVED-PROSE" in m for _, m in location_lint([_mv])),
+           "MOVED-PROSE must fire: notes move it to the Creekside Room, venue says Amphitheater")
+    _mv_fixed = dict(_mv, venue="Mill Valley Public Library — Creekside Room",
+                     notes="Indoors in the Creekside Room for the winter.")
+    _stale = location_lint([_mv_fixed], [_mv])
+    expect(any("STALE-PROSE" in m and "description_es" in m for _, m in _stale),
+           "STALE-PROSE must fire: venue moved to Creekside, description_es still names the Anfiteatro")
+    _clean = dict(_mv_fixed, description_es="Cuentos en la sala Creekside durante el invierno.")
+    _addr = dict(_clean, address="Old Mill Park Amphitheater, 375 Throckmorton Ave, Mill Valley, CA 94941")
+    expect(any("address" in m for _, m in location_lint([_addr], [dict(_mv, address=_addr["address"])])),
+           "STALE-PROSE must fire when the ADDRESS still names the old place (ids 16/37, 2026-12-02)")
+    expect(not location_lint([_clean], [_mv]), "a fully updated record must pass both halves")
+    _seasonal = dict(_clean, description_es="En la sala Creekside en invierno; de vuelta al Anfiteatro en primavera.")
+    expect(not location_lint([_seasonal], [_mv]),
+           "prose naming BOTH old and new places is a seasonal explanation and must pass")
+    _rain = dict(_clean, notes="Held outside; moves to the Founders Room in bad weather.")
+    expect(not location_lint([_rain]), "a weather-conditional move must not fire")
+    _sa = {"id": 9102, "event_name": "Storytime", "venue": "Imagination Park", "town": "San Anselmo",
+           "address": "541 San Anselmo Ave, San Anselmo, CA 94960", "status": "Active", "notes": "",
+           "description": "Held outside in Imagination Park; from November through March it moves indoors to the Town Council Chambers.",
+           "description_es": "De noviembre a marzo se traslada a la sala del Concejo Municipal."}
+    _sa_hits = [m for _, m in location_lint([_sa])]
+    expect(len(_sa_hits) == 2, "MOVED-PROSE must fire in BOTH languages on the San Anselmo shape (got %d)" % len(_sa_hits))
+    expect(not location_lint([dict(_sa, status="Inactive")]), "a retired record is not linted")
+    expect(not location_lint([dict(_sa, description="A book club for children moving into their first chapter books.",
+                                   description_es="Club de lectura.")]),
+           "'moving into their first chapter books' is not a venue move (id 1000 false alarm)")
+
     print(f"self-test: {checks - len(failures)}/{checks} passed")
     for f in failures:
         print("  FAIL:", f)
@@ -1145,6 +1180,141 @@ def type_lint(events):
     return findings
 
 
+# ---------------------------------------------------------------------------
+# --location-lint (rule 30, added 2026-12-02). The location on the card
+# (`venue` / `address`) and the location the prose describes (`description`,
+# `description_es`, `notes`) must always agree.
+#
+# Found 2026-12-01/02 on the live site: ids 37 and 16 (Mill Valley) and 21, 33,
+# 82 (San Anselmo). Their prose said the program had moved indoors for the
+# winter; the card still sent families to the outdoor venue. Earlier, 37's
+# Spanish description still named the Old Mill Park amphitheater after the
+# English had moved on. Every existing scan passed all five records, because
+# none compared a place in prose with the venue field.
+#
+# Two halves, because the mismatch arrives from two directions:
+#   1. MOVED-PROSE (needs no history): prose says the event moves/relocates TO
+#      a place the venue/address does not name. Weather-conditional moves
+#      ("moves indoors in bad weather") are normal and are ignored.
+#   2. STALE-PROSE (compares with git, HEAD by default): the venue or address
+#      changed since REV, and a prose field still names the OLD place without
+#      naming the new one. A field naming BOTH is an intentional seasonal
+#      explanation ("Indoors at X through March; back in Y from April") and
+#      passes.
+# ---------------------------------------------------------------------------
+_LOC_GENERIC = set("""the and with from into that this their they there then when what
+indoors inside outside outdoors outdoor indoor room rooms library public center centre
+park hall main north south east west county marin city town community area building
+avenue street road drive lane blvd ave way plaza new location site its our your address
+sala biblioteca parque centro calle avenida aire libre bajo techo interior nueva
+""".split())
+# English word -> Spanish word a description_es would use for the same place.
+_LOC_ES = {"amphitheater": "anfiteatro", "amphitheatre": "anfiteatro",
+           "outdoor": "aire libre", "garden": "jardin", "beach": "playa",
+           "church": "iglesia", "museum": "museo", "school": "escuela",
+           "council": "concejo", "chambers": "concejo"}
+_LOC_WEATHER = re.compile(r"weather|rain|wet|bad|if needed|permitting|storm|"
+                          r"clima|lluvia|si es necesario|mal tiempo", re.I)
+_LOC_MOVE = [
+    re.compile(r"\b(?:moves?|moved|relocat(?:es|ed)|(?:is|are) now held)"
+               r"(?:\s+(?:indoors|inside|outdoors|outside|back))?\s+(?:to|into)\s+"
+               r"(?P<place>[^.;:|]+)", re.I),
+    re.compile(r"\bse\s+traslad\w*\s+(?:a|al)\s+(?P<place>[^.;:|]+)", re.I),
+]
+_LOC_FIELDS = ("description", "description_es", "notes")
+
+
+def _loc_words(s):
+    return {w for w in re.findall(r"[a-z]{4,}", _lint_fold(s)) if w not in _LOC_GENERIC}
+
+
+def _loc_own(e):
+    return _lint_fold(" ".join(str(e.get(k) or "") for k in (
+        "venue", "address", "town", "organization", "event_name", "event_name_es")))
+
+
+def _loc_names(text, words):
+    """True if folded `text` names any of `words` (or its Spanish form)."""
+    t = _lint_fold(text)
+    for w in words:
+        for form in {w, _LOC_ES.get(w, w)}:
+            if re.search(r"\b" + re.escape(form) + r"\b", t):
+                return True
+    return False
+
+
+def location_lint(events, previous=None):
+    """[(event, message)]. `previous` is the event list at the comparison
+    revision (None skips the stale-prose half)."""
+    out = []
+    for e in events:
+        if not _renders(e):
+            continue
+        venue_words = _loc_words(str(e.get("venue") or "") + " " + str(e.get("address") or ""))
+        # 1. MOVED-PROSE
+        for f in _LOC_FIELDS:
+            for s in _sentences(e.get(f)):
+                if _LOC_WEATHER.search(s):
+                    continue
+                for rx in _LOC_MOVE:
+                    for m in rx.finditer(s):
+                        place = _loc_words(m.group("place"))
+                        if place and not _loc_names(" ".join(venue_words), place) \
+                                and not (place & venue_words):
+                            out.append((e, "MOVED-PROSE: %s says it moves to %r, but the "
+                                           "venue is %r" % (f, m.group("place").strip()[:60],
+                                                            e.get("venue"))))
+    # 2. STALE-PROSE
+    if previous is not None:
+        prev = {p.get("id"): p for p in previous if isinstance(p, dict)}
+        for e in events:
+            p = prev.get(e.get("id"))
+            if not p or not _renders(e):
+                continue
+            if (p.get("venue"), p.get("address")) == (e.get("venue"), e.get("address")):
+                continue
+            # Words that identified the OLD place and are not part of the new
+            # venue, town, organiser or name. The address is deliberately left
+            # out of this exclusion and checked below like the prose: on
+            # 2026-12-02 ids 16/37 moved venue to the Creekside Room while the
+            # address still read "Old Mill Park Amphitheater, 375 Throckmorton".
+            keep = _lint_fold(" ".join(str(e.get(k) or "") for k in (
+                "venue", "town", "organization", "event_name", "event_name_es")))
+            old_v = {w for w in _loc_words(p.get("venue") or "") if w not in keep}
+            old_a = {w for w in _loc_words(str(p.get("address") or "").split(",")[0])
+                     if w not in keep and w not in _loc_words(e.get("address") or "")}
+            new = {w for w in _loc_words(str(e.get("venue") or "") + " " +
+                                         str(e.get("address") or "").split(",")[0])
+                   if w not in _loc_own(p)}
+            for f in _LOC_FIELDS + ("address",):
+                txt = str(e.get(f) or "")
+                # The address is only tested for leftover OLD-VENUE words; its
+                # unchanged street parts are not a stale place.
+                old = old_v if f == "address" else (old_v | old_a)
+                if old and _loc_names(txt, old) and not (new and _loc_names(txt, new)):
+                    out.append((e, "STALE-PROSE: venue changed from %r to %r, but %s still "
+                                   "names the old place and not the new one"
+                                % (p.get("venue"), e.get("venue"), f)))
+    return out
+
+
+def _events_at(rev):
+    """The event list in events.json at git revision `rev`, or None if git or
+    the revision is unavailable (e.g. the partner's download folder)."""
+    import subprocess, json, os
+    try:
+        here = os.path.dirname(os.path.abspath(__file__))
+        raw = subprocess.run(["git", "show", rev + ":events.json"], cwd=here,
+                             capture_output=True, timeout=60)
+        if raw.returncode != 0:
+            return None
+        d = json.loads(raw.stdout.decode("utf-8"))
+        return d["events"] if isinstance(d, dict) else d
+    except Exception:
+        return None
+
+
+
 def main():
     data = events_io.load_events()
     events = data["events"]
@@ -1211,6 +1381,25 @@ def main():
         print("\nRead this whole list before proposing anything here. Match on "
               "day+time+cadence, NOT on the event name — see rule 18 in CLAUDE.md.")
         sys.exit(0)
+
+    if "--location-lint" in sys.argv:
+        i = sys.argv.index("--location-lint")
+        rev = sys.argv[i + 1] if i + 1 < len(sys.argv) and not sys.argv[i + 1].startswith("--") else "HEAD"
+        prev = _events_at(rev)
+        rows = location_lint(events, prev)
+        print("REMINDER: the card's location (venue/address) and the location the")
+        print("description, description_es and notes describe must agree. See rule 30.\n")
+        if prev is None:
+            print("(git revision %r unavailable: STALE-PROSE half skipped, MOVED-PROSE only)\n" % rev)
+        else:
+            print("(venue/address changes compared against %s)\n" % rev)
+        for e, msg in rows:
+            print("  id %-5s %s" % (e.get("id"), str(e.get("event_name"))[:50]))
+            print("          %s" % msg)
+        print("\n%d finding(s)." % len(rows))
+        if not rows:
+            print("Clean: every card's location matches what its text says.")
+        sys.exit(1 if rows else 0)
 
     if "--bilingual-lint" in sys.argv:
         rows = bilingual_lint(events)
