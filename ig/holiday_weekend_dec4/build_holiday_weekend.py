@@ -101,9 +101,12 @@ td.w{{text-align:right;padding-right:36px;color:#4A577A;font-weight:300;white-sp
 .cta{{margin-top:28px;border:3px dashed {NAVY};border-radius:20px;padding:26px 36px;display:flex;justify-content:space-between;font-size:30px}}
 .cta b{{letter-spacing:5px;font-weight:600}}
 """
-def dayslide(abbr,num,name,rows,label,page,total,cont=""):
-    rh=86 if len(rows)<=7 else (57 if len(rows)<=13 else (53 if len(rows)<=14 else (43 if len(rows)<=18 else (41 if len(rows)<=19 else (39 if len(rows)<=21 else 37)))))
-    fs=31 if len(rows)<=9 else (29 if len(rows)<=13 else 25)
+def dayslide(abbr,num,name,rows,label,page,total,cont="",rh=None,fs=None):
+    rh_auto=86 if len(rows)<=7 else (57 if len(rows)<=13 else (53 if len(rows)<=14 else (43 if len(rows)<=18 else (41 if len(rows)<=19 else (39 if len(rows)<=21 else 37)))))
+    fs_auto=31 if len(rows)<=9 else (29 if len(rows)<=13 else 25)
+    # 2026-12-02 (Alexandra): short lists can pass rh/fs to fill the slide instead of
+    # leaving space at the bottom; the table is sized to match the fullest slide (22 x 37 px).
+    rh=rh or rh_auto; fs=fs or fs_auto
     trs="".join(f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n)}</td><td class="w">{html.escape(w)}</td></tr>' for t,n,w in rows)
     bow=f'<svg class="bow" width="58" height="46" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
     deco=f'<svg style="position:absolute;right:40px;top:210px" width="160" height="200">{flake(110,60,34,"#C7CEDD",1,3)}{flake(40,150,20,"#C7CEDD",1,2.5)}</svg>'
@@ -132,8 +135,8 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div class="sub" style="margin-top:44px">Storytimes, playgroups, markets and holiday happenings all over Marin. Filter by your town, your kids' ages, the day and the cost. Link in bio.</div>
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
 slides=[cover,
- dayslide("FRI","4","Friday",FRI,"8 EVENTS",2,T),
+ dayslide("FRI","4","Friday",FRI,"8 EVENTS",2,T,rh=101,fs=32),
  dayslide("SAT","5","Saturday",SAT1+SAT2,"22 EVENTS",3,T),
- dayslide("SUN","6","Sunday",SUN1+SUN2,"15 EVENTS",4,T),
+ dayslide("SUN","6","Sunday",SUN1+SUN2,"15 EVENTS",4,T,rh=54,fs=29),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
