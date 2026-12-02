@@ -444,7 +444,7 @@
       "address": "Old Mill Park Amphitheater, 375 Throckmorton Ave, Mill Valley, CA 94941",
       "ages": "0-5 yrs",
       "cost": "Free",
-      "indoor_outdoor": "Outdoor",
+      "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
       "cadence": "Weekly",
       "season_start": "",
@@ -907,7 +907,7 @@
       "address": "Old Mill Park Amphitheater, 375 Throckmorton Ave, Mill Valley, CA 94941",
       "ages": "0-5 yrs",
       "cost": "Free",
-      "indoor_outdoor": "Outdoor",
+      "indoor_outdoor": "Indoor",
       "active_sedentary": "Both",
       "cadence": "Weekly",
       "season_start": "",
@@ -922,7 +922,7 @@
       "notes": "Indoors in the Creekside Room for the winter. skip: 2026-11-11",
       "location_group": "Mill Valley",
       "event_name_es": "Toddler Storytime with Miranda",
-      "description_es": "Cuentos para niños pequeños al aire libre en el Anfiteatro del Parque Old Mill los miércoles con Miranda.",
+      "description_es": "Cuentos interactivos con libros, canciones e historias. Desarrolla las primeras habilidades de lectura a través del ritmo, la repetición y el movimiento. Los adultos aprenden formas sencillas de apoyar el aprendizaje en casa. No es necesario inscribirse.",
       "internal_notes": "Venue label normalized 2026-07-29 (was 'Old Mill Park Amphitheater') to match the ~20 other Mill Valley records for this same location. Aug 3-12 2026 these programs temporarily moved to the library's Smart Garden per libcal. 2026-10-01 (sweep 2026-09-30, Alexandra approved): MV library closed Wed Nov 11 (Veterans Day). 2026-10-08: Indoor move note added (Oct 8 sweep). 2026-12-01 (Pacific): venue changed from Outdoor Amphitheater to Creekside Room at Alexandra's request; LibCal lists the Creekside Room for Dec 2, 7 and 9. Move back to the amphitheater (and update notes) when LibCal shows it outdoors again, probably spring."
     },
     {
