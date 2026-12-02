@@ -24,7 +24,7 @@ Link in bio
 
 ## First comment
 
-Three days, two lightings a night, and Santa in at least four places. Are you a one-big-outing family or an all-three-days family?
+Gift list status: not started, halfway, or wrapped and smug?
 
 ## Events on the slides (ids)
 Fri: 2001, 2216, 2208, 1862, 2158, 2002, 2047, 2180. Sat: 711, 1872, 2102, 2138, 2202, 1754, 2003, 2181, 2007, 2217, 2128, 2036, 2186,
