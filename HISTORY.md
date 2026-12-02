@@ -486,6 +486,8 @@ self-test 101/101; `check_docs.py` clean; duplicate scan 3 known findings.
   Later the same day (Alexandra): bigger text where there was room, Friday 32 px (35 and 33 wrapped names) and Sunday
   29 px, rows stretched so all three day slides end at the same place (`dayslide(..., rh=, fs=)` overrides); Saturday
   stays 25 px. Holiday lights about 60% bigger (thicker string) and the date-badge bow about 65% bigger.
+  **Scheduled for Thu Dec 3, 4:30 PM PT** (Metricool 451376333, created 9:50 AM Dec 2); its five images, caption and
+  first comment were checked against the final files (identical md5s).
 
 ## 2026-12-01 (desktop): weekly sweep, Dec 2 - Jan 4 (built, awaiting review)
 

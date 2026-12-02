@@ -1,7 +1,6 @@
 # Holiday weekend #1 carousel (Fri Dec 4 - Sun Dec 6), drafted 2026-12-01 on the phone
 
-Slides: slide-1 (cover) to slide-5 (end), 1080x1350, approved by Alexandra. NOT scheduled yet (no time chosen; Metricool
-hit its account limit on Nov 29, so check the plan before scheduling). Rebuild: `python3 build_holiday_weekend.py`
+Slides: slide-1 (cover) to slide-5 (end), 1080x1350, approved by Alexandra. Scheduled Thu Dec 3, 4:30 PM PT (Metricool 451376333). Rebuild: `python3 build_holiday_weekend.py`
 (writes deck.html), then `NODE_PATH=$(npm root -g) node render_slides.js` (writes slide-N.png).
 
 Cover: kicker "Holiday weekend #1 in Marin" (wrapped, above the tree), headline "Tinsel, trees and *tons to do.*"
