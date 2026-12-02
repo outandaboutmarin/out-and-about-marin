@@ -483,6 +483,9 @@ self-test 101/101; `check_docs.py` clean; duplicate scan 3 known findings.
   Book Festival (Fri, Sat), *Holidaze!* (Sat), candlelight choral (Sun), West End Santa moved to 1-3 PM. Builder tweaks:
   time column padding, a 37 px row height for 22 rows. Caption says 45; **first comment changed** to "Gift list status:
   not started, halfway, or wrapped and smug?" Still **not scheduled** (no time chosen).
+  Later the same day (Alexandra): bigger text where there was room, Friday 32 px (35 and 33 wrapped names) and Sunday
+  29 px, rows stretched so all three day slides end at the same place (`dayslide(..., rh=, fs=)` overrides); Saturday
+  stays 25 px. Holiday lights about 60% bigger (thicker string) and the date-badge bow about 65% bigger.
 
 ## 2026-12-01 (desktop): weekly sweep, Dec 2 - Jan 4 (built, awaiting review)
 
