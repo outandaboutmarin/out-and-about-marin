@@ -51,7 +51,7 @@ def flake(x,y,s,c,o=1,w=2):
 def garland(width,dark):
     # string of lights along the top
     pts=[]; n=13
-    path=f'<path d="M -10 18 Q {width*0.25} 70 {width*0.5} 30 T {width+10} 22" stroke="{ "#5A6A8C" if dark else "#9AA6BF"}" stroke-width="2.5" fill="none"/>'
+    path=f'<path d="M -10 18 Q {width*0.25} 70 {width*0.5} 30 T {width+10} 22" stroke="{ "#5A6A8C" if dark else "#9AA6BF"}" stroke-width="3.5" fill="none"/>'
     cols=[GOLD,RED,PINE,GOLD,"#7FA6C9"]
     bulbs=""
     import math
@@ -61,8 +61,8 @@ def garland(width,dark):
         if t<0.5: y=18+ (1-(2*t-1)**2)*40 if False else 18+52*math.sin(math.pi*t*2)*0.9
         else: y=30+ -8*math.sin(math.pi*(t-0.5)*2)
         c=cols[i%len(cols)]
-        bulbs+=f'<g transform="translate({x:.0f},{y+6:.0f}) rotate({(i%3-1)*12})"><rect x="-5" y="-6" width="10" height="8" rx="2" fill="#8892A8"/><ellipse cx="0" cy="12" rx="9" ry="13" fill="{c}"/></g>'
-    return f'<svg class="garland" width="{width}" height="110" viewBox="0 0 {width} 110">{path}{bulbs}</svg>'
+        bulbs+=f'<g transform="translate({x:.0f},{y+6:.0f}) rotate({(i%3-1)*12})"><rect x="-8" y="-9" width="16" height="13" rx="3" fill="#8892A8"/><ellipse cx="0" cy="19" rx="14.5" ry="21" fill="{c}"/></g>'
+    return f'<svg class="garland" width="{width}" height="140" viewBox="0 0 {width} 140">{path}{bulbs}</svg>'
 def tree(x,y,s,c,o,sw=3):
     return f'<g transform="translate({x},{y}) scale({s})" fill="none" stroke="{c}" stroke-width="{sw/s:.2f}" stroke-linejoin="round" opacity="{o}"><path d="M0 -120 L45 -60 L22 -60 L60 -10 L30 -10 L70 40 L-70 40 L-30 -10 L-60 -10 L-22 -60 L-45 -60 Z"/><line x1="0" y1="40" x2="0" y2="62"/><path d="M0 -138 l5 11 12 1 -9 8 3 12 -11 -7 -11 7 3 -12 -9 -8 12 -1z" fill="url(#silver)" stroke="#FFFFFF" stroke-width="{0.8/s:.2f}"/><g stroke="#FFFFFF" stroke-linecap="round" stroke-width="{1.4/s:.2f}" opacity=".9"><line x1="18" y1="-146" x2="18" y2="-134"/><line x1="12" y1="-140" x2="24" y2="-140"/><line x1="-20" y1="-150" x2="-20" y2="-142"/><line x1="-24" y1="-146" x2="-16" y2="-146"/><line x1="-16" y1="-118" x2="-16" y2="-112"/><line x1="-19" y1="-115" x2="-13" y2="-115"/><line x1="22" y1="-120" x2="22" y2="-114"/><line x1="19" y1="-117" x2="25" y2="-117"/></g></g>'
 CSS=f"""
@@ -89,7 +89,7 @@ body{{background:#555;font-family:'Jost',sans-serif}}
 .badge{{width:156px;height:152px;background:{NAVY};color:#fff;border-radius:18px;transform:rotate(-3deg);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}}
 .badge b{{font-size:27px;letter-spacing:4px;font-weight:600}}
 .badge span{{font-family:'Playfair Display',serif;font-size:64px;line-height:1}}
-.badge .bow{{position:absolute;top:-18px;right:-14px}}
+.badge .bow{{position:absolute;top:-34px;right:-30px}}
 .dayname{{font-family:'Playfair Display',serif;font-style:italic;font-size:110px;line-height:.95}}
 .meta{{letter-spacing:5px;font-size:27px;margin-bottom:12px;color:#334}}
 table{{width:100%;border-collapse:collapse;background:#E5E8F0;border-radius:22px;overflow:hidden}}
@@ -108,7 +108,7 @@ def dayslide(abbr,num,name,rows,label,page,total,cont="",rh=None,fs=None):
     # leaving space at the bottom; the table is sized to match the fullest slide (22 x 37 px).
     rh=rh or rh_auto; fs=fs or fs_auto
     trs="".join(f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n)}</td><td class="w">{html.escape(w)}</td></tr>' for t,n,w in rows)
-    bow=f'<svg class="bow" width="58" height="46" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
+    bow=f'<svg class="bow" width="96" height="76" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
     deco=f'<svg style="position:absolute;right:40px;top:210px" width="160" height="200">{flake(110,60,34,"#C7CEDD",1,3)}{flake(40,150,20,"#C7CEDD",1,2.5)}</svg>'
     return f'''<div class="slide light" style="--rh:{rh}px;--fs:{fs}px;padding:118px 70px 0">{garland(1080,False)}{deco}
 <div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Holiday weekend</div></div>
