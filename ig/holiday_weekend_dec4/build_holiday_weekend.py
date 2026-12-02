@@ -24,6 +24,7 @@ SAT2=[("11:30–3:30 PM","Rocking Holiday Art Show","Mill Valley"),
 ("1–4 PM","Santa Selfies & Hot Cocoa","Fairfax"),
 ("1–6 PM","Holiday of Lights","San Rafael"),
 ("1:30–3 PM","Gingerbread Decorating","Tiburon"),
+("2 PM","Holidaze! Holiday Chorus","San Rafael"),
 ("2–5 PM","Tiburon Holiday Festival","Tiburon"),
 ("2–5 PM","Ross Winterfest","Ross"),
 ("4–7:30 PM","Novato Tree Lighting","Novato"),
@@ -34,12 +35,13 @@ SUN1=[("9–10:30 AM","Sensory Santa at The Village","Corte Madera"),
 ("10 AM–4 PM","Muir Beach Holiday Arts Fair","Muir Beach"),
 ("11 AM–2 PM","Gingerbread House Party","Mill Valley"),
 ("11 AM–2 PM","Festival of Lights","San Rafael"),
-("11 AM–2 PM","Santa at West End Nursery","San Rafael"),
 ("11 AM–4 PM","Marin, Local for the Holidays","Ross")]
 SUN2=[("11 AM–6 PM","Holiday Magic on Magnolia","Larkspur"),
+("1–3 PM","Santa at West End Nursery","San Rafael"),
 ("1–3 PM","Santa Arrives by Boat","Marshall"),
 ("1–4:30 PM","Winterfest","Mill Valley"),
 ("3–5 PM","San Anselmo Chanukah Festival","San Anselmo"),
+("4 PM","Holiday Choral by Candlelight","San Rafael"),
 ("5 PM","Chanukah Celebration of Light","Mill Valley"),
 ("5 PM","Grand Menorah Lighting","Novato"),
 ("5–6:30 PM","Menorah Lighting & Gelt Drop","San Rafael")]
@@ -100,7 +102,7 @@ td.w{{text-align:right;padding-right:36px;color:#4A577A;font-weight:300;white-sp
 .cta b{{letter-spacing:5px;font-weight:600}}
 """
 def dayslide(abbr,num,name,rows,label,page,total,cont=""):
-    rh=86 if len(rows)<=7 else (57 if len(rows)<=13 else (53 if len(rows)<=14 else (43 if len(rows)<=18 else (41 if len(rows)<=19 else 39))))
+    rh=86 if len(rows)<=7 else (57 if len(rows)<=13 else (53 if len(rows)<=14 else (43 if len(rows)<=18 else (41 if len(rows)<=19 else (39 if len(rows)<=21 else 37)))))
     fs=31 if len(rows)<=9 else (29 if len(rows)<=13 else 25)
     trs="".join(f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n)}</td><td class="w">{html.escape(w)}</td></tr>' for t,n,w in rows)
     bow=f'<svg class="bow" width="58" height="46" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
@@ -131,7 +133,7 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
 slides=[cover,
  dayslide("FRI","4","Friday",FRI,"8 EVENTS",2,T),
- dayslide("SAT","5","Saturday",SAT1+SAT2,"21 EVENTS",3,T),
- dayslide("SUN","6","Sunday",SUN1+SUN2,"14 EVENTS",4,T),
+ dayslide("SAT","5","Saturday",SAT1+SAT2,"22 EVENTS",3,T),
+ dayslide("SUN","6","Sunday",SUN1+SUN2,"15 EVENTS",4,T),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
