@@ -450,6 +450,40 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-01 to 2026-12-02 (phone session)
+
+Health at the end: `events.json` 642 events, max id 2219; notes-lint, bilingual-lint and the new location-lint clean;
+self-test 101/101; `check_docs.py` clean; duplicate scan 3 known findings.
+
+- **Dapper Dog (2202):** the unnamed "great cause" question closed by Alexandra (not pursued; inbox entry for item 58).
+- **Mill Valley storytimes indoors.** Alexandra spotted Toddler Storytime with Miranda (37) still showing the Outdoor
+  Amphitheater in December. LibCal puts it and Ingrid's Spanish Storytime (16) in the **Creekside Room**; both moved
+  (venue, notes, Indoor), 37's Spanish description no longer says outdoors, and both addresses no longer begin "Old Mill
+  Park Amphitheater". Holiday cancellations from LibCal added as skips: 16 (Dec 21, 28, Jan 4, Jan 18 MLK closure),
+  37 and 1417 (Dec 23, 30). **Left alone at Alexandra's call:** Family Storytime (18) has no Saturday sessions on LibCal
+  in January, and Storyteller Spotlight (965) none on Jan 7; recheck next sweep.
+- **Location audit and rule 30 (`--location-lint`).** Alexandra asked for an audit of card-vs-text location mismatches
+  and a control. Found the same shape at San Anselmo: 21, 33 and 82 said in prose that they move to the Town Council
+  Chambers November-March while the card said Imagination Park; moved for the winter (525 San Anselmo Ave, Indoor), with
+  "back outside in Imagination Park from April" in both languages. New `check_duplicates.py --location-lint`
+  (MOVED-PROSE and STALE-PROSE halves, address included), 9 new self-tests, replayed over all 606 saves of `events.json`
+  (catches 16/37, id 41's South Novato and the Piccolo Pavilion leftovers). Written up as rule 30; added to the cloud
+  and processing check lists. **April 2027 reminder** to move 16, 21, 33, 37, 82 back outdoors is in the phone inbox.
+- **Children's Book Festival at Friends Books San Rafael** (2214-2217, Wed Dec 2 - Sat Dec 5, 10:30-4:30, 1016 C St,
+  ages 0-12; cider and cookies Saturday), from a Nextdoor flyer, confirmed on friendsbookssanrafael.com/events (its
+  "Tuesday, December 2" is a typo; the flyer says Dec 1-5, and Dec 1 was over when added).
+- **Marin Mommies Dec 4-6 post** (discovery only, each item checked with the organiser): added Mayflower Chorus
+  *Holidaze!* Sat 2 PM matinee (2218, Marin Center Showcase Theatre) and Marin Symphony Holiday Choral Concert by
+  Candlelight Sun 4 PM (2219, St. Raphael Church). **Skipped by Alexandra:** Marin Ballet Nutcracker (Dec 5-6, 1 and 5 PM,
+  Novato High; confirmed on marinballet.org/events via headless Chromium, Cloudflare blocks curl). Not added: The Secret
+  Garden (only a senior matinee that weekend, ages 9+), out-of-county items. Fixes: Santa at West End Nursery (2011) now
+  **Sun Dec 6, 1-3 PM** per the nursery homepage (was 11-2) and Free (Santa Cop toy drive photos); San Anselmo tree
+  lighting (1946) mentions train rides from 4:30 PM.
+- **Holiday weekend #1 carousel (`ig/holiday_weekend_dec4/`)**: now **45 events** (Fri 8, Sat 22, Sun 15): + Children's
+  Book Festival (Fri, Sat), *Holidaze!* (Sat), candlelight choral (Sun), West End Santa moved to 1-3 PM. Builder tweaks:
+  time column padding, a 37 px row height for 22 rows. Caption says 45; **first comment changed** to "Gift list status:
+  not started, halfway, or wrapped and smug?" Still **not scheduled** (no time chosen).
+
 ## 2026-12-01 (desktop): weekly sweep, Dec 2 - Jan 4 (built, awaiting review)
 
 - Phone sync first: nothing pending in the phone inbox; only the daily update and the Home Depot title change (435) since Nov 30.
