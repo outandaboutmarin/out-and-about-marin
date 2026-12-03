@@ -6551,7 +6551,7 @@ function swimInitTopScrollSync() {
 // if a newer build is live it reloads, so a tab left open never runs old code against new data.
 // That is what put Colorado events in the Marin feed on 2026-10-10 (pre-region page + new events.json).
 // Reloads at most once per remote build (sessionStorage guard), so CDN lag cannot cause a loop.
-const APP_BUILD = '2026-12-01.1';
+const APP_BUILD = '2026-12-03.1';
 let lastBuildCheck = 0;
 function checkForNewBuild(force) {
   const now = Date.now();
