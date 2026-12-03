@@ -62,7 +62,7 @@ def station_slide(k,name,where):
         rows+=f'''<div class="row"><div class="dl"><b>{d.strftime('%a')}</b><span>{d.strftime('%b').upper()} {d.day}</span></div>
 <div class="dr"><div class="lab">{lab}</div><div class="track">{bar}<div class="hm" style="left:{pct(hi):.2f}%"></div></div><div class="ticks">{ticks()}</div></div></div>'''
     return f'''<div class="slide" style="padding:62px 72px 0">
-<div class="kick">FLOOD WATCH</div>
+<div class="kick">PRINCE TIDE WATCH</div>
 <div class="pf" style="font-size:96px;font-weight:700;line-height:1.1;margin-top:14px">{name}</div>
 <div style="font-size:30px;color:{MUTED};margin-top:6px">{where} · Fri Dec 4 – Tue Dec 8</div>
 <div style="margin-top:22px">{rows}</div>
