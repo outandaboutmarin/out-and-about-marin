@@ -1,0 +1,89 @@
+"""Tide flooding post, Fri Dec 4 - Tue Dec 8 2026. Same design as the Nov 20 King Tide post.
+Closure window: adjusted tide (NOAA + 1.50 ft, as on the Resources table) at or above 6.9 ft, cosine-interpolated
+between NOAA highs/lows in tides.json, +90 minutes at the end; times rounded to the nearest 5 minutes.
+Checked against the published Nov 20 slides: every window within 5 minutes. Writes deck.html; render_slides.js makes PNGs."""
+import json, math, datetime as dt, html, os
+HERE=os.path.dirname(os.path.abspath(__file__))
+T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
+ADJ, THR, EXTRA = 1.5, 6.9, 90
+DAYS=[dt.date(2026,12,d) for d in range(4,9)]
+AX0, AX1 = 5, 17   # axis 5 AM - 5 PM
+NAVY="#0E1C40"; BLUE="#123E78"; BG="#F3F2EE"; MUTED="#4A4F5C"
+def pts(k):
+    out=[]
+    for d,rows in sorted(T['tides'][k].items()):
+        for hm,typ,v in rows: out.append((dt.datetime.fromisoformat(d+'T'+hm),typ,v))
+    return out
+def r5(t):
+    m=round((t.hour*60+t.minute+t.second/60)/5)*5
+    return dt.datetime.combine(t.date(),dt.time())+dt.timedelta(minutes=m)
+def fmt(t):
+    h=t.hour%12 or 12; ap='AM' if t.hour<12 else 'PM'
+    return f"{h} {ap}" if t.minute==0 else f"{h}:{t.minute:02d} {ap}"
+def day_info(k,day):
+    P=pts(k)
+    cands=[i for i,(th,typ,vh) in enumerate(P) if typ=='H' and th.date()==day]
+    for i in [max(cands,key=lambda j:P[j][2])]:   # the day's highest high
+        th,typ,vh=P[i]; H=vh+ADJ
+        if H<THR: return dict(high=th,h=H,closed=None)
+        def cross(lo):
+            tl,_,vl=lo; vl+=ADJ; f=(THR-vl)/(H-vl); x=math.acos(1-2*f)/math.pi
+            return tl+(th-tl)*x
+        a=r5(cross(P[i-1])); b=r5(cross(P[i+1])+dt.timedelta(minutes=EXTRA))
+        return dict(high=th,h=H,closed=(a,b))
+def pct(t): return (t.hour+t.minute/60-AX0)/(AX1-AX0)*100
+CSS=f"""@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap');
+*{{box-sizing:border-box;margin:0;padding:0}} body{{background:#ccc}}
+.slide{{width:1080px;height:1350px;background:{BG};position:relative;overflow:hidden;font-family:Jost,sans-serif;color:{NAVY};margin-bottom:20px}}
+.kick{{font-weight:600;letter-spacing:7px;font-size:34px;color:{BLUE};display:flex;align-items:center;gap:18px}}
+.kick:before{{content:'';width:26px;height:26px;border-radius:50%;background:{BLUE}}}
+.pf{{font-family:'Playfair Display',serif}}
+.foot{{position:absolute;left:0;right:0;bottom:0;height:94px;background:{NAVY};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 72px}}
+.brand{{font-family:'Playfair Display',serif;font-weight:700;font-size:44px}} .brand small{{font-family:Jost;font-weight:500;font-size:22px;letter-spacing:3px;margin:0 8px}}
+.row{{display:flex;align-items:flex-start;margin-top:30px}}
+.dl{{width:184px}} .dl b{{font-family:'Playfair Display',serif;font-size:52px;font-weight:700;display:block;line-height:1}} .dl span{{font-size:24px;letter-spacing:4px;color:{MUTED}}}
+.dr{{flex:1}} .lab{{font-size:28px;font-weight:500;white-space:nowrap}} .lab b{{color:{BLUE};font-weight:600}}
+.track{{position:relative;height:34px;background:#E5E2DC;border-radius:17px;margin-top:12px}}
+.bar{{position:absolute;top:0;height:34px;background:{BLUE};border-radius:17px}}
+.hm{{position:absolute;top:-8px;width:14px;height:50px;background:#fff;border:3px solid {NAVY};border-radius:4px;transform:translateX(-7px)}}
+.ticks{{position:relative;height:28px;margin-top:6px;font-size:19px;color:{MUTED}}} .ticks span{{position:absolute;transform:translateX(-50%)}}
+"""
+def ticks():
+    return ''.join(f'<span style="left:{(h-AX0)/(AX1-AX0)*100:.2f}%">{fmt(dt.datetime(2026,1,1,h))}</span>' for h in range(AX0+1,AX1,2))
+def station_slide(k,name,where):
+    rows=''
+    for d in DAYS:
+        info=day_info(k,d); hi=info['high']
+        if info['closed']:
+            a,b=info['closed']; lab=f'<b>Closed* {fmt(a)} – {fmt(b)}</b> · High tide {fmt(hi)} · {info["h"]:.1f} ft'
+            bar=f'<div class="bar" style="left:{pct(a):.2f}%;width:{pct(b)-pct(a):.2f}%"></div>'
+        else:
+            lab=f'<b>No closure expected</b> · High tide {fmt(hi)} · {info["h"]:.1f} ft'; bar=''
+        rows+=f'''<div class="row"><div class="dl"><b>{d.strftime('%a')}</b><span>{d.strftime('%b').upper()} {d.day}</span></div>
+<div class="dr"><div class="lab">{lab}</div><div class="track">{bar}<div class="hm" style="left:{pct(hi):.2f}%"></div></div><div class="ticks">{ticks()}</div></div></div>'''
+    return f'''<div class="slide" style="padding:62px 72px 0">
+<div class="kick">FLOOD WATCH</div>
+<div class="pf" style="font-size:96px;font-weight:700;line-height:1.1;margin-top:14px">{name}</div>
+<div style="font-size:30px;color:{MUTED};margin-top:6px">{where} · Fri Dec 4 – Tue Dec 8</div>
+<div style="margin-top:22px">{rows}</div>
+<div style="display:flex;gap:44px;align-items:center;margin-top:40px;font-size:26px;color:{MUTED}">
+<span style="display:flex;align-items:center;gap:14px"><i style="display:inline-block;width:56px;height:24px;border-radius:12px;background:{BLUE}"></i>*Estimated closure</span>
+<span style="display:flex;align-items:center;gap:14px"><i style="display:inline-block;width:14px;height:34px;border:3px solid {NAVY};border-radius:4px;background:#fff"></i>High tide</span></div>
+<div style="font-size:22px;color:{MUTED};margin-top:18px;line-height:1.45">*Est. closures/significant flooding when tides are 6.9 ft or higher. The tide values from the standard tide tables have been amplified to account for the El Niño Kelvin Wave and general sea level rise. Please reference the WET app for more current and precise values.</div>
+<div class="foot"><div class="brand">Out<small>AND</small>About Marin</div></div></div>'''
+cover=f'''<div class="slide" style="padding:72px 88px 0">
+<div style="font-weight:600;letter-spacing:7px;font-size:34px;color:{BLUE}">SWIPE BEFORE YOU DRIVE →</div>
+<div class="kick" style="margin-top:90px">FLOOD ALERT!</div>
+<div class="pf" style="font-size:124px;font-weight:700;line-height:1.08;margin-top:26px">High tides<br>are <i style="font-weight:500;color:{BLUE}">back.</i></div>
+<div class="pf" style="font-size:58px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.25">Plan your mornings around them.</div>
+<div class="pf" style="font-size:84px;font-weight:700;margin-top:60px">Fri Dec 4 – Tue Dec 8</div>
+<div style="font-size:46px;color:{MUTED};margin-top:34px;line-height:1.55">High tides flood <b style="color:{NAVY};font-weight:600">Manzanita</b> and<br><b style="color:{NAVY};font-weight:600">Lucky Drive</b>.<br>Here’s when to steer clear.</div>
+<svg style="position:absolute;left:0;bottom:0" width="1080" height="160"><path d="M0 60 Q270 0 540 50 T1080 40 V160 H0Z" fill="#DCE1E7"/><path d="M0 100 Q300 50 560 95 T1080 90 V160 H0Z" fill="#B9C5D2"/></svg>
+<div style="position:absolute;left:88px;right:88px;bottom:40px;display:flex;justify-content:space-between;align-items:center">
+<div class="brand" style="color:{NAVY}">Out<small>AND</small>About Marin</div><div style="font-size:28px;letter-spacing:2px;color:{MUTED}">outandaboutmarin.com</div></div></div>'''
+slides=[cover, station_slide('tam','Manzanita','Shoreline Hwy at Hwy 101 · Mill Valley'),
+        station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur')]
+open(os.path.join(HERE,'deck.html'),'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
+for k,n in (('tam','Manzanita'),('corte','Lucky Drive')):
+    for d in DAYS:
+        i=day_info(k,d); print(n,d,i['closed'] and tuple(fmt(x) for x in i['closed']),fmt(i['high']),round(i['h'],1))
