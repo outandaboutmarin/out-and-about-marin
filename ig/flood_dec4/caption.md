@@ -17,4 +17,4 @@ Link in bio
 
 ## First comment
 
-Smaller tides, same soggy shoes. What's your go-to rainy-morning plan with the kids?
+Prince Tide survival kit: the WET app, an early alarm and a second coffee. What's in yours?
