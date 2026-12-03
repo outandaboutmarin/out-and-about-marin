@@ -1,8 +1,7 @@
 """Tide flooding post, Fri Dec 4 - Tue Dec 8 2026. Same design as the Nov 20 King Tide post.
 A day shows a closure when its high tide (NOAA + 1.50 ft, as on the Resources table) is 6.9 ft or more. Closure bar
 (Alexandra 2026-12-03): 30 min before the high tide to 90 min after it, rounded to the nearest 5 minutes. Writes deck.html; render_slides.js makes PNGs.
-Render order: slide-1 cover, 2 Manzanita, 3 Lucky Drive, 4 end. After rendering, rename slide-4.png to slide-5.png and copy
-../../assets/flood/tide_nov20_4.jpg (Flood Toolkit, no dates) to slide-4.png."""
+Render order: slide-1 cover, 2 Manzanita, 3 Lucky Drive, 4 Flood Toolkit (rebuilt 2026-12-03 with Tideline Marin added), 5 end."""
 import json, math, datetime as dt, html, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
@@ -93,8 +92,30 @@ end=f'''<div class="slide" style="background:{NAVY};color:#fff;padding:72px 88px
 <div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:36px;font-weight:500">outandaboutmarin.com</div>
 <div style="font-weight:600;letter-spacing:4px;font-size:26px;color:#B9C5D2">LINK IN BIO</div></div>
 <svg style="position:absolute;left:0;bottom:0" width="1080" height="90"><path d="M0 40 Q270 0 540 35 T1080 30 V90 H0Z" fill="#1C2C55"/></svg></div>'''
+def card(icon,title,text,link):
+    return f'''<div style="display:flex;gap:34px;align-items:center;background:#fff;border:2px solid #E5E2DC;border-radius:30px;padding:20px 32px;margin-top:18px">
+<div style="flex:none;width:92px;height:92px;border-radius:50%;background:{NAVY};display:flex;align-items:center;justify-content:center">{icon}</div>
+<div><div class="pf" style="font-size:37px;font-weight:700;line-height:1.15">{title}</div>
+<div style="font-size:24px;color:{MUTED};line-height:1.35;margin-top:4px">{text}</div>
+<div style="font-size:25px;font-weight:600;color:{BLUE};margin-top:6px;display:inline-block;border-bottom:3px solid #C9D3E0">{link}</div></div></div>'''
+SV='width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
+I_PHONE=f'<svg {SV}><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 6.5c1-.8 3-.8 4 0M10 9.5c1 .8 3 .8 4 0M10.5 18h3"/></svg>'
+I_CAM=f'<svg {SV}><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5 21 7v10l-6-3.5"/></svg>'
+I_BELL=f'<svg {SV}><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>'
+I_WAVE=f'<svg {SV}><path d="M3 10c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M12 3v4"/></svg>'
+toolkit=f'''<div class="slide" style="padding:64px 72px 0">
+<div class="kick">FLOOD TOOLKIT</div>
+<div class="pf" style="font-size:62px;font-weight:700;line-height:1.12;margin-top:14px">Self-serve, <i style="font-weight:500;color:{BLUE}">real-time</i><br>resources for tide flooding</div>
+<div style="margin-top:10px">
+{card(I_PHONE,'Weather, Event, Tide (WET) App','Flood alerts for Gate 6½, Manzanita, Lucky Drive and more. Formerly MarinFlood.','weathereventtide.com')}
+{card(I_WAVE,'Tideline Marin','Free forecast of when 17 Marin flood spots will flood or close, with alerts.','tidelinemarin.com')}
+{card(I_CAM,'101N Manzanita Exit Webcam','Live views of the freeway ramp and Shoreline Hwy in Mill Valley.','clubevexia.com/live-web-cams')}
+{card(I_BELL,'King Tide Alert','Free emails 7 days and 48 hours before the Sausalito Bay Trail floods.','kingtidealert.com')}
+</div>
+<div class="pf" style="text-align:center;font-size:40px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.3">Your minivan can do a lot of things.<br><b style="font-style:normal;font-weight:700;color:{NAVY}">Boat</b> is not one of them.</div>
+<div class="foot"><div class="brand">Out<small>AND</small>About Marin</div><div style="font-size:26px;letter-spacing:2px;color:#C9D3E0">outandaboutmarin.com</div></div></div>'''
 slides=[cover, station_slide('tam','Manzanita','Shoreline Hwy at Hwy 101 · Mill Valley'),
-        station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur'), end]
+        station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur'), toolkit, end]
 open(os.path.join(HERE,'deck.html'),'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
 for k,n in (('tam','Manzanita'),('corte','Lucky Drive')):
     for d in DAYS:
