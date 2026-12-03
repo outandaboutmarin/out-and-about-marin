@@ -73,9 +73,9 @@ def station_slide(k,name,where):
 <div class="foot"><div class="brand">Out<small>AND</small>About Marin</div></div></div>'''
 cover=f'''<div class="slide" style="padding:72px 88px 0">
 <div style="font-weight:600;letter-spacing:7px;font-size:34px;color:{BLUE}">SWIPE BEFORE YOU DRIVE →</div>
-<div class="kick" style="margin-top:90px">FLOOD ALERT!</div>
-<div class="pf" style="font-size:124px;font-weight:700;line-height:1.08;margin-top:26px">High tides<br>are <i style="font-weight:500;color:{BLUE}">back.</i></div>
-<div class="pf" style="font-size:58px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.25">Plan your mornings around them.</div>
+<div class="kick" style="margin-top:90px">PRINCE TIDE ALERT!</div>
+<div class="pf" style="font-size:124px;font-weight:700;line-height:1.08;margin-top:26px">Meet the<br><i style="font-weight:500;color:{BLUE}">Prince Tides.</i></div>
+<div class="pf" style="font-size:52px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.25">The King Tides’ little sibling:<br>smaller, shorter, still wet.</div>
 <div class="pf" style="font-size:84px;font-weight:700;margin-top:60px">Fri Dec 4 – Tue Dec 8</div>
 <div style="font-size:46px;color:{MUTED};margin-top:34px;line-height:1.55">High tides flood <b style="color:{NAVY};font-weight:600">Manzanita</b> and<br><b style="color:{NAVY};font-weight:600">Lucky Drive</b>.<br>Here’s when to steer clear.</div>
 <svg style="position:absolute;left:0;bottom:0" width="1080" height="160"><path d="M0 60 Q270 0 540 50 T1080 40 V160 H0Z" fill="#DCE1E7"/><path d="M0 100 Q300 50 560 95 T1080 90 V160 H0Z" fill="#B9C5D2"/></svg>
