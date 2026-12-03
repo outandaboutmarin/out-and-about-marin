@@ -450,6 +450,32 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-02 to 2026-12-03 (phone session, continued)
+
+Health at the end: `events.json` 635 events, max id 2221; notes-lint, bilingual-lint, location-lint and the new
+pill-lint clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 known findings.
+
+- **Events added:** Path of Lights & Tree Lighting, Point Reyes Station (2220, Fri Dec 4, 4-8 PM, tree lighting 6 PM,
+  toy drive); NPD vs NFD Battle of the Bells with Santa, Novato (2221, Sat Dec 12, 10 AM-1 PM, Santa 10-12).
+- **Fixes:** Jolly Thursdays at Marin Country Mart (2141-2143) are 3-5 PM, not 11-5 (descriptions reworded, notes
+  cleared); Downtown San Rafael storytime (24) skips Dec 18, Dec 25, Jan 1, Jan 8 (library flyer); Metta Mama costs
+  shortened to "$35 drop-in or membership · first class free"; Little Angels (743, 744) ages "3mo-5yrs".
+- **Tideline Marin (tidelinemarin.com)** added to Resources → Self Serve Resources (bilingual), build 2026-12-03.1
+  (`9d4642b`), and to the Prince Tides toolkit slide.
+- **Prince Tides flood post (`ig/flood_dec4/`, Dec 4-8)** scheduled **Thu Dec 3, 4:45 PM PT** (Metricool 453087652,
+  images verified by md5). Closure bars are **the high tide −30 min to +90 min**, rounded to 5 min (Alexandra
+  2026-12-03), on any day whose highest high is 6.9 ft or more as shown (+1.50 ft); time axis 7 AM to 12:30 PM.
+- **Pills: max two rows on every card (rule 31, `--pill-lint`).** Alexandra asked that no card show more than two
+  lines of pills (type, ages, cost). Measured every live card in headless Chromium with the Jost font at 375 px in
+  both languages and shortened 16 records' ages/cost (detail moved to notes): 436, 735, 1166, 1445-1449, 1850, 1852,
+  1956, 2167-2169, 2179; 1847 and 1852 times shortened too (`1355756`). **Her calls:** a "Happening now" / "Ended"
+  status pill may make a third row (about 60 cards do while live); 360 px Android widths are not enforced (2170-2174
+  and 26 wrap there). New `check_duplicates.py --pill-lint` models the card row in Python (Jost glyph widths,
+  card-meta = 341 px minus the time column, pill = text + 28 px, gap 3 px); calibrated against the browser on all
+  1,188 card views, never under-counts; flags 22 of the old 24 views (the other two: 735 is out of season, and a
+  faithful render showed the old 1847 fitting after all). **If the card CSS changes, re-measure** with a headless
+  render of `cardHTML()` inside a `.cards-body` div at 375 px. 4 self-tests.
+
 ## 2026-12-01 to 2026-12-02 (phone session)
 
 Health at the end: `events.json` 642 events, max id 2219; notes-lint, bilingual-lint and the new location-lint clean;

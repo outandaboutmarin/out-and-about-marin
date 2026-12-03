@@ -63,7 +63,7 @@ phone session.
   `git checkout -B <session branch> origin/main`. The desktop and the nightly bot push to `main` too, and `next_id()`
   hands out a duplicate id from a stale copy.
 - **Routine event changes go straight to `main`** once the checks pass: `python3 check_duplicates.py`,
-  `--venue "<venue>"` for every new candidate (rule 18), `--notes-lint`, `--bilingual-lint`, `--location-lint` (rule 30). Commit, then
+  `--venue "<venue>"` for every new candidate (rule 18), `--notes-lint`, `--bilingual-lint`, `--location-lint` (rule 30), `--pill-lint` (rule 31). Commit, then
   `git push origin HEAD:main`, then `git push origin HEAD:<session branch>` so the session branch matches (otherwise a
   stop-hook warning about "unpushed commits" keeps firing). Cloud sessions are given a `claude/…` branch by default;
   **this standing instruction is the permission to push to `main`.** App changes (`index.html`) still follow the
@@ -586,6 +586,14 @@ Always follow these when adding or editing events — they exist because of spec
     finding; fix the record, never the lint** (rule 28). Self-tests cover both halves, the address case, the weather
     exception and the id 1000 false alarm ("moving into their first chapter books").
 
+31. **A LIST CARD SHOWS AT MOST TWO ROWS OF PILLS. Lint with `check_duplicates.py --pill-lint` before every commit
+    that touches `events.json`.** Added 2026-12-03 at Alexandra's request ("max two lines"). The card prints `type`,
+    `ages` and `cost` as pills that wrap; long values push them to three or four rows. Keep `ages` and `cost` short
+    ("0-5 yrs", "$60-66", "$250 series · drop-ins OK") and put the detail in `notes` or the description; a long
+    `time` also narrows the row. The lint models the card at **375 px** in English and Spanish. Deliberately not
+    enforced (her calls, 2026-12-03): the "Happening now" / "Ended" status pill may add a third row, and 360 px
+    Android widths. If the card CSS changes, re-measure the model (HISTORY.md 2026-12-03).
+
 ## Regions (Marin, Napa, Telluride+)
 
 The app has three regions, chosen with the Profile **Region** toggle. Every record's region comes from its `county`
@@ -824,7 +832,7 @@ Required before committing:
 python C:\Users\AWalter\Code\out-and-about-marin\check_duplicates.py --notes-lint --all
 ```
 
-**Also run the location lint before committing** (added 2026-12-02, rule 30): `python check_duplicates.py --location-lint`.
+**Also run the location lint before committing** (added 2026-12-02, rule 30): `python check_duplicates.py --location-lint`. **And the pill lint** (added 2026-12-03, rule 31): `python check_duplicates.py --pill-lint`.
 It fails when a card's venue/address and the place its description, Spanish description or notes describe disagree,
 including a venue changed since the last commit whose old name survives in the text.
 
@@ -1064,7 +1072,7 @@ A separate reference dataset reachable from the Resources screen. **Not part of 
 
 Read this first, then the sections above as needed.
 
-**Health 2026-12-02 (phone session)**: `events.json` is **642 events, max id 2219** (the daily update drops past one-offs); notes-lint, bilingual-lint and location-lint (new, rule 30) clean; self-test 101/101; `check_docs.py` clean; duplicate scan 3 findings, all known. (Older health snapshots are in `HISTORY.md`; what changed on Dec 1-2 is its section "2026-12-01 to 2026-12-02 (phone session)".)
+**Health 2026-12-03 (phone session)**: `events.json` is **635 events, max id 2221** (the daily update drops past one-offs); notes-lint, bilingual-lint, location-lint (rule 30) and pill-lint (new, rule 31) clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 findings, all known. (Older health snapshots are in `HISTORY.md`; what changed on Dec 2-3 is its section "2026-12-02 to 2026-12-03 (phone session, continued)".)
 
 (The count moves both ways — the daily job purges expired one-offs, so a fall is the system working. **Re-run the scans rather than trusting a count written here**; a hard-coded count in prose goes stale silently, and this line has been wrong before.) GitHub Pages deploys off `main`, so **committing `events.json` IS publishing** — there is no staging.
 

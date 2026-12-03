@@ -34,6 +34,7 @@ Usage:
     python check_duplicates.py --venue "Marin City Library"
     python check_duplicates.py --notes-lint [--all]   # rule 19 public-notes leak check
     python check_duplicates.py --location-lint [REV]  # rule 30: card location vs prose (REV default HEAD)
+    python check_duplicates.py --pill-lint            # rule 31: card pills fit two rows at 375px
                                             # also verifies internal_notes has
                                             # not swallowed a control pattern
                                             # BEFORE proposing a sweep candidate:
@@ -886,6 +887,17 @@ def self_test(events):
                                    description_es="Club de lectura.")]),
            "'moving into their first chapter books' is not a venue move (id 1000 false alarm)")
 
+    # --pill-lint (rule 31, 2026-12-03). Must fire on a real overflow, pass a fit.
+    _sp = {"id": 9103, "event_name": "Stroller Strides", "type": "Fitness", "status": "Active",
+           "cadence": "Weekly", "day": "Monday", "time": "10:00 AM – 11:00 AM",
+           "ages": "Prenatal & postpartum moms; 0-5 yrs", "cost": "$20 · first class free"}
+    expect(len(pill_lint([_sp])) == 2, "pill-lint must fire on id 1445's old ages, in en and es")
+    expect(not pill_lint([dict(_sp, ages="0-5 yrs")]), "pill-lint must pass id 1445 after the fix")
+    expect(len(pill_lint([dict(_sp, type="Community Event", ages="All ages", cost="From $20",
+                                   time="11:00 AM – 12:30 PM; 2:00 PM – 3:30 PM")])) == 2,
+           "a long time squeezes the pill row: must fire")
+    expect(not pill_lint([dict(_sp, status="Inactive")]), "a retired record is not pill-linted")
+
     print(f"self-test: {checks - len(failures)}/{checks} passed")
     for f in failures:
         print("  FAIL:", f)
@@ -1298,6 +1310,69 @@ def location_lint(events, previous=None):
     return out
 
 
+# --pill-lint (rule 31, added 2026-12-03, Alexandra: "max two lines" of pills).
+# The list card prints type, ages and cost as pills in .card-meta, which wraps.
+# This models that row at 375px (iPhone width) in both languages and flags any
+# card whose pills need a third row. Calibrated against headless Chromium with
+# the Jost font on all 1,188 card views (594 live records x en/es): it never
+# under-counts, and errs one row high on a few near-fits. A "Happening now" /
+# "Ended" status pill is deliberately NOT counted: Alexandra 2026-12-03 accepts
+# a third row while an event is live or ended. 360px Android widths are not
+# checked (her call the same day).
+# Geometry, from index.html: .card-meta width = 341 - card-right width, where
+# card-right = max(day pill ~27.4, time text at 0.72rem Jost 400); a pill is
+# its text at 0.65rem Jost 500 plus 28px (padding, border, dot); gap 3px; a
+# pill wider than the row shrinks to the row and wraps inside itself.
+# If that CSS changes, re-measure (HISTORY.md 2026-12-03) or this check lies.
+_PILL_W = {" ": 3.12, "!": 3.3, "\"": 5.05, "#": 6.55, "$": 6.2, "%": 8.51, "&": 7.34, "'": 3.06, "(": 3.36, ")": 3.36, "*": 6.15, "+": 6.64, ",": 3.26, "-": 2.23, ".": 3.21, "/": 5.75, "0": 6.49, "1": 4.92, "2": 6.28, "3": 5.99, "4": 6.54, "5": 6.2, "6": 6.38, "7": 5.78, "8": 6.02, "9": 6.38, ":": 3.21, ";": 3.69, "<": 6.65, "=": 6.44, ">": 6.65, "?": 6.08, "@": 8.0, "A": 7.17, "B": 6.25, "C": 7.18, "D": 7.28, "E": 5.93, "F": 5.41, "G": 8.22, "H": 7.73, "I": 2.86, "J": 2.87, "K": 6.43, "L": 5.0, "M": 8.76, "N": 8.14, "O": 8.34, "P": 6.01, "Q": 8.52, "R": 6.18, "S": 6.02, "T": 5.24, "U": 6.82, "V": 7.17, "W": 10.6, "X": 6.32, "Y": 6.25, "Z": 5.97, "[": 3.38, "\\": 5.49, "]": 3.38, "^": 5.3, "_": 5.33, "`": 3.9, "a": 5.24, "b": 6.12, "c": 5.03, "d": 6.12, "e": 5.6, "f": 3.21, "g": 6.09, "h": 5.64, "i": 2.77, "j": 2.69, "k": 5.14, "l": 2.56, "m": 8.27, "n": 5.66, "o": 5.86, "p": 6.12, "q": 6.12, "r": 3.85, "s": 4.41, "t": 2.82, "u": 5.66, "v": 4.94, "w": 7.41, "x": 4.83, "y": 4.92, "z": 5.04, "{": 3.6, "|": 3.18, "}": 3.6, "~": 5.97, "¡": 3.3, "·": 3.21, "¿": 6.08, "Á": 7.17, "É": 5.93, "Í": 2.86, "Ñ": 8.14, "Ó": 8.34, "Ú": 6.82, "á": 5.29, "é": 5.6, "í": 2.77, "ñ": 5.66, "ó": 5.86, "ú": 5.66, "ü": 5.66, "–": 7.88, "—": 9.46, "’": 3.1, "…": 9.46}
+_TIME_W = {" ": 3.46, "!": 3.46, "\"": 5.36, "#": 6.97, "$": 6.68, "%": 8.65, "&": 7.77, "'": 3.28, "(": 3.57, ")": 3.57, "*": 6.82, "+": 7.08, ",": 3.55, "-": 2.42, ".": 3.46, "/": 5.93, "0": 6.91, "1": 5.18, "2": 6.55, "3": 6.29, "4": 6.71, "5": 6.5, "6": 6.63, "7": 6.05, "8": 6.29, "9": 6.63, ":": 3.46, ";": 3.8, "<": 7.37, "=": 7.08, ">": 7.37, "?": 6.41, "@": 8.87, "A": 7.6, "B": 6.43, "C": 7.89, "D": 7.83, "E": 6.33, "F": 5.76, "G": 8.93, "H": 8.23, "I": 2.82, "J": 2.76, "K": 6.51, "L": 5.18, "M": 9.33, "N": 8.93, "O": 9.1, "P": 6.31, "Q": 9.1, "R": 6.45, "S": 6.31, "T": 5.36, "U": 7.21, "V": 7.6, "W": 11.4, "X": 6.39, "Y": 6.46, "Z": 6.28, "[": 3.46, "\\": 5.93, "]": 3.46, "^": 5.87, "_": 5.76, "`": 4.32, "a": 5.54, "b": 6.56, "c": 5.5, "d": 6.56, "e": 5.93, "f": 3.29, "g": 6.56, "h": 6.05, "i": 2.99, "j": 2.88, "k": 5.07, "l": 2.65, "m": 8.98, "n": 6.05, "o": 6.29, "p": 6.56, "q": 6.56, "r": 3.95, "s": 4.64, "t": 2.76, "u": 6.05, "v": 5.07, "w": 7.83, "x": 4.84, "y": 5.07, "z": 5.3, "{": 3.58, "|": 3.15, "}": 3.58, "~": 6.62, "¡": 3.46, "·": 3.46, "¿": 6.41, "Á": 7.6, "É": 6.33, "Í": 2.82, "Ñ": 8.93, "Ó": 9.1, "Ú": 7.21, "á": 5.58, "é": 5.93, "í": 2.99, "ñ": 6.05, "ó": 6.29, "ú": 6.05, "ü": 6.05, "–": 8.52, "—": 10.25, "’": 3.17, "…": 10.36}
+_PILL_ES = {"Library": "Biblioteca", "Kids Programs": "Programas infantiles",
+            "Community Event": "Evento comunitario", "Farmers Market": "Mercado agricultores",
+            "Festival": "Festival", "Fitness": "Ejercicio", "Music and Movies": "Música y Películas",
+            "Grown-Ups Only!": "¡Solo para Adultos!"}
+_PILL_REOPEN = re.compile(r"[Rr]eopen(?:ing|s)\s+([A-Z][a-z]+\s+\d{1,2}(?:,\s*\d{4})?)")
+
+
+def _pill_rows(pills, time_text, card=341.0):
+    right = max(27.4, sum(_TIME_W.get(c, 6.5) for c in time_text or ""))
+    meta = card - right
+    rows, x = 1, 0.0
+    for t in pills:
+        w = min(meta, sum(_PILL_W.get(c, 6.0) for c in t) + 28)
+        if x and x + 3 + w > meta + 0.01:
+            rows, x = rows + 1, w
+        else:
+            x = x + (3 if x else 0) + w
+    return rows
+
+
+def _card_pills(e, lang):
+    typ = e.get("type")
+    if lang == "es":
+        typ = _PILL_ES.get(typ, typ)
+    pills = [str(typ or ""), str(e.get("ages") or ""), str(e.get("cost") or "")]
+    if e.get("status") == "Temp. closed":
+        m = _PILL_REOPEN.search(e.get("notes") or "")
+        pills.append("Closed · Reopens " + m.group(1) if m else "Temp. closed")
+    elif e.get("status") == "Temp. paused":
+        pills.append("Pausado temporalmente" if lang == "es" else "Temporarily Paused")
+    return pills
+
+
+def pill_lint(events):
+    """Return [(event, lang, rows, pills)] for live cards needing 3+ pill rows."""
+    out = []
+    for e in events:
+        if not _renders(e):
+            continue
+        for lang in ("en", "es"):
+            pills = _card_pills(e, lang)
+            n = _pill_rows(pills, e.get("time"))
+            if n > 2:
+                out.append((e, lang, n, pills))
+    return out
+
+
 def _events_at(rev):
     """The event list in events.json at git revision `rev`, or None if git or
     the revision is unavailable (e.g. the partner's download folder)."""
@@ -1381,6 +1456,17 @@ def main():
         print("\nRead this whole list before proposing anything here. Match on "
               "day+time+cadence, NOT on the event name — see rule 18 in CLAUDE.md.")
         sys.exit(0)
+
+    if "--pill-lint" in sys.argv:
+        rows = pill_lint(events)
+        print("REMINDER: a list card shows at most two rows of pills (type, ages,")
+        print("cost) at 375px. Shorten ages/cost; the detail goes in notes. Rule 31.\n")
+        for e, lang, n, pills in rows:
+            print("  id %-5s %s  %d rows  ages %r  cost %r" % (e.get("id"), lang, n, pills[1], pills[2]))
+        print("\n%d finding(s)." % len(rows))
+        if not rows:
+            print("Clean: every card's pills fit on two rows.")
+        sys.exit(1 if rows else 0)
 
     if "--location-lint" in sys.argv:
         i = sys.argv.index("--location-lint")
