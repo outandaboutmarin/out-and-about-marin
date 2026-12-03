@@ -1,7 +1,7 @@
 # Prince Tides flood post (Fri Dec 4 - Tue Dec 8), drafted on the phone 2026-12-03
 
 Slides: slide-1 cover "Meet the Prince Tides.", slide-2 Manzanita, slide-3 Lucky Drive, slide-4 Flood Toolkit (copy of
-assets/flood/tide_nov20_4.jpg), slide-5 end slide. NOT scheduled yet.
+assets/flood/tide_nov20_4.jpg), slide-5 end slide. Scheduled Thu Dec 3, 4:45 PM PT (Metricool 453087652); images verified against the final slides.
 
 ## Caption
 
