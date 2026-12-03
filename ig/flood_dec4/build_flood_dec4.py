@@ -112,7 +112,7 @@ toolkit=f'''<div class="slide" style="padding:64px 72px 0">
 {card(I_CAM,'101N Manzanita Exit Webcam','Live views of the freeway ramp and Shoreline Hwy in Mill Valley.','clubevexia.com/live-web-cams')}
 {card(I_BELL,'King Tide Alert','Free emails 7 days and 48 hours before the Sausalito Bay Trail floods.','kingtidealert.com')}
 </div>
-<div class="pf" style="text-align:center;font-size:40px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.3">Your minivan can do a lot of things.<br><b style="font-style:normal;font-weight:700;color:{NAVY}">Boat</b> is not one of them.</div>
+<div class="pf" style="text-align:center;font-size:40px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.3">Bookmark these now.<br><b style="font-style:normal;font-weight:700;color:{NAVY}">Thank yourself Friday morning.</b></div>
 <div class="foot"><div class="brand">Out<small>AND</small>About Marin</div><div style="font-size:26px;letter-spacing:2px;color:#C9D3E0">outandaboutmarin.com</div></div></div>'''
 slides=[cover, station_slide('tam','Manzanita','Shoreline Hwy at Hwy 101 · Mill Valley'),
         station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur'), toolkit, end]
