@@ -8,7 +8,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
 ADJ, THR, EXTRA = 1.5, 6.9, 90
 DAYS=[dt.date(2026,12,d) for d in range(4,9)]
-AX0, AX1 = 7, 12   # axis 7 AM - noon (Alexandra 2026-12-03)
+AX0, AX1 = 8, 13   # axis 8 AM - 1 PM (Alexandra 2026-12-03)
 NAVY="#0E1C40"; BLUE="#123E78"; BG="#F3F2EE"; MUTED="#4A4F5C"
 def pts(k):
     out=[]
