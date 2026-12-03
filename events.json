@@ -18222,14 +18222,14 @@
       "event_name_es": "Serie de yoga infantil de otoño (de preescolar a 2.º grado)",
       "type": "Kids Programs",
       "ages": "4-8 yrs",
-      "cost": "$250 series · drop-ins OK",
+      "cost": "$35/class or $250/series",
       "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
       "registration": "Book on the Metta Yoga app or website",
       "description": "Kids yoga with Stacey Capobianco: poses, games, storytelling and playful breathing that build balance, strength, flexibility and body awareness, and help kids manage big feelings. Designed for ages 4-8. Parents are welcome to drop off.",
       "description_es": "Yoga para niños con Stacey Capobianco: posturas, juegos, cuentos y respiración divertida para desarrollar equilibrio, fuerza, flexibilidad y conciencia corporal, y para ayudar a los niños a manejar sus emociones. Para niños de 4 a 8 años. Los padres pueden dejar a sus hijos en la clase.",
       "website": "https://www.mettayogastudio.com/mama",
-      "notes": "Drop-ins welcome: ask Metta for the drop-in price. Class size is limited. Parents are welcome to drop off. skip: 2026-11-23",
+      "notes": "$35 a class or $250 for the series. Class size is limited. Parents are welcome to drop off. skip: 2026-11-23",
       "partner": true,
       "logo": "assets/ads/metta_mark_240.png",
       "contact": {
@@ -18241,7 +18241,7 @@
       "socials": {
         "instagram": "mettamamamarin"
       },
-      "internal_notes": "Added 2026-11-27 at Alexandra's request ('add in the weekly fall kids yoga because it allows drop in'); first Metta partner listing, before the Featured card goes live. Source: mettayogastudio.com/events/sa-rafael-kids-series (Mondays 4:15-5:00 PM, Sep 28 - Dec 7, skipping 11/23, ages 4-8, $250 series, Stacey Capobianco). Drop-in per Metta via Alexandra; drop-in price not published. Link follows the sponsor rule (mettayogastudio.com/mama). CHECKED 2026-12-03: check_duplicates RECURRING pair with 2222 is expected; same Monday 4:15 slot but the seasons do not overlap (fall Sep 28-Dec 7, winter Jan 25-Apr 5) and the scan ignores season dates."
+      "internal_notes": "Added 2026-11-27 at Alexandra's request ('add in the weekly fall kids yoga because it allows drop in'); first Metta partner listing, before the Featured card goes live. Source: mettayogastudio.com/events/sa-rafael-kids-series (Mondays 4:15-5:00 PM, Sep 28 - Dec 7, skipping 11/23, ages 4-8, $250 series, Stacey Capobianco). Drop-in per Metta via Alexandra; drop-in price not published. Link follows the sponsor rule (mettayogastudio.com/mama). CHECKED 2026-12-03: check_duplicates RECURRING pair with 2222 is expected; same Monday 4:15 slot but the seasons do not overlap (fall Sep 28-Dec 7, winter Jan 25-Apr 5) and the scan ignores season dates. 2026-12-03: drop-in price $35/class per Alexandra; cost and notes updated."
     },
     {
       "status": "Active",
