@@ -1,19 +1,19 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-02
-Time: 16:00:40
+Date: 2026-12-03
+Time: 15:23:10
 
-Total events in events.json: 640
-Active events: 573
+Total events in events.json: 635
+Active events: 568
 Temp. closed: 0
 
 Events by type:
-  Community Event: 162
+  Community Event: 161
   Farmers Market: 18
-  Festival: 31
+  Festival: 32
   Fitness: 27
   Grown-Ups Only!: 57
-  Kids Programs: 120
-  Library: 149
+  Kids Programs: 118
+  Library: 146
   Music and Movies: 76
 
 Events by town:
@@ -25,7 +25,7 @@ Events by town:
   Fairfax: 20
   Greenbrae: 5
   Inverness: 4
-  Larkspur: 43
+  Larkspur: 42
   Marin City: 8
   Marin County: 1
   Marshall: 2
@@ -36,20 +36,20 @@ Events by town:
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 67
-  Point Reyes Station: 9
+  Novato: 68
+  Point Reyes Station: 10
   Ridgway: 10
   Ross: 10
-  San Anselmo: 16
+  San Anselmo: 15
   San Geronimo: 2
   San Rafael: 90
   Sausalito: 31
   St. Helena: 24
   Telluride: 29
-  Tiburon: 52
+  Tiburon: 48
   Tomales: 1
   Virtual: 4
-  Yountville: 7
+  Yountville: 6
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
