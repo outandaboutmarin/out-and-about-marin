@@ -18241,7 +18241,7 @@
       "socials": {
         "instagram": "mettamamamarin"
       },
-      "internal_notes": "Added 2026-11-27 at Alexandra's request ('add in the weekly fall kids yoga because it allows drop in'); first Metta partner listing, before the Featured card goes live. Source: mettayogastudio.com/events/sa-rafael-kids-series (Mondays 4:15-5:00 PM, Sep 28 - Dec 7, skipping 11/23, ages 4-8, $250 series, Stacey Capobianco). Drop-in per Metta via Alexandra; drop-in price not published. Link follows the sponsor rule (mettayogastudio.com/mama)."
+      "internal_notes": "Added 2026-11-27 at Alexandra's request ('add in the weekly fall kids yoga because it allows drop in'); first Metta partner listing, before the Featured card goes live. Source: mettayogastudio.com/events/sa-rafael-kids-series (Mondays 4:15-5:00 PM, Sep 28 - Dec 7, skipping 11/23, ages 4-8, $250 series, Stacey Capobianco). Drop-in per Metta via Alexandra; drop-in price not published. Link follows the sponsor rule (mettayogastudio.com/mama). CHECKED 2026-12-03: check_duplicates RECURRING pair with 2222 is expected; same Monday 4:15 slot but the seasons do not overlap (fall Sep 28-Dec 7, winter Jan 25-Apr 5) and the scan ignores season dates."
     },
     {
       "status": "Active",
@@ -20074,6 +20074,48 @@
       "notes": "Santa visits 10 AM – 12 PM. Rain or shine.",
       "internal_notes": "Added 2026-12-02 (Pacific) at Alexandra's request from @novatopolice's own Instagram post (organiser): Sat 12/12, 10 AM-1 PM, Marin Coffee Roasters - Pacheco Plaza, Santa 10-12, free cocoa/coffee, proceeds to Salvation Army San Rafael, rain or shine. Address 466 Ignacio Blvd from Shop Local Novato / joe.coffee / MapQuest (one listing says 366).",
       "id": 2221
+    },
+    {
+      "id": 2222,
+      "status": "Active",
+      "featured": false,
+      "cadence": "Weekly",
+      "season_start": "01/25",
+      "season_end": "04/05",
+      "event_date": "",
+      "expires": "2027-04-05",
+      "day": "Monday",
+      "time": "4:15 PM – 5:00 PM",
+      "time_of_day": "Afternoon",
+      "organization": "Metta Mama Yoga Studio (Metta Yoga)",
+      "venue": "Metta Yoga San Rafael",
+      "address": "851 4th Street, San Rafael, CA 94901",
+      "town": "San Rafael",
+      "location_group": "San Rafael",
+      "event_name": "Winter Kids Yoga Series (PreK-3rd Grade)",
+      "event_name_es": "Serie de yoga infantil de invierno (de preescolar a 3.er grado)",
+      "type": "Kids Programs",
+      "ages": "4-8 yrs",
+      "cost": "$35/class or $250/series",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Active",
+      "registration": "Book on the Metta Yoga app or website",
+      "description": "Kids yoga with Stacey Capobianco: poses, games, storytelling and playful breathing that build balance, strength, flexibility and body awareness, and help kids manage big feelings. A 10-week winter series on Mondays, January 25 to April 5. Designed for ages 4-8. Parents are welcome to drop off.",
+      "description_es": "Yoga para niños con Stacey Capobianco: posturas, juegos, cuentos y respiración divertida para desarrollar equilibrio, fuerza, flexibilidad y conciencia corporal, y para ayudar a los niños a manejar sus emociones. Una serie de invierno de 10 semanas, los lunes del 25 de enero al 5 de abril. Para niños de 4 a 8 años. Los padres pueden dejar a sus hijos en la clase.",
+      "website": "https://www.mettayogastudio.com/mama",
+      "notes": "$35 a class or $250 for the 10-week series (10% off for Metta members). Class size is limited. Parents are welcome to drop off. No class February 15 (ski week). skip: 2027-02-15",
+      "partner": true,
+      "logo": "assets/ads/metta_mark_240.png",
+      "contact": {
+        "name": "Metta Mama Yoga Studio",
+        "phone": "(415) 868-3569",
+        "email": "hello@mettayogastudio.com",
+        "instagram": "mettamamamarin"
+      },
+      "socials": {
+        "instagram": "mettamamamarin"
+      },
+      "internal_notes": "Added 2026-12-03 at Alexandra's request ('list these yoga classes in the feed. Price is $35/class, or $250/series'). Source: mettayogastudio.com/events/sa-rafael-kids-series-kfwrg (read 2026-12-03): Mondays 4:15-5:00 PM, Jan 25 - Apr 5 2027, 10 weeks, skipping 2/15 ski week, ages 4-8, Stacey Capobianco, 851 4th St. The page lists only $250 series; $35/class from Alexandra. Follows the fall series record 2167. Link follows the sponsor rule (mettayogastudio.com/mama). CHECKED 2026-12-03: check_duplicates RECURRING pair with 2167 is expected; same Monday 4:15 slot but the seasons do not overlap (fall Sep 28-Dec 7, winter Jan 25-Apr 5) and the scan ignores season dates."
     }
   ]
 }
