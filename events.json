@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "events": [
     {
       "id": 1,
@@ -580,11 +580,11 @@
       "description": "Songs, rhymes, and bilingual English/Spanish stories for young children and caregivers.",
       "registration": "Not required",
       "website": "https://srpubliclibrary.org",
-      "notes": "ALERT[2026-10-16]: Cancelled Friday, October 16: the library is closed for a staff day. | ALERT[2026-11-27]: Cancelled Friday, November 27: the library is closed for Thanksgiving.",
+      "notes": "ALERT[2026-10-16]: Cancelled Friday, October 16: the library is closed for a staff day. | ALERT[2026-11-27]: Cancelled Friday, November 27: the library is closed for Thanksgiving. | skip: 2026-12-18 skip: 2026-12-25 skip: 2027-01-01 skip: 2027-01-08",
       "location_group": "San Rafael",
       "event_name_es": "Hora de Cuentos en la Biblioteca Central",
       "description_es": "Cuentos bilingües semanales en inglés y español para niños de 0 a 5 años los viernes en la Biblioteca Central de San Rafael.",
-      "internal_notes": "2026-10-08: Dated cancellation alert for 2026-10-16 added (Oct 8 sweep; Alexandra: red notice rather than skip). 2026-10-08: Dated cancellation alert for 2026-11-27 added (Oct 8 sweep; Alexandra: red notice rather than skip)."
+      "internal_notes": "2026-10-08: Dated cancellation alert for 2026-10-16 added (Oct 8 sweep; Alexandra: red notice rather than skip). 2026-10-08: Dated cancellation alert for 2026-11-27 added (Oct 8 sweep; Alexandra: red notice rather than skip). 2026-12-02 (Alexandra): skips Dec 18, Dec 25, Jan 1, Jan 8. San Rafael Library & Rec flyer lists Downtown storytime only Dec 4 and Dec 11; Downtown closed Dec 21-Jan 1; no programmes listed Dec 20-Jan 12."
     },
     {
       "id": 25,
@@ -20316,6 +20316,38 @@
       "notes": "Tree lighting at 6 PM. Bring a new unwrapped toy for the Marin County Sheriff's Office Toy Drive barrel at the pharmacy.",
       "internal_notes": "Added 2026-12-02 (Pacific) at Alexandra's request from a Marin Buzz Instagram roundup (discovery only). Confirmed for 2026 on the Point Reyes Light calendar (independent local paper; listing names the 54th Dance Palace fair): luminaria from 4 PM, fair open to 8 PM, tree lighting 6 PM with children's caroling, Santa photos, food, Sheriff's toy drive barrel at the pharmacy. Presented by Gallery Route One and the Dance Palace in past years (Marin Arts 2025 listing); neither organiser's site lists 2026 yet. Not added to the Dec 4-6 carousel (Alexandra). Fair itself is id 2002.",
       "id": 2220
+    },
+    {
+      "organization": "Novato Police Department",
+      "venue": "Marin Coffee Roasters, Pacheco Plaza",
+      "address": "466 Ignacio Blvd, Novato, CA 94949",
+      "town": "Novato",
+      "location_group": "Novato",
+      "county": "",
+      "event_name": "NPD vs NFD Battle of the Bells, with Santa",
+      "event_name_es": "Batalla de las Campanas: Policía vs. Bomberos de Novato, con Santa",
+      "type": "Community Event",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2026-12-12",
+      "expires": "2026-12-12",
+      "day": "Saturday",
+      "time": "10:00 AM – 1:00 PM",
+      "time_of_day": "Morning",
+      "status": "Active",
+      "featured": false,
+      "registration": "Not required",
+      "website": "https://www.instagram.com/novatopolice/",
+      "season_start": "",
+      "season_end": "",
+      "description": "Novato Police and Novato Fire go head-to-head in a friendly bell-ringing battle, with all proceeds supporting families in need through The Salvation Army San Rafael. Santa flies in on his Police Sleigh for photos from 10 AM to noon, plus free hot cocoa and coffee, photo ops with officers and holiday music.",
+      "description_es": "La Policía y los Bomberos de Novato compiten en una amistosa batalla de campanas, y todo lo recaudado apoya a familias necesitadas a través del Ejército de Salvación de San Rafael. Santa llega en su trineo policial para tomarse fotos de 10 AM a mediodía, además de chocolate caliente y café gratis, fotos con los oficiales y música navideña.",
+      "notes": "Santa visits 10 AM – 12 PM. Rain or shine.",
+      "internal_notes": "Added 2026-12-02 (Pacific) at Alexandra's request from @novatopolice's own Instagram post (organiser): Sat 12/12, 10 AM-1 PM, Marin Coffee Roasters - Pacheco Plaza, Santa 10-12, free cocoa/coffee, proceeds to Salvation Army San Rafael, rain or shine. Address 466 Ignacio Blvd from Shop Local Novato / joe.coffee / MapQuest (one listing says 366).",
+      "id": 2221
     }
   ]
 }
