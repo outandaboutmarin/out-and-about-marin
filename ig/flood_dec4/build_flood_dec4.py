@@ -8,7 +8,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
 ADJ, THR, EXTRA = 1.5, 6.9, 90
 DAYS=[dt.date(2026,12,d) for d in range(4,9)]
-AX0, AX1 = 5, 17   # axis 5 AM - 5 PM
+AX0, AX1 = 7, 12   # axis 7 AM - noon (Alexandra 2026-12-03)
 NAVY="#0E1C40"; BLUE="#123E78"; BG="#F3F2EE"; MUTED="#4A4F5C"
 def pts(k):
     out=[]
@@ -41,21 +41,26 @@ CSS=f"""@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;
 .brand{{font-family:'Playfair Display',serif;font-weight:700;font-size:44px}} .brand small{{font-family:Jost;font-weight:500;font-size:22px;letter-spacing:3px;margin:0 8px}}
 .row{{display:flex;align-items:flex-start;margin-top:30px}}
 .dl{{width:184px}} .dl b{{font-family:'Playfair Display',serif;font-size:52px;font-weight:700;display:block;line-height:1}} .dl span{{font-size:24px;letter-spacing:4px;color:{MUTED}}}
-.dr{{flex:1}} .lab{{font-size:28px;font-weight:500;white-space:nowrap}} .lab b{{color:{BLUE};font-weight:600}}
+.dr{{flex:1;min-width:0}} .lab{{font-size:26px;font-weight:500;white-space:nowrap}} .lab b{{color:{BLUE};font-weight:600}}
 .track{{position:relative;height:34px;background:#E5E2DC;border-radius:17px;margin-top:12px}}
 .bar{{position:absolute;top:0;height:34px;background:{BLUE};border-radius:17px}}
 .hm{{position:absolute;top:-8px;width:14px;height:50px;background:#fff;border:3px solid {NAVY};border-radius:4px;transform:translateX(-7px)}}
-.ticks{{position:relative;height:28px;margin-top:6px;font-size:19px;color:{MUTED}}} .ticks span{{position:absolute;transform:translateX(-50%)}}
+.ticks{{position:relative;height:28px;margin-top:6px;font-size:19px;color:{MUTED}}} .ticks span{{position:absolute;white-space:nowrap}}
 """
 def ticks():
-    return ''.join(f'<span style="left:{(h-AX0)/(AX1-AX0)*100:.2f}%">{fmt(dt.datetime(2026,1,1,h))}</span>' for h in range(AX0+1,AX1,2))
+    out=''
+    for h in range(AX0,AX1+1):
+        x=(h-AX0)/(AX1-AX0)*100; tr='0' if h==AX0 else ('-100%' if h==AX1 else '-50%')
+        out+=f'<span style="left:{x:.2f}%;transform:translateX({tr})">{fmt(dt.datetime(2026,1,1,h))}</span>'
+    return out
 def station_slide(k,name,where):
     rows=''
     for d in DAYS:
         info=day_info(k,d); hi=info['high']
         if info['closed']:
             a,b=info['closed']; lab=f'<b>Closed* {fmt(a)} – {fmt(b)}</b> · High tide {fmt(hi)} · {info["h"]:.1f} ft'
-            bar=f'<div class="bar" style="left:{pct(a):.2f}%;width:{pct(b)-pct(a):.2f}%"></div>'
+            l=max(pct(a),0); r=min(pct(b),100)
+            bar=f'<div class="bar" style="left:{l:.2f}%;width:{r-l:.2f}%"></div>'
         else:
             lab=f'<b>No closure expected</b> · High tide {fmt(hi)} · {info["h"]:.1f} ft'; bar=''
         rows+=f'''<div class="row"><div class="dl"><b>{d.strftime('%a')}</b><span>{d.strftime('%b').upper()} {d.day}</span></div>
