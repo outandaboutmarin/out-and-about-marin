@@ -17,4 +17,4 @@ Link in bio
 
 ## First comment
 
-Royal decree: the Prince Tides rule the on-ramps until Tuesday. Are you a "leave early" family or a "wait it out with a second coffee" family?
+Smaller tides, same soggy shoes. What's your go-to rainy-morning plan with the kids?
