@@ -1,7 +1,9 @@
 """Tide flooding post, Fri Dec 4 - Tue Dec 8 2026. Same design as the Nov 20 King Tide post.
 Closure window: adjusted tide (NOAA + 1.50 ft, as on the Resources table) at or above 6.9 ft, cosine-interpolated
 between NOAA highs/lows in tides.json, +90 minutes at the end; times rounded to the nearest 5 minutes.
-Checked against the published Nov 20 slides: every window within 5 minutes. Writes deck.html; render_slides.js makes PNGs."""
+Checked against the published Nov 20 slides: every window within 5 minutes. Writes deck.html; render_slides.js makes PNGs.
+Render order: slide-1 cover, 2 Manzanita, 3 Lucky Drive, 4 end. After rendering, rename slide-4.png to slide-5.png and copy
+../../assets/flood/tide_nov20_4.jpg (Flood Toolkit, no dates) to slide-4.png."""
 import json, math, datetime as dt, html, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
@@ -81,8 +83,16 @@ cover=f'''<div class="slide" style="padding:72px 88px 0">
 <svg style="position:absolute;left:0;bottom:0" width="1080" height="160"><path d="M0 60 Q270 0 540 50 T1080 40 V160 H0Z" fill="#DCE1E7"/><path d="M0 100 Q300 50 560 95 T1080 90 V160 H0Z" fill="#B9C5D2"/></svg>
 <div style="position:absolute;left:88px;right:88px;bottom:40px;display:flex;justify-content:space-between;align-items:center">
 <div class="brand" style="color:{NAVY}">Out<small>AND</small>About Marin</div><div style="font-size:28px;letter-spacing:2px;color:{MUTED}">outandaboutmarin.com</div></div></div>'''
+end=f'''<div class="slide" style="background:{NAVY};color:#fff;padding:72px 88px 0">
+<div style="font-weight:600;letter-spacing:7px;font-size:30px;color:#B9C5D2">OUT AND ABOUT MARIN</div>
+<div class="pf" style="font-size:104px;font-weight:700;line-height:1.08;margin-top:150px">Want more?<br><i style="font-weight:500;color:#B9C5D2">It’s all in<br>the web app.</i></div>
+<div style="font-size:42px;line-height:1.5;margin-top:56px;color:#E8ECF2">Daily tide times for Tam Junction, Lucky Drive, Hwy 37 and Bolinas on the <b style="color:#fff;font-weight:600">Resources</b> tab, plus storytimes, playgroups and holiday happenings all over Marin.</div>
+<div style="position:absolute;left:88px;right:88px;bottom:120px;display:flex;justify-content:space-between;align-items:center">
+<div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:36px;font-weight:500">outandaboutmarin.com</div>
+<div style="font-weight:600;letter-spacing:4px;font-size:26px;color:#B9C5D2">LINK IN BIO</div></div>
+<svg style="position:absolute;left:0;bottom:0" width="1080" height="90"><path d="M0 40 Q270 0 540 35 T1080 30 V90 H0Z" fill="#1C2C55"/></svg></div>'''
 slides=[cover, station_slide('tam','Manzanita','Shoreline Hwy at Hwy 101 · Mill Valley'),
-        station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur')]
+        station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur'), end]
 open(os.path.join(HERE,'deck.html'),'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
 for k,n in (('tam','Manzanita'),('corte','Lucky Drive')):
     for d in DAYS:
