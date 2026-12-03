@@ -1,7 +1,6 @@
 """Tide flooding post, Fri Dec 4 - Tue Dec 8 2026. Same design as the Nov 20 King Tide post.
-Closure window: adjusted tide (NOAA + 1.50 ft, as on the Resources table) at or above 6.9 ft, cosine-interpolated
-between NOAA highs/lows in tides.json, +90 minutes at the end; times rounded to the nearest 5 minutes.
-Checked against the published Nov 20 slides: every window within 5 minutes. Writes deck.html; render_slides.js makes PNGs.
+A day shows a closure when its high tide (NOAA + 1.50 ft, as on the Resources table) is 6.9 ft or more. Closure bar
+(Alexandra 2026-12-03): 30 min before the high tide to 90 min after it, rounded to the nearest 5 minutes. Writes deck.html; render_slides.js makes PNGs.
 Render order: slide-1 cover, 2 Manzanita, 3 Lucky Drive, 4 end. After rendering, rename slide-4.png to slide-5.png and copy
 ../../assets/flood/tide_nov20_4.jpg (Flood Toolkit, no dates) to slide-4.png."""
 import json, math, datetime as dt, html, os
@@ -28,10 +27,8 @@ def day_info(k,day):
     for i in [max(cands,key=lambda j:P[j][2])]:   # the day's highest high
         th,typ,vh=P[i]; H=vh+ADJ
         if H<THR: return dict(high=th,h=H,closed=None)
-        def cross(lo):
-            tl,_,vl=lo; vl+=ADJ; f=(THR-vl)/(H-vl); x=math.acos(1-2*f)/math.pi
-            return tl+(th-tl)*x
-        a=r5(cross(P[i-1])); b=r5(cross(P[i+1])+dt.timedelta(minutes=EXTRA))
+        # Alexandra 2026-12-03: closure bar = 30 min before the high tide to 90 min after it
+        a=r5(th-dt.timedelta(minutes=30)); b=r5(th+dt.timedelta(minutes=90))
         return dict(high=th,h=H,closed=(a,b))
 def pct(t): return (t.hour+t.minute/60-AX0)/(AX1-AX0)*100
 CSS=f"""@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap');
