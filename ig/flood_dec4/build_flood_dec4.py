@@ -8,7 +8,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 T=json.load(open(os.path.join(HERE,'..','..','tides.json')))
 ADJ, THR, EXTRA = 1.5, 6.9, 90
 DAYS=[dt.date(2026,12,d) for d in range(4,9)]
-AX0, AX1 = 8, 13   # axis 8 AM - 1 PM (Alexandra 2026-12-03)
+AX0, AX1 = 7, 12.5   # axis 7 AM - 12:30 PM (Alexandra 2026-12-03)
 NAVY="#0E1C40"; BLUE="#123E78"; BG="#F3F2EE"; MUTED="#4A4F5C"
 def pts(k):
     out=[]
@@ -49,7 +49,7 @@ CSS=f"""@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;
 """
 def ticks():
     out=''
-    for h in range(AX0,AX1+1):
+    for h in range(int(AX0),int(AX1)+1):   # hourly labels; the right edge is unlabelled when it falls on a half hour
         x=(h-AX0)/(AX1-AX0)*100; tr='0' if h==AX0 else ('-100%' if h==AX1 else '-50%')
         out+=f'<span style="left:{x:.2f}%;transform:translateX({tr})">{fmt(dt.datetime(2026,1,1,h))}</span>'
     return out
