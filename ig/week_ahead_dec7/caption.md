@@ -1,4 +1,4 @@
-# Week ahead, Mon Dec 7 - Thu Dec 10 (post Sun Dec 6, 4:30 PM PT). Template A, 5 slides. Approved 2026-12-04; scheduled Sun Dec 6, 4:30 PM PT (Metricool 454688496).
+# Week ahead, Mon Dec 7 - Thu Dec 10 (post Sun Dec 6, 4:30 PM PT). Template A, 5 slides. Approved 2026-12-04; scheduled Sun Dec 6, 4:30 PM PT (Metricool 454689227).
 
 Events: 1743 Pet Nights with Santa (Mon), 1805 Fratello Marionettes (Thu), 2195 Nutcracker Puppet Show (Thu).
 
@@ -16,4 +16,4 @@ Comment "OUT" and we'll send you the link to the full calendar 🤍
 #MarinKids #MarinMoms #MarinCounty
 
 ## First comment
-Honest question: who's more likely to cry on Santa's lap this year, the dog or the toddler?
+Pet photos with Santa: matching outfits for you and the dog, yes or no?
