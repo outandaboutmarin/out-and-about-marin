@@ -452,7 +452,7 @@ which made the fix easy to trust.
 
 ## 2026-12-02 to 2026-12-03 (phone session, continued)
 
-Health at the end: `events.json` 635 events, max id 2221; notes-lint, bilingual-lint, location-lint and the new
+Health at the end: `events.json` 638 events, max id 2224; notes-lint, bilingual-lint, location-lint and the new
 pill-lint clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 known findings.
 
 - **Events added:** Path of Lights & Tree Lighting, Point Reyes Station (2220, Fri Dec 4, 4-8 PM, tree lighting 6 PM,
@@ -475,6 +475,16 @@ pill-lint clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 know
   1,188 card views, never under-counts; flags 22 of the old 24 views (the other two: 735 is out of season, and a
   faithful render showed the old 1847 fitting after all). **If the card CSS changes, re-measure** with a headless
   render of `cardHTML()` inside a `.cards-body` div at 375 px. 4 self-tests.
+
+- **Metta Winter Kids Yoga Series (PreK-3rd Grade), id 2222** (Alexandra 2026-12-03): Mondays 4:15-5:00 PM, Jan 25 - Apr 5
+  2027, skip Feb 15 (ski week), ages 4-8, $35/class or $250/series (from mettayogastudio.com/events/sa-rafael-kids-series-kfwrg;
+  $35 from Alexandra). Partner record copied from 2167. The fall series 2167 now also reads "$35/class or $250/series".
+  The duplicate scan pairs 2167/2222 (same Monday slot, seasons do not overlap); CHECKED notes on both.
+- **Sausalito Books by the Bay Annual Holiday Party, id 2223** (Sat Dec 5, 10 AM, free, every child gets a book; from the
+  store's Nextdoor post and flyer, with Literacy by the Bay). The Fairfax Library toy & clothing swap (Dec 5) was
+  already listed as 2006.
+- **Bel Marin Keys Holiday Craft Fair, id 2224** (Sun Dec 6, 10 AM-2 PM, BMK Community Center, 4 Montego Key, Novato;
+  confirmed on bmkcsd.us; free entry assumed; `no_feature`, a shopping event).
 
 ## 2026-12-01 to 2026-12-02 (phone session)
 
