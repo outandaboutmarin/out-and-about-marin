@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "events": [
     {
       "id": 1,
@@ -20116,6 +20116,34 @@
         "instagram": "mettamamamarin"
       },
       "internal_notes": "Added 2026-12-03 at Alexandra's request ('list these yoga classes in the feed. Price is $35/class, or $250/series'). Source: mettayogastudio.com/events/sa-rafael-kids-series-kfwrg (read 2026-12-03): Mondays 4:15-5:00 PM, Jan 25 - Apr 5 2027, 10 weeks, skipping 2/15 ski week, ages 4-8, Stacey Capobianco, 851 4th St. The page lists only $250 series; $35/class from Alexandra. Follows the fall series record 2167. Link follows the sponsor rule (mettayogastudio.com/mama). CHECKED 2026-12-03: check_duplicates RECURRING pair with 2167 is expected; same Monday 4:15 slot but the seasons do not overlap (fall Sep 28-Dec 7, winter Jan 25-Apr 5) and the scan ignores season dates."
+    },
+    {
+      "id": 2223,
+      "status": "Active",
+      "featured": false,
+      "cadence": "One-off",
+      "event_date": "2026-12-05",
+      "expires": "2026-12-05",
+      "day": "Saturday",
+      "time": "10:00 AM",
+      "time_of_day": "Morning",
+      "organization": "Sausalito Books by the Bay",
+      "venue": "Sausalito Books by the Bay",
+      "address": "100 Bay St, Sausalito, CA 94965",
+      "town": "Sausalito",
+      "location_group": "Sausalito/Marin City",
+      "event_name": "Annual Holiday Party at Sausalito Books by the Bay",
+      "event_name_es": "Fiesta navideña anual en Sausalito Books by the Bay",
+      "type": "Kids Programs",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "registration": "Not required",
+      "description": "The bookstore's annual holiday party, with Literacy by the Bay: holiday music and prose from the Performing Stars of Marin, storytime with author and musician Tracy Tandy, arts and crafts and sweet treats. Every child gets a book!",
+      "description_es": "La fiesta navideña anual de la librería, con Literacy by the Bay: música y relatos navideños con los Performing Stars of Marin, hora del cuento con la autora y música Tracy Tandy, manualidades y dulces. ¡Cada niño recibe un libro!",
+      "website": "https://www.sausalitobooksbythebay.com/",
+      "internal_notes": "Added 2026-12-03 (Pacific) at Alexandra's request from the bookstore's own Nextdoor post and flyer (Sat Dec 5, 10:00 AM, free, every child gets a book; Literacy by the Bay co-branded). Not on the store website (only old newsletters). No end time published."
     }
   ]
 }
