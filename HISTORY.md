@@ -450,6 +450,10 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-04 (phone session)
+
+- Instagram (item 15): Alexandra skipped a Saturday Dec 5 post and chose a Sunday evening week-ahead post with three Mon-Thu events: Pet Nights with Santa (1743, Mon Dec 7), Fratello Marionettes (1805, Thu Dec 10) and the Nutcracker Puppet Show (2195, Thu Dec 10; swapped in for Hanukkah at Marin Country Mart). Template A, 5 slides. `build_template_a_4x5.py` is not in the repo, so the layout was rebuilt from the Nov 29 slides in `ig/week_ahead_dec7/build_week_ahead_dec7.py`. Scheduled Sun Dec 6, 4:30 PM PT, Metricool 454689227 (was 454688496 before the first comment was changed to "Pet photos with Santa: matching outfits for you and the dog, yes or no?").
+
 ## 2026-12-02 to 2026-12-03 (phone session, continued)
 
 Health at the end: `events.json` 638 events, max id 2224; notes-lint, bilingual-lint, location-lint and the new
