@@ -20144,6 +20144,40 @@
       "description_es": "La fiesta navideña anual de la librería, con Literacy by the Bay: música y relatos navideños con los Performing Stars of Marin, hora del cuento con la autora y música Tracy Tandy, manualidades y dulces. ¡Cada niño recibe un libro!",
       "website": "https://www.sausalitobooksbythebay.com/",
       "internal_notes": "Added 2026-12-03 (Pacific) at Alexandra's request from the bookstore's own Nextdoor post and flyer (Sat Dec 5, 10:00 AM, free, every child gets a book; Literacy by the Bay co-branded). Not on the store website (only old newsletters). No end time published."
+    },
+    {
+      "id": 2224,
+      "status": "Active",
+      "featured": false,
+      "no_feature": true,
+      "cadence": "One-off",
+      "event_date": "2026-12-06",
+      "expires": "2026-12-06",
+      "day": "Sunday",
+      "time": "10:00 AM – 2:00 PM",
+      "time_of_day": "Morning",
+      "organization": "Bel Marin Keys Community Services District",
+      "venue": "BMK Community Center",
+      "address": "4 Montego Key, Novato, CA 94949",
+      "town": "Novato",
+      "location_group": "Novato",
+      "event_name": "Bel Marin Keys Holiday Craft Fair",
+      "event_name_es": "Feria de artesanías navideñas de Bel Marin Keys",
+      "type": "Community Event",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "registration": "Not required",
+      "description": "Shop local for the holidays and support Bel Marin Keys residents: handmade goods, gifts, décor, bags, paintings, ceramics and pottery, salves and essential oils, artwork, greeting cards, food items and more.",
+      "description_es": "Compra local para las fiestas y apoya a los residentes de Bel Marin Keys: artículos hechos a mano, regalos, decoración, bolsos, pinturas, cerámica, bálsamos y aceites esenciales, arte, tarjetas de felicitación, comida y más.",
+      "website": "https://www.bmkcsd.us/",
+      "contact": {
+        "name": "Bel Marin Keys CSD",
+        "phone": "415-883-4222",
+        "email": "admin@bmkcsd.us"
+      },
+      "internal_notes": "Added 2026-12-04 at Alexandra's request from the Facebook event flyer; confirmed on bmkcsd.us homepage (Holiday Craft Fair Sunday December 6 from 10am to 2pm, BMK Community Center, 4 Montego Key, Novato 94949). Free entry assumed (craft fair), not stated. no_feature: shopping event, not a kids' event."
     }
   ]
 }
