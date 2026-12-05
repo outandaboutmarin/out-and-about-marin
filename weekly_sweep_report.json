@@ -1,6 +1,15 @@
 {
-  "sweep_date": "2026-12-04",
+  "sweep_date": "2026-12-05",
   "suggested_events": [
+    {
+      "date": "TBD",
+      "day_label": "Check calendar",
+      "title": "2027 Court Memberships &#8211; Registration Opens December 14",
+      "time": "See website",
+      "location": "Strawberry Recreation District, Mill Valley",
+      "source": "Strawberry Rec",
+      "source_type": "AUTO"
+    },
     {
       "date": "TBD",
       "day_label": "Check calendar",
