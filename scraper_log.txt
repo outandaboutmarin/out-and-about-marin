@@ -1,6 +1,6 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-05
-Time: 02:22:47
+Time: 20:59:10
 
 Total events in events.json: 622
 Active events: 557
