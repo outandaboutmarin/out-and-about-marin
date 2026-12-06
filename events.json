@@ -18347,6 +18347,36 @@
         "email": "admin@bmkcsd.us"
       },
       "internal_notes": "Added 2026-12-04 at Alexandra's request from the Facebook event flyer; confirmed on bmkcsd.us homepage (Holiday Craft Fair Sunday December 6 from 10am to 2pm, BMK Community Center, 4 Montego Key, Novato 94949). Free entry assumed (craft fair), not stated. no_feature: shopping event, not a kids' event."
+    },
+    {
+      "id": 2225,
+      "status": "Active",
+      "featured": false,
+      "no_feature": true,
+      "cadence": "One-off",
+      "event_date": "2026-12-06",
+      "expires": "2026-12-06",
+      "day": "Sunday",
+      "time": "11:00 AM – 4:00 PM",
+      "time_of_day": "Morning",
+      "organization": "Centered",
+      "venue": "Centered",
+      "address": "3020 Bridgeway, Suite D, Sausalito, CA 94965",
+      "town": "Sausalito",
+      "location_group": "Sausalito/Marin City",
+      "event_name": "Ceramics Open Studio & Holiday Market at Centered",
+      "event_name_es": "Estudio abierto de cerámica y mercado navideño en Centered",
+      "type": "Community Event",
+      "ages": "All ages",
+      "cost": "Free entry",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "registration": "Not required",
+      "description": "Get fired up to support local artists: Centered, a pottery and wellness community in Sausalito, opens its ceramics studio for a holiday market. Shop handmade gifts from local makers and see the studio. No experience required.",
+      "description_es": "Apoya a los artistas locales: Centered, una comunidad de cerámica y bienestar en Sausalito, abre su estudio de cerámica para un mercado navideño. Compra regalos hechos a mano por creadores locales y conoce el estudio. No se necesita experiencia.",
+      "website": "",
+      "internal_notes": "Added 2026-12-05 from Alexandra's screenshot of the flyer (Nextdoor-style post), approved by her. No Centered event page found by search; screenshot is the only source. Cost not on the flyer: 'Free entry' assumed. 'No experience required' from the cut-off text above the flyer.",
+      "notes": ""
     }
   ]
 }
