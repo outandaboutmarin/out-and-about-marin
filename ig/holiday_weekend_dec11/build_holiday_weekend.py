@@ -127,12 +127,13 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="kicker" style="margin-top:44px;opacity:.85">Fri 11 to Sun 13 December</div></div>
 <div class="page">1 / {T}</div></div>'''
 end=f'''<div class="slide dark" style="padding:90px 76px">
-<svg style="position:absolute;inset:0" width="1080" height="1350"><defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#D9DEE7"/><stop offset=".6" stop-color="#9EA7B6"/><stop offset=".8" stop-color="#E9EDF3"/><stop offset="1" stop-color="#B7BFCC"/></linearGradient></defs>{tree(860,1250,1.5,"#26365E",1)}{flake(180,1150,34,"#F4F1EA",.25,3)}{flake(930,200,28,"#F4F1EA",.3,3)}</svg>
+<svg style="position:absolute;inset:0" width="1080" height="1350">{flake(560,1240,30,"#F4F1EA",.25,3)}{flake(560,230,26,"#F4F1EA",.3,3)}</svg>
+<div style="position:absolute;right:20px;top:330px;width:420px;height:930px;transform:rotate(9deg);border:14px solid #05080F;border-radius:62px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 3px #3A4A72;background:#fff"><img src="app_home.png" style="width:100%;display:block"></div>
 <div style="position:relative;display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Marin County</div></div>
-<div style="position:relative;margin-top:240px">
-<h1 style="font-family:'Playfair Display',serif;font-size:88px;line-height:1.12;font-weight:700">Want more? <i>It's<br>all in the web app.</i></h1>
-<div class="sub" style="margin-top:44px">Storytimes, playgroups, markets and holiday happenings all over Marin. Filter by your town, your kids' ages, the day and the cost. Link in bio.</div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
+<div style="position:relative;margin-top:200px;width:560px">
+<h1 style="font-family:'Playfair Display',serif;font-size:84px;line-height:1.12;font-weight:700">Want more? <i>It's all in the web app.</i></h1>
+<div class="sub" style="margin-top:40px">Storytimes, playgroups, markets and holiday happenings all over Marin. Filter by your town, your kids' ages, the day and the cost. Link in bio.</div></div>
+<div style="position:absolute;left:76px;bottom:100px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:28px 48px;font-size:33px;font-weight:500;display:inline-block">outandaboutmarin.com</div><div class="kicker" style="font-size:25px;margin-top:28px">@outandaboutmarin</div></div></div>'''
 slides=[cover,
  dayslide("FRI","11","Friday",FRI,"10 EVENTS",2,T,rh=81,fs=31),
  dayslide("SAT","12","Saturday",SAT1+SAT2,"19 EVENTS",3,T,rh=41,fs=30),

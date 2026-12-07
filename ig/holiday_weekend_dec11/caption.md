@@ -24,3 +24,4 @@ Sat (larger text, darker towns 2026-12-07): 1948, 1958, 1867, 2139, 2221, 2021, 
 Sun: 1981, 1166, 2021, 1258, 2016, 2020, 1979, 1343, 2042, 1658, 1972, 2145, 1951, 2146, 2022.
 Left off as not holiday: 2190 (Bluey), 2156, 2210 (Magic Flute), 1809, 2051, 1753, 2017, 2039, 2052, 1049 (French Market).
 Recheck before posting: events added for Dec 11-13 after 2026-12-07 are not on the slides.
+End slide (2026-12-07): angled phone showing the app home page, app_home.png (headless screenshot of the live data, week of Dec 7, test sign-in, no database writes).
