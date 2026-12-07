@@ -1,6 +1,6 @@
 # Holiday weekend #2 carousel (Fri Dec 11 - Sun Dec 13), drafted 2026-12-07 on the phone
 
-DRAFT, not approved or scheduled. Same layout as `../holiday_weekend_dec4/` (builder copied, data and cover text changed).
+Approved 2026-12-07 (slides, caption, first comment); NOT scheduled at Alexandra's request. MVLY Holiday Faire listings 1977-1979 checked against the 2026 page the same day: all match. Same layout as `../holiday_weekend_dec4/` (builder copied, data and cover text changed).
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Cover: "Holiday weekend #2 in Marin", headline "Boats, bells and *a lot of Santa.*" Fri 10, Sat 19, Sun 15 = 44 events.
 
