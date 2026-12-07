@@ -1,61 +1,58 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-06
-Time: 20:59:24
+Date: 2026-12-07
+Time: 01:48:38
 
-Total events in events.json: 580
-Active events: 515
+Total events in events.json: 549
+Active events: 486
 Temp. closed: 0
 
 Events by type:
-  Community Event: 134
+  Community Event: 118
   Farmers Market: 18
-  Festival: 25
+  Festival: 14
   Fitness: 26
   Grown-Ups Only!: 57
-  Kids Programs: 108
+  Kids Programs: 105
   Library: 140
-  Music and Movies: 72
+  Music and Movies: 71
 
 Events by town:
   Belvedere: 1
   Bolinas: 6
-  Calistoga: 33
-  Corte Madera: 34
+  Calistoga: 32
+  Corte Madera: 33
   Dolores: 10
   Fairfax: 18
   Greenbrae: 4
   Inverness: 4
-  Larkspur: 36
+  Larkspur: 34
   Marin City: 8
   Marin County: 1
-  Marshall: 2
-  Mill Valley: 60
+  Marshall: 1
+  Mill Valley: 57
   Montrose: 12
-  Muir Beach: 4
+  Muir Beach: 2
   Napa: 8
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 61
-  Point Reyes Station: 8
+  Novato: 58
+  Point Reyes Station: 5
   Ridgway: 10
-  Ross: 9
-  San Anselmo: 13
+  Ross: 6
+  San Anselmo: 12
   San Geronimo: 2
-  San Rafael: 81
-  Sausalito: 29
-  St. Helena: 20
+  San Rafael: 75
+  Sausalito: 28
+  St. Helena: 17
   Telluride: 29
-  Tiburon: 45
+  Tiburon: 44
   Tomales: 1
   Virtual: 4
   Yountville: 5
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
-  🔔 PAGE CHANGED: Larkspur Library
-  🔔 PAGE CHANGED: Mill Valley Public Library
-  🔔 PAGE CHANGED: San Anselmo Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
