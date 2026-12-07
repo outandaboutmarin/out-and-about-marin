@@ -450,6 +450,11 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-06 (desktop sync)
+
+- Phone inbox applied (item 15: the Dec 2 carousel, Dec 3 Prince Tides post and Dec 6 week-ahead post all PUBLISHED per Metricool; item 21 Metta 2222; rule 31 pill lint). Slides for flood_dec4 and week_ahead_dec7 copied to Dropbox Instagram slides. No stray post from the desktop's interrupted Dec 2 Metricool call (only 451496589 exists for the carousel).
+- **The daily job removes a day's events while that day is still running in Pacific time.** `scraper.py` uses `date.today()` on the GitHub runner (UTC), and the runs land late in the Pacific day (Dec 6 01:36 UTC = Dec 5 5:36 PM PT; Dec 7 01:49 UTC = Dec 6 5:49 PM PT). The Dec 7 UTC run removed 31 events dated Dec 6 at 5:49 PM PT, including evening events still on (e.g. menorah lightings) and the phone's 2224 and 2225. Proposed fix (needs Alexandra's sign-off, scraper logic rule): compute today in America/Los_Angeles. Health after: 549 events, max id 2222.
+
 ## 2026-12-04 (phone session)
 
 - Instagram (item 15): Alexandra skipped a Saturday Dec 5 post and chose a Sunday evening week-ahead post with three Mon-Thu events: Pet Nights with Santa (1743, Mon Dec 7), Fratello Marionettes (1805, Thu Dec 10) and the Nutcracker Puppet Show (2195, Thu Dec 10; swapped in for Hanukkah at Marin Country Mart). Template A, 5 slides. `build_template_a_4x5.py` is not in the repo, so the layout was rebuilt from the Nov 29 slides in `ig/week_ahead_dec7/build_week_ahead_dec7.py`. Scheduled Sun Dec 6, 4:30 PM PT, Metricool 454689227 (was 454688496 before the first comment was changed to "Pet photos with Santa: matching outfits for you and the dog, yes or no?").
