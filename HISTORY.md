@@ -452,6 +452,7 @@ which made the fix easy to trust.
 
 ## 2026-12-07 (phone session)
 - **Instagram:** the four remaining scheduled posts were turned into Metricool **drafts** (not deleted) at Alexandra's request; she wants to repost them in January. New ids: tag post 458492683 (was Dec 8), Hot Tip #7 458492900 (was Dec 9), tag post 458492968 (was Dec 15), Hot Tip #8 458493056 (was Dec 16; holiday-banner wording will be stale in January). The Dec 6 week-ahead post (454689227) left the scheduled list, so it presumably published; not yet confirmed on Instagram, and `ig/week_ahead_dec7/` stays until she approves deleting it.
+- **Holiday weekend #2 carousel (Dec 11-13)** drafted from the #1 builder in `ig/holiday_weekend_dec11/`: Fri 10, Sat 19, Sun 15 = 44 events (ids in `caption.md`; recurring How to Warm a Dragon, Bloom After Dark and the Elevated pop-up included this time). Changes on her review: Saturday text larger, town names darker on all day slides, end slide now has a tilted phone showing the app home page (headless screenshot, test sign-in, writes blocked). "Faire" spelling kept (organisers' names). First comment chosen: the gingerbread one. MVLY Holiday Faire 1977-1979 checked against the 2026 page (its URL path says 2025, the content is 2026): all match. Approved but NOT scheduled: she will schedule it nearer Wed Dec 9, 4:30 PM.
 
 ## 2026-12-06 (desktop sync)
 
