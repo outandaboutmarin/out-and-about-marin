@@ -28,7 +28,7 @@ SAT2=[("11 AM–7 PM","Elevated Holiday Pop-Up","Tiburon"),
 ("5 PM","Caroling Downtown","San Rafael"),
 ("5–8 PM","Bloom After Dark","Ross"),
 ("5–9 PM","Fairfax Winter Market","Fairfax"),
-("6 PM","Lighted Boat Parade & Fireworks","Sausalito")]
+("6 PM","Boat Parade & Fireworks","Sausalito")]
 SUN1=[("8:30 AM","Jingle Bell 5K & Kids Fun Run","Sausalito"),
 ("10 AM–1 PM","Holiday Magic Treasure Workshop","San Rafael"),
 ("10 AM & 2 PM","How to Warm a Dragon","Ross"),
@@ -96,7 +96,7 @@ td{{padding:0 0;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;hei
 tr:first-child td{{border-top:none}}
 td.t{{padding-left:38px;width:255px;color:#2C3A5E;font-weight:500;white-space:nowrap;padding-right:22px}}
 td.n{{font-weight:500;font-size:var(--fs);padding-right:14px}}
-td.w{{text-align:right;padding-right:36px;color:#4A577A;font-weight:300;white-space:nowrap}}
+td.w{{text-align:right;padding-right:36px;color:#1F2B4D;font-weight:400;white-space:nowrap}}
 .cta{{margin-top:28px;border:3px dashed {NAVY};border-radius:20px;padding:26px 36px;display:flex;justify-content:space-between;font-size:30px}}
 .cta b{{letter-spacing:5px;font-weight:600}}
 """
@@ -135,7 +135,7 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:90px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:34px;font-weight:500">outandaboutmarin.com</div><div class="kicker" style="font-size:25px">@outandaboutmarin</div></div></div></div>'''
 slides=[cover,
  dayslide("FRI","11","Friday",FRI,"10 EVENTS",2,T,rh=81,fs=31),
- dayslide("SAT","12","Saturday",SAT1+SAT2,"19 EVENTS",3,T,rh=42,fs=27),
+ dayslide("SAT","12","Saturday",SAT1+SAT2,"19 EVENTS",3,T,rh=41,fs=30),
  dayslide("SUN","13","Sunday",SUN1+SUN2,"15 EVENTS",4,T,rh=54,fs=29),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
