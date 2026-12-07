@@ -450,6 +450,9 @@ again. With +1.50 ft the double rounding was harmless; with Lucky Drive's new +1
 display.** The proof she asked for was a plain table (NOAA value, plus the adjustment, the shown value) for two weeks,
 which made the fix easy to trust.
 
+## 2026-12-07 (phone session)
+- **Instagram:** the four remaining scheduled posts were turned into Metricool **drafts** (not deleted) at Alexandra's request; she wants to repost them in January. New ids: tag post 458492683 (was Dec 8), Hot Tip #7 458492900 (was Dec 9), tag post 458492968 (was Dec 15), Hot Tip #8 458493056 (was Dec 16; holiday-banner wording will be stale in January). The Dec 6 week-ahead post (454689227) left the scheduled list, so it presumably published; not yet confirmed on Instagram, and `ig/week_ahead_dec7/` stays until she approves deleting it.
+
 ## 2026-12-06 (desktop sync)
 
 - Phone inbox applied (item 15: the Dec 2 carousel, Dec 3 Prince Tides post and Dec 6 week-ahead post all PUBLISHED per Metricool; item 21 Metta 2222; rule 31 pill lint). Slides for flood_dec4 and week_ahead_dec7 copied to Dropbox Instagram slides. No stray post from the desktop's interrupted Dec 2 Metricool call (only 451496589 exists for the carousel).

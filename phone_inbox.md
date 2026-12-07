@@ -6,4 +6,4 @@ commits.** See "Phone inbox" in CLAUDE.md. Skip any entry the target file alread
 
 ## Pending
 
-(empty)
+- open_items.md, item 15 (Instagram): 2026-12-07 the Dec 8, 9, 15 and 16 posts were moved to Metricool drafts (458492683, 458492900, 458492968, 458493056) to repost in January; Hot Tip #8's holiday wording needs rewording or holding. Nothing is scheduled in Metricool now. Confirm the Dec 6 week-ahead post published, then ask Alexandra about deleting `ig/week_ahead_dec7/`.
