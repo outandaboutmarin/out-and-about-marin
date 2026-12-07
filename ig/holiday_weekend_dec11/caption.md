@@ -18,6 +18,10 @@ Link in bio
 
 #marincounty #marinkids #marinmoms
 
+## First comment (chosen 2026-12-07)
+
+Gingerbread house strategy: structural engineer, or eat-as-you-build?
+
 ## Events on the slides (ids)
 Fri: 1807, 2021, 2040, 1977, 1806, 1767, 2022, 2185, 1656, 2209.
 Sat (larger text, darker towns 2026-12-07): 1948, 1958, 1867, 2139, 2221, 2021, 1257, 2207, 1342, 1978, 2041, 2187, 1657, 1808, 922, 1989, 2022, 2015, 1980.
