@@ -13,7 +13,28 @@ import calendar
 # ─────────────────────────────────────────────
 
 EVENTS_FILE = "events.json"
-TODAY = date.today().isoformat()
+
+
+def pacific_today():
+    """Today's date in Marin (America/Los_Angeles), not on the runner's UTC clock.
+
+    GitHub's runners use UTC, and the daily runs often finish in the late
+    afternoon or evening Pacific time, which is already tomorrow in UTC. Using
+    the runner's date there purged a whole day's events while that day was still
+    going (Dec 6, 2026: 31 events removed at 5:49 PM PT, evening events included).
+    """
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    except Exception:
+        # No tz database: approximate Pacific time (PDT mid-March to early November).
+        from datetime import timedelta, timezone
+        utc = datetime.now(timezone.utc)
+        offset = 7 if 3 <= utc.month <= 10 else 8
+        return (utc - timedelta(hours=offset)).date()
+
+
+TODAY = pacific_today().isoformat()
 
 def load_existing_events():
     """Load the current events.json file."""
@@ -31,7 +52,7 @@ def save_events(data):
 
 def remove_expired_events(events):
     """Remove one-off events whose expiry date has passed."""
-    today = date.today()
+    today = pacific_today()
     before = len(events)
     events = [
         e for e in events
@@ -97,7 +118,7 @@ def check_seasonal_status(events):
     Flag seasonal events as active or inactive based on today's date.
     Does not remove them - just updates their status.
     """
-    today = date.today()
+    today = pacific_today()
     unparsed = []
 
     for e in events:

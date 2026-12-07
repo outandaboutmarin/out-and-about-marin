@@ -1072,7 +1072,7 @@ A separate reference dataset reachable from the Resources screen. **Not part of 
 
 Read this first, then the sections above as needed.
 
-**Health 2026-12-06 (desktop sync, evening)**: `events.json` is **549 events, max id 2222** (the Dec 7 UTC daily update removed 31 Dec 6 events, incl. 2224/2225; see HISTORY 2026-12-06) (the daily update drops past one-offs); notes-lint, bilingual-lint, location-lint (rule 30) and pill-lint (new, rule 31) clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 findings, all known. (Older health snapshots are in `HISTORY.md`; what changed on Dec 2-3 is its section "2026-12-02 to 2026-12-03 (phone session, continued)".)
+**Health 2026-12-06 (desktop sync, evening)**: `events.json` is **549 events, max id 2222** (the Dec 7 UTC daily update removed 31 Dec 6 events, incl. 2224/2225; fixed the same evening: `scraper.py` now dates everything in Pacific time via `pacific_today()`; see HISTORY 2026-12-06) (the daily update drops past one-offs); notes-lint, bilingual-lint, location-lint (rule 30) and pill-lint (new, rule 31) clean; self-test 105/105; `check_docs.py` clean; duplicate scan 3 findings, all known. (Older health snapshots are in `HISTORY.md`; what changed on Dec 2-3 is its section "2026-12-02 to 2026-12-03 (phone session, continued)".)
 
 (The count moves both ways — the daily job purges expired one-offs, so a fall is the system working. **Re-run the scans rather than trusting a count written here**; a hard-coded count in prose goes stale silently, and this line has been wrong before.) GitHub Pages deploys off `main`, so **committing `events.json` IS publishing** — there is no staging.
 
