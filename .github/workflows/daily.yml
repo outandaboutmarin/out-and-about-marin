@@ -2,9 +2,15 @@ name: Daily Event Scraper
 
 on:
   schedule:
-    # Full daily sweep: every morning at 6:00 AM Pacific Time (13:00 UTC)
-    - cron: '0 13 * * *'
-    # BACKUP daily sweep: 1:00 PM Pacific (20:00 UTC).
+    # Full daily sweep: 1:17 AM Pacific Standard Time (09:17 UTC; 2:17 AM in daylight time).
+    # Moved 2026-12-06 from '0 13 * * *' (6 AM PT) at Alexandra's request: GitHub was starting the
+    # scheduled runs hours late (often 4-8 PM PT), and scheduled jobs at the top of the hour queue
+    # longest, so this runs overnight at :17. Cron is always UTC, so the Pacific time shifts an hour
+    # with daylight saving. scraper.py dates everything in Pacific time (pacific_today), so a late
+    # start can no longer remove a day's events early.
+    - cron: '17 9 * * *'
+    # BACKUP daily sweep: 7:17 AM Pacific Standard Time (15:17 UTC; was 1:00 PM PT / 20:00 UTC until
+    # 2026-12-06), so a failed overnight run is still caught before families look in the morning.
     #
     # Added 2026-08-24. That morning's run (#138) never executed a single step:
     # GitHub failed to allocate a hosted runner and cancelled the job after 15
@@ -22,7 +28,7 @@ on:
     # from today's date rather than from a cursor, so a second run finds
     # nothing to change and the commit step exits 0 on "No changes to commit".
     # It costs about 90 seconds of Actions time.
-    - cron: '0 20 * * *'
+    - cron: '17 15 * * *'
     # NO SEPARATE MONTHLY CRON. There used to be one here -- '0 13 1 * *' --
     # and it caused a guaranteed failure on the 1st of every month.
     #
@@ -95,20 +101,20 @@ jobs:
 
       # Step 5: Run full event sweep (every morning)
       - name: Run weekly event sweep
-        if: github.event.schedule == '0 13 * * *' || github.event.schedule == '0 20 * * *' || github.event.inputs.run_weekly_sweep == 'true'
+        if: github.event.schedule == '17 9 * * *' || github.event.schedule == '17 15 * * *' || github.event.inputs.run_weekly_sweep == 'true'
         run: python library_review.py --weekly-sweep
 
       # Step 6: Run monthly audit on the 1st of each month
       # Runs inside the ordinary daily run on the 1st, rather than from its own
       # cron. `if:` cannot test the date, so the guard is in the shell.
       - name: Run monthly recurring events audit
-        # Morning run only. The 20:00 backup is also a 'schedule' event, and
+        # Overnight run only. The 15:17 UTC backup is also a 'schedule' event, and
         # without this it would redo the audit on the 1st -- harmless, but a
         # second pointless run of a ~2,000-line script.
-        if: github.event.schedule == '0 13 * * *' || github.event.inputs.run_monthly_audit == 'true'
+        if: github.event.schedule == '17 9 * * *' || github.event.inputs.run_monthly_audit == 'true'
         run: |
           set -euo pipefail
-          if [ "$(date -u +%d)" = "01" ] || [ "${{ github.event.inputs.run_monthly_audit }}" = "true" ]; then
+          if [ "$(TZ=America/Los_Angeles date +%d)" = "01" ] || [ "${{ github.event.inputs.run_monthly_audit }}" = "true" ]; then
             echo "Running the monthly audit."
             python library_review.py --monthly-audit
           else
@@ -122,7 +128,8 @@ jobs:
       - name: Verify the scraper produced fresh output
         run: |
           set -euo pipefail
-          today="$(date -u +'%Y-%m-%d')"
+          # Pacific date, to match scraper.py's pacific_today() (2026-12-06).
+          today="$(TZ=America/Los_Angeles date +'%Y-%m-%d')"
           if ! grep -q "^Date: ${today}$" scraper_log.txt; then
             echo "::error::scraper_log.txt is not dated ${today} — scraper.py did not complete."
             echo "--- scraper_log.txt (head) ---"
@@ -191,7 +198,7 @@ jobs:
           echo "--- staged changes ---"
           git diff --staged --stat
 
-          git commit -m "Daily update: events refreshed $(date +'%Y-%m-%d')"
+          git commit -m "Daily update: events refreshed $(TZ=America/Los_Angeles date +'%Y-%m-%d')"
 
           # Rebase our commit onto anything pushed since checkout, then push.
           # Retries cover the real race; a rebase CONFLICT is not retried,
