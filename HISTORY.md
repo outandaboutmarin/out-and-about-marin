@@ -455,6 +455,8 @@ which made the fix easy to trust.
 - Instagram (item 15): Alexandra skipped a Saturday Dec 5 post and chose a Sunday evening week-ahead post with three Mon-Thu events: Pet Nights with Santa (1743, Mon Dec 7), Fratello Marionettes (1805, Thu Dec 10) and the Nutcracker Puppet Show (2195, Thu Dec 10; swapped in for Hanukkah at Marin Country Mart). Template A, 5 slides. `build_template_a_4x5.py` is not in the repo, so the layout was rebuilt from the Nov 29 slides in `ig/week_ahead_dec7/build_week_ahead_dec7.py`. Scheduled Sun Dec 6, 4:30 PM PT, Metricool 454689227 (was 454688496 before the first comment was changed to "Pet photos with Santa: matching outfits for you and the dog, yes or no?").
 - Ross Winterfest (2203): address set to Ross Common at Marin Art & Garden Center, 30 Sir Francis Drake Blvd, and the Pixie Park Winterfest Bake Sale (2:30-5:30 PM, proceeds to Pixie Park Co-op) added to both descriptions, from Boulevard Marin's Instagram post. Event time stays 2-5 PM per Ross Auxiliary. `ef42b63`.
 - Marin, Local for the Holidays Market (1858): @thelocalhypegirl's last-minute call for a food vendor was not added (Alexandra: no change; the market is already listed).
+- Marin Hiking Moms' December hike (Sat Dec 12, 8:30 AM, King Mountain Loop) from the group's WhatsApp: already covered by Monthly id 255 (second Saturday); no change.
+- Added id 2225, Ceramics Open Studio & Holiday Market at Centered (Sun Dec 6, 11 AM-4 PM, 3020 Bridgeway Suite D, Sausalito), from Alexandra's screenshot of the flyer; free entry assumed (not on the flyer), no website found, `no_feature`. `7646328`.
 
 ## 2026-12-02 to 2026-12-03 (phone session, continued)
 
