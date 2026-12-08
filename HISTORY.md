@@ -454,6 +454,12 @@ which made the fix easy to trust.
 - **Instagram:** the four remaining scheduled posts were turned into Metricool **drafts** (not deleted) at Alexandra's request; she wants to repost them in January. New ids: tag post 458492683 (was Dec 8), Hot Tip #7 458492900 (was Dec 9), tag post 458492968 (was Dec 15), Hot Tip #8 458493056 (was Dec 16; holiday-banner wording will be stale in January). The Dec 6 week-ahead post (454689227) left the scheduled list, so it presumably published; not yet confirmed on Instagram, and `ig/week_ahead_dec7/` stays until she approves deleting it.
 - **Holiday weekend #2 carousel (Dec 11-13)** drafted from the #1 builder in `ig/holiday_weekend_dec11/`: Fri 10, Sat 19, Sun 15 = 44 events (ids in `caption.md`; recurring How to Warm a Dragon, Bloom After Dark and the Elevated pop-up included this time). Changes on her review: Saturday text larger, town names darker on all day slides, end slide now has a tilted phone showing the app home page (headless screenshot, test sign-in, writes blocked). "Faire" spelling kept (organisers' names). First comment chosen: the gingerbread one. MVLY Holiday Faire 1977-1979 checked against the 2026 page (its URL path says 2025, the content is 2026): all match. Approved but NOT scheduled: she will schedule it nearer Wed Dec 9, 4:30 PM.
 
+## 2026-12-08 (desktop sync)
+
+- Phone inbox applied to open items (item 15: holiday weekend #2 approved, not scheduled, aim Wed Dec 9 4:30 PM; the four Dec 8-16 posts are Metricool drafts for January). Holiday weekend #2 slides and caption copied to Dropbox `Instagram slides\holiday_weekend_dec11`.
+- **Pacific-date fix confirmed in production:** the Dec 7 run that landed at 8:27 PM PT (04:26 UTC Dec 8) dated itself 2026-12-07 and removed nothing; under the old code it would have purged Dec 7's events. No run on the new 1:17 AM schedule had landed by Dec 8 11 AM PT (GitHub still starts scheduled runs late). The log's `Time:` line is the runner's UTC clock (cosmetic).
+- Health: 553 events, max id 2226; all lints clean; self-test 107/107; duplicate scan 4 known pairs.
+
 ## 2026-12-08 (phone session)
 - **Jumping Jacks (52, 53):** dated ALERTs for no class Dec 8, 22, 24, 29, 31 (San Rafael Library & Rec Instagram).
 - **Social Klub source #46 run:** nothing new on the website (Bluey 2190, Hiccapop 2193, gingerbread 2191/2192 all match); Frosty Tree Ornament ($5 add-on, Dec 5-20) offered for Holiday Happenings, not added; Instagram unreadable without login.
