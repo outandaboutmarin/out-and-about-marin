@@ -25,6 +25,7 @@ SAT2=[("11 AM–7 PM","Elevated Holiday Pop-Up","Tiburon"),
 ("12–6 PM","Bolinas Winter Faire","Bolinas"),
 ("1–4 PM","Carol-oke in the Plaza","San Rafael"),
 ("4 PM","Not So Silent Night","Novato"),
+("4–8 PM","Tour de Lights Bike Ride","Novato"),
 ("5 PM","Caroling Downtown","San Rafael"),
 ("5–8 PM","Bloom After Dark","Ross"),
 ("5–9 PM","Fairfax Winter Market","Fairfax"),
@@ -40,6 +41,7 @@ SUN1=[("8:30 AM","Jingle Bell 5K & Kids Fun Run","Sausalito"),
 SUN2=[("11 AM–5 PM","Elevated Holiday Pop-Up","Tiburon"),
 ("12–6 PM","Bolinas Winter Faire","Bolinas"),
 ("1–4 PM","49ers Watch Party & Holiday Shop","Tiburon"),
+("3:45 PM","It's a Wonderful Life","Larkspur"),
 ("4–6 PM","Holidays at West End Nursery","San Rafael"),
 ("5 PM","Christmas Caroling","Mill Valley"),
 ("5 PM","Grinchmas Party","Point Reyes"),
@@ -92,7 +94,7 @@ body{{background:#555;font-family:'Jost',sans-serif}}
 .dayname{{font-family:'Playfair Display',serif;font-style:italic;font-size:110px;line-height:.95}}
 .meta{{letter-spacing:5px;font-size:27px;margin-bottom:12px;color:#334}}
 table{{width:100%;border-collapse:collapse;background:#E5E8F0;border-radius:22px;overflow:hidden}}
-td{{padding:0 0;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;height:var(--rh)}}
+td{{padding:0 0;line-height:1.2;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;height:var(--rh)}}
 tr:first-child td{{border-top:none}}
 td.t{{padding-left:38px;width:255px;color:#2C3A5E;font-weight:500;white-space:nowrap;padding-right:22px}}
 td.n{{font-weight:500;font-size:var(--fs);padding-right:14px}}
@@ -136,7 +138,7 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div style="position:absolute;left:76px;bottom:100px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:28px 48px;font-size:33px;font-weight:500;display:inline-block">outandaboutmarin.com</div><div class="kicker" style="font-size:25px;margin-top:28px">@outandaboutmarin</div></div></div>'''
 slides=[cover,
  dayslide("FRI","11","Friday",FRI,"10 EVENTS",2,T,rh=81,fs=31),
- dayslide("SAT","12","Saturday",SAT1+SAT2,"19 EVENTS",3,T,rh=41,fs=30),
- dayslide("SUN","13","Sunday",SUN1+SUN2,"15 EVENTS",4,T,rh=54,fs=29),
+ dayslide("SAT","12","Saturday",SAT1+SAT2,"20 EVENTS",3,T,rh=40,fs=30),
+ dayslide("SUN","13","Sunday",SUN1+SUN2,"16 EVENTS",4,T,rh=51,fs=29),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
