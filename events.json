@@ -17517,6 +17517,35 @@
       "notes": "",
       "location_group": "Novato",
       "internal_notes": "Source: novatolibrary Instagram post, Dec 8 2026 (screenshot from Alexandra): 'Family Play Date Tuesdays, Dec 15th, 22nd & 29th, 10AM'. No end time given. Replaces Stories & Rhyme Wiggle Time (id 11, skipped those dates) during the holiday break."
+    },
+    {
+      "id": 2226,
+      "organization": "Church of Our Saviour",
+      "venue": "Church of Our Saviour",
+      "event_name": "Christmas Pageant and Holiday Service at MV Episcopal Church",
+      "event_name_es": "Pastorela navideña y servicio festivo en la Iglesia Episcopal de Mill Valley",
+      "type": "Community Event",
+      "day": "Thursday",
+      "time": "3:00 PM – 5:00 PM",
+      "time_of_day": "Afternoon",
+      "town": "Mill Valley",
+      "address": "10 Old Mill Street, Mill Valley, CA 94941",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Active",
+      "cadence": "One-off",
+      "event_date": "2026-12-24",
+      "expires": "2026-12-24",
+      "status": "Active",
+      "featured": false,
+      "description": "All children are welcome to take part in Church of Our Saviour's Community Christmas Pageant on Christmas Eve. There are plenty of costumes and plenty of room for the kids. The pageant is part of a kid-friendly Eucharist service, with cookies and cider afterward.",
+      "description_es": "Todos los niños están invitados a participar en la Pastorela Navideña Comunitaria de Church of Our Saviour en Nochebuena. Hay muchos disfraces y mucho espacio para los niños. La pastorela forma parte de un servicio de Eucaristía pensado para niños, seguido de galletas y sidra.",
+      "registration": "Not required",
+      "website": "https://cosmv.org/",
+      "notes": "Arrive at 3 PM for costumes and a quick practice; pageant at 4 PM, cookies and cider at 5 PM.",
+      "location_group": "Mill Valley",
+      "internal_notes": "Source: cosmv.org News & Events slide (screenshot from Alexandra 2026-12-08) for the schedule; date from the Dec 6 2026 bulletin (cosmv.org/wp-content/uploads/2026/12/S20261206bulletin.pdf): 'Thursday, December 24, Community Christmas Pageant, Dress up & Costumes 3:00pm, Sanctuary & Fireside Room 4:00pm'. Title set by Alexandra."
     }
   ]
 }
