@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "events": [
     {
       "id": 1,
@@ -5775,7 +5775,7 @@
       "town": "Fairfax",
       "address": "Fairfax Pavilion, Elsie Ln, Fairfax, CA 94930",
       "ages": "0-5 yrs",
-      "cost": "$10 per child drop-in; 5-class punch card $45, 10-class $80",
+      "cost": "$10 drop-in · punch cards",
       "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
       "cadence": "Weekly",
@@ -5785,7 +5785,7 @@
       "website": "https://townoffairfaxca.gov/baby-toddler-and-preschool-programs/",
       "notes": "Runs Fridays October 2, 2026 through March 26, 2027. Punch cards: 5 classes $45, 10 classes $80. skip: 2026-11-06 skip: 2026-11-27 skip: 2026-12-25",
       "location_group": "Fairfax",
-      "internal_notes": "Added 2026-09-15 from the Marin Mommies Instagram post Alexandra supplied, then confirmed on the Town of Fairfax's own event page (townoffairfaxca.gov/event/pavilion-play-group-2026-12-11): Fridays 9:30-10:30 AM, Oct 2 2026 - Mar 26 2027, $10 drop-in, punch cards $45/$80, 'No pre-registration necessary', instructor Jason Foote of Jumping Jacks, venue 'Fairfax Pavilion, Elsie Lane, Fairfax, CA 94930' - the town publishes no street number, so none is invented. Title follows the town ('Pavilion Play Group'), not Marin Mommies' 'Pavilion Playgroup'. Season stored 10/02-03/26, a year-wrapping season, which both parsers handle (CLAUDE.md rule 16). Cost is NOT free - rule 22. | 2026-09-15, same session: the run crosses the new year and a WRAPPING season does not work in index.html - parseSeasonDate() resolves BOTH dates into the year of the week being viewed, so '10/02'-'03/26' becomes start Oct 2 / end Mar 26 of the same year and the hide test (weekEnd < start || weekStart > end) is true for every week of the year. Split into two non-wrapping records instead: this one carries 10/02-12/31 and its twin carries 01/01-03/26. 2026-09-28: the Town of Fairfax's own Instagram post ('Rainy Day Pavilion Playgroup is back every Friday starting October 2', Jason Foote of Jumping Jacks), supplied by Alexandra, confirms the start and instructor; its activity list was added to the description. Not a new record. 2026-10-02: Alexandra confirmed the run ends March 26, 2027 (already stored); notes now give both years. 2026-10-05: location_group changed Ross Valley -> Fairfax to match the other 11 Fairfax records; under 'Ross Valley' it vanished when a user filtered by Fairfax. 2026-10-14: no-class dates from the Fairfax page added as skips (Oct 14 sweep Q4).",
+      "internal_notes": "Added 2026-09-15 from the Marin Mommies Instagram post Alexandra supplied, then confirmed on the Town of Fairfax's own event page (townoffairfaxca.gov/event/pavilion-play-group-2026-12-11): Fridays 9:30-10:30 AM, Oct 2 2026 - Mar 26 2027, $10 drop-in, punch cards $45/$80, 'No pre-registration necessary', instructor Jason Foote of Jumping Jacks, venue 'Fairfax Pavilion, Elsie Lane, Fairfax, CA 94930' - the town publishes no street number, so none is invented. Title follows the town ('Pavilion Play Group'), not Marin Mommies' 'Pavilion Playgroup'. Season stored 10/02-03/26, a year-wrapping season, which both parsers handle (CLAUDE.md rule 16). Cost is NOT free - rule 22. | 2026-09-15, same session: the run crosses the new year and a WRAPPING season does not work in index.html - parseSeasonDate() resolves BOTH dates into the year of the week being viewed, so '10/02'-'03/26' becomes start Oct 2 / end Mar 26 of the same year and the hide test (weekEnd < start || weekStart > end) is true for every week of the year. Split into two non-wrapping records instead: this one carries 10/02-12/31 and its twin carries 01/01-03/26. 2026-09-28: the Town of Fairfax's own Instagram post ('Rainy Day Pavilion Playgroup is back every Friday starting October 2', Jason Foote of Jumping Jacks), supplied by Alexandra, confirms the start and instructor; its activity list was added to the description. Not a new record. 2026-10-02: Alexandra confirmed the run ends March 26, 2027 (already stored); notes now give both years. 2026-10-05: location_group changed Ross Valley -> Fairfax to match the other 11 Fairfax records; under 'Ross Valley' it vanished when a user filtered by Fairfax. 2026-10-14: no-class dates from the Fairfax page added as skips (Oct 14 sweep Q4). 2026-12-08: cost pill shortened from '$10 per child drop-in; 5-class punch card $45, 10-class $80' (wrapped to 3 lines on the card; Alexandra); prices stay in notes and description.",
       "id": 1156
     },
     {
@@ -5837,7 +5837,7 @@
       "town": "Fairfax",
       "address": "Fairfax Pavilion, Elsie Ln, Fairfax, CA 94930",
       "ages": "0-5 yrs",
-      "cost": "$10 per child drop-in; 5-class punch card $45, 10-class $80",
+      "cost": "$10 drop-in · punch cards",
       "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
       "cadence": "Weekly",
@@ -5847,7 +5847,7 @@
       "website": "https://townoffairfaxca.gov/baby-toddler-and-preschool-programs/",
       "notes": "Runs Fridays October 2, 2026 through March 26, 2027. Punch cards: 5 classes $45, 10 classes $80. skip: 2027-01-01",
       "location_group": "Fairfax",
-      "internal_notes": "Added 2026-09-15 from the Marin Mommies Instagram post Alexandra supplied, then confirmed on the Town of Fairfax's own event page (townoffairfaxca.gov/event/pavilion-play-group-2026-12-11): Fridays 9:30-10:30 AM, Oct 2 2026 - Mar 26 2027, $10 drop-in, punch cards $45/$80, 'No pre-registration necessary', instructor Jason Foote of Jumping Jacks, venue 'Fairfax Pavilion, Elsie Lane, Fairfax, CA 94930' - the town publishes no street number, so none is invented. Title follows the town ('Pavilion Play Group'), not Marin Mommies' 'Pavilion Playgroup'. Season stored 10/02-03/26, a year-wrapping season, which both parsers handle (CLAUDE.md rule 16). Cost is NOT free - rule 22. | 2026-09-15: SECOND HALF of the Oct 2 2026 - Mar 26 2027 run, the Jan 1 - Mar 26 2027 part. It exists because index.html cannot express a season that wraps the new year (see id 1156's note). The two records never render on the same day. When the series ends in March 2027, retire both. 2026-09-28: the Town of Fairfax's own Instagram post ('Rainy Day Pavilion Playgroup is back every Friday starting October 2', Jason Foote of Jumping Jacks), supplied by Alexandra, confirms the start and instructor; its activity list was added to the description. Not a new record. 2026-10-02: Alexandra confirmed the run ends March 26, 2027 (already stored); notes now give both years. 2026-10-05: location_group changed Ross Valley -> Fairfax to match the other 11 Fairfax records; under 'Ross Valley' it vanished when a user filtered by Fairfax. 2026-10-14: no-class dates from the Fairfax page added as skips (Oct 14 sweep Q4).",
+      "internal_notes": "Added 2026-09-15 from the Marin Mommies Instagram post Alexandra supplied, then confirmed on the Town of Fairfax's own event page (townoffairfaxca.gov/event/pavilion-play-group-2026-12-11): Fridays 9:30-10:30 AM, Oct 2 2026 - Mar 26 2027, $10 drop-in, punch cards $45/$80, 'No pre-registration necessary', instructor Jason Foote of Jumping Jacks, venue 'Fairfax Pavilion, Elsie Lane, Fairfax, CA 94930' - the town publishes no street number, so none is invented. Title follows the town ('Pavilion Play Group'), not Marin Mommies' 'Pavilion Playgroup'. Season stored 10/02-03/26, a year-wrapping season, which both parsers handle (CLAUDE.md rule 16). Cost is NOT free - rule 22. | 2026-09-15: SECOND HALF of the Oct 2 2026 - Mar 26 2027 run, the Jan 1 - Mar 26 2027 part. It exists because index.html cannot express a season that wraps the new year (see id 1156's note). The two records never render on the same day. When the series ends in March 2027, retire both. 2026-09-28: the Town of Fairfax's own Instagram post ('Rainy Day Pavilion Playgroup is back every Friday starting October 2', Jason Foote of Jumping Jacks), supplied by Alexandra, confirms the start and instructor; its activity list was added to the description. Not a new record. 2026-10-02: Alexandra confirmed the run ends March 26, 2027 (already stored); notes now give both years. 2026-10-05: location_group changed Ross Valley -> Fairfax to match the other 11 Fairfax records; under 'Ross Valley' it vanished when a user filtered by Fairfax. 2026-10-14: no-class dates from the Fairfax page added as skips (Oct 14 sweep Q4). 2026-12-08: cost pill shortened from '$10 per child drop-in; 5-class punch card $45, 10-class $80' (wrapped to 3 lines on the card; Alexandra); prices stay in notes and description.",
       "id": 1158
     },
     {
@@ -14493,13 +14493,13 @@
       "time_of_day": "Afternoon",
       "type": "Community Event",
       "ages": "Families",
-      "cost": "Free entry; food, drinks and play passes for sale",
+      "cost": "Free entry · paid extras",
       "active_sedentary": "Active",
       "description": "A day of play, food and giving back: a portion of eligible food and beverage purchases supports Novato Parents Nursery School.",
       "description_es": "Un día de juego, comida y solidaridad: una parte de las compras de comida y bebida apoya a Novato Parents Nursery School.",
       "registration": "Not required",
-      "notes": "Socks required in the play zone.",
-      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986. No time given on the list; 'a portion' of purchases (not 20%). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): placeholder time replaced from the Kitsch + Sync December graphics (kitschandsync.com/event-calendar): 4:00 PM – 7:00 PM."
+      "notes": "Free entry; food, drinks and play passes for sale. Socks required in the play zone.",
+      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986. No time given on the list; 'a portion' of purchases (not 20%). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): placeholder time replaced from the Kitsch + Sync December graphics (kitschandsync.com/event-calendar): 4:00 PM – 7:00 PM. 2026-12-08: cost pill shortened from 'Free entry; food, drinks and play passes for sale' (wrapped to 3 lines on the card; Alexandra); the full wording moved to notes."
     },
     {
       "organization": "Kitsch + Sync",
@@ -14535,13 +14535,13 @@
       "time_of_day": "Afternoon",
       "type": "Community Event",
       "ages": "Families",
-      "cost": "Free entry; food, drinks and play passes for sale",
+      "cost": "Free entry · paid extras",
       "active_sedentary": "Active",
       "description": "Eat, drink, play and give back: Kitsch + Sync donates 20% of food and beverage sales during the event to Lynwood Elementary. Bring the whole family for food, drinks and playtime.",
       "description_es": "Come, bebe, juega y apoya una buena causa: Kitsch + Sync dona el 20 % de las ventas de comida y bebida durante el evento a la escuela Lynwood Elementary. Trae a toda la familia a comer y jugar.",
       "registration": "Not required",
-      "notes": "Socks required in the play zone.",
-      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986."
+      "notes": "Free entry; food, drinks and play passes for sale. Socks required in the play zone.",
+      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986. 2026-12-08: cost pill shortened from 'Free entry; food, drinks and play passes for sale' (wrapped to 3 lines on the card; Alexandra); the full wording moved to notes."
     },
     {
       "organization": "Kitsch + Sync",
@@ -14619,13 +14619,13 @@
       "time_of_day": "Afternoon",
       "type": "Community Event",
       "ages": "Families",
-      "cost": "Free entry; food, drinks and play passes for sale",
+      "cost": "Free entry · paid extras",
       "active_sedentary": "Active",
       "description": "Eat, drink, play and give back: Kitsch + Sync donates 20% of food and beverage sales during the event to St. Francis Preschool. Bring the whole family for food, drinks and playtime.",
       "description_es": "Come, bebe, juega y apoya una buena causa: Kitsch + Sync dona el 20 % de las ventas de comida y bebida durante el evento a St. Francis Preschool. Trae a toda la familia a comer y jugar.",
       "registration": "Not required",
-      "notes": "Socks required in the play zone.",
-      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986."
+      "notes": "Free entry; food, drinks and play passes for sale. Socks required in the play zone.",
+      "internal_notes": "Added 2026-11-19 at Alexandra's request from Kitsch + Sync's December 2026 activities list, emailed to her (sponsor; they post it to their site and socials Nov 20-23). Partner record; fields copied from 1986. 2026-12-08: cost pill shortened from 'Free entry; food, drinks and play passes for sale' (wrapped to 3 lines on the card; Alexandra); the full wording moved to notes."
     },
     {
       "organization": "Kitsch + Sync",

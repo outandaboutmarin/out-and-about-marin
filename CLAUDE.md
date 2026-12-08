@@ -592,7 +592,7 @@ Always follow these when adding or editing events — they exist because of spec
     ("0-5 yrs", "$60-66", "$250 series · drop-ins OK") and put the detail in `notes` or the description; a long
     `time` also narrows the row. The lint models the card at **375 px** in English and Spanish. Deliberately not
     enforced (her calls, 2026-12-03): the "Happening now" / "Ended" status pill may add a third row, and 360 px
-    Android widths. If the card CSS changes, re-measure the model (HISTORY.md 2026-12-03).
+    Android widths. If the card CSS changes, re-measure the model (HISTORY.md 2026-12-03). **Fixed 2026-12-08:** a single pill too long for the row wraps onto two lines inside itself; the lint counted that as one row, so Pavilion Play Group (1156/1158) showed three lines and passed. It now counts every line, with a self-test.
 
 ## Regions (Marin, Napa, Telluride+)
 
