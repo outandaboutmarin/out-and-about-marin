@@ -7,7 +7,4 @@ Current folders and when to delete them:
 - hot_tips_v2/     Weekly Wednesday Hot Tips 1-8; after Wed Dec 16 (#7 Dec 9, #8 moved to Dec 16)
 - tag_oaa_blurb2/  "Tag Out and About" Tuesdays, Blurb 2 (Oct 27); after Tue Dec 8
 - tag_oaa_posts/   "Tag Out and About" Tuesdays (Oct 13, Nov 10, Dec 8, Dec 15 (moved from Nov 24)); after Tue Dec 15
-- `storytime_gift_nov26/`: "Dear Santa, more storytime, please." library storytime gift guide (5 slides), Fri Nov 27, 4 PM. Delete once published.
-- `week_of_nov26/`: Template A, weekend roundup fri-1..5 (Fri Nov 27, 7 PM) and week ahead sun-1..5 (Sun Nov 29, 5 PM). Delete after Nov 29.
-- `giving_tuesday_dec1/`: Giving Tuesday post for the Postpartum Support Center (2 slides, collaborator @postpartumsupportcenter), Tue Dec 1, 9 AM. Delete once published.
 - `holiday_weekend_dec11/`: Holiday weekend #2 carousel (Dec 11-13), DRAFT 2026-12-07, not scheduled. Delete once published, with approval.
