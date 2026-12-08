@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "events": [
     {
       "id": 1,
@@ -1228,10 +1228,11 @@
       "description": "Jumping Jacks is an hour-long class encouraging creative movement, balance, and hand-eye coordination in a high-energy, fun-filled atmosphere. The first half is free play with parents/caregivers interacting with children. The second half is group time with scarves, parachute, and bubbles. Crawling to 26 months session.",
       "registration": "Required — register at cityofsanrafael.org/recreation or call (415) 485-3333",
       "website": "https://www.cityofsanrafael.org/recreation",
-      "notes": "Series fee: $54-$96 for 12 classes. Drop-in: $10. Check current session dates at registration.",
+      "notes": "Series fee: $54-$96 for 12 classes. Drop-in: $10. Check current session dates at registration. | ALERT[2026-12-08]: No Jumping Jacks class Tuesday, December 8. | ALERT[2026-12-22]: No Jumping Jacks class Tuesday, December 22. | ALERT[2026-12-24]: No Jumping Jacks class Thursday, December 24. | ALERT[2026-12-29]: No Jumping Jacks class Tuesday, December 29. | ALERT[2026-12-31]: No Jumping Jacks class Thursday, December 31.",
       "location_group": "San Rafael",
       "event_name_es": "Jumping Jacks — Crawlers",
-      "description_es": "Jumping Jacks es una clase de una hora que fomenta el movimiento creativo, el equilibrio y la coordinación mano-ojo en un ambiente lleno de energía. La primera mitad es juego libre con los padres. La segunda mitad es tiempo en grupo con pañuelos, paracaídas y burbujas. Para bebés gateadores hasta 26 meses."
+      "description_es": "Jumping Jacks es una clase de una hora que fomenta el movimiento creativo, el equilibrio y la coordinación mano-ojo en un ambiente lleno de energía. La primera mitad es juego libre con los padres. La segunda mitad es tiempo en grupo con pañuelos, paracaídas y burbujas. Para bebés gateadores hasta 26 meses.",
+      "internal_notes": "2026-12-07 (phone session): San Rafael Library & Rec Instagram post (@sanrafaellibraryrec, screenshot supplied by Alexandra): 'No class tomorrow 12/8'; upcoming no-class dates Dec 22, 24, 29, 31. Added as dated ALERTs on both Jumping Jacks sessions (52 Crawlers, 53 Toddlers)."
     },
     {
       "id": 53,
@@ -1258,10 +1259,11 @@
       "description": "Jumping Jacks is an hour-long class encouraging creative movement, balance, and hand-eye coordination in a high-energy, fun-filled atmosphere. The first half is free play with parents/caregivers interacting with children. The second half is group time with scarves, parachute, and bubbles. 26 months to 4 years session.",
       "registration": "Required — register at cityofsanrafael.org/recreation or call (415) 485-3333",
       "website": "https://www.cityofsanrafael.org/recreation",
-      "notes": "Series fee: $54-$96 for 12 classes. Drop-in: $10. Check current session dates at registration.",
+      "notes": "Series fee: $54-$96 for 12 classes. Drop-in: $10. Check current session dates at registration. | ALERT[2026-12-08]: No Jumping Jacks class Tuesday, December 8. | ALERT[2026-12-22]: No Jumping Jacks class Tuesday, December 22. | ALERT[2026-12-24]: No Jumping Jacks class Thursday, December 24. | ALERT[2026-12-29]: No Jumping Jacks class Tuesday, December 29. | ALERT[2026-12-31]: No Jumping Jacks class Thursday, December 31.",
       "location_group": "San Rafael",
       "event_name_es": "Jumping Jacks — Toddlers",
-      "description_es": "Jumping Jacks es una clase de una hora que fomenta el movimiento creativo, el equilibrio y la coordinación mano-ojo. La primera mitad es juego libre con los padres. La segunda mitad es tiempo en grupo con pañuelos, paracaídas y burbujas. Para niños de 26 meses a 4 años."
+      "description_es": "Jumping Jacks es una clase de una hora que fomenta el movimiento creativo, el equilibrio y la coordinación mano-ojo. La primera mitad es juego libre con los padres. La segunda mitad es tiempo en grupo con pañuelos, paracaídas y burbujas. Para niños de 26 meses a 4 años.",
+      "internal_notes": "2026-12-07 (phone session): San Rafael Library & Rec Instagram post (@sanrafaellibraryrec, screenshot supplied by Alexandra): 'No class tomorrow 12/8'; upcoming no-class dates Dec 22, 24, 29, 31. Added as dated ALERTs on both Jumping Jacks sessions (52 Crawlers, 53 Toddlers)."
     },
     {
       "id": 55,
