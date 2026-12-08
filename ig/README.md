@@ -10,7 +10,4 @@ Current folders and when to delete them:
 - `storytime_gift_nov26/`: "Dear Santa, more storytime, please." library storytime gift guide (5 slides), Fri Nov 27, 4 PM. Delete once published.
 - `week_of_nov26/`: Template A, weekend roundup fri-1..5 (Fri Nov 27, 7 PM) and week ahead sun-1..5 (Sun Nov 29, 5 PM). Delete after Nov 29.
 - `giving_tuesday_dec1/`: Giving Tuesday post for the Postpartum Support Center (2 slides, collaborator @postpartumsupportcenter), Tue Dec 1, 9 AM. Delete once published.
-- `holiday_weekend_dec4/`: Holiday weekend #1 carousel (Fri Dec 4 - Sun Dec 6, 5 slides) with caption.md, builder and render script; drafted on the phone 2026-12-01; scheduled Wed Dec 2, 4:30 PM PT (Metricool 451496589). Delete once published.
-- `flood_dec4/`: Tide flooding post for Fri Dec 4 - Tue Dec 8 (cover, Manzanita, Lucky Drive, Flood Toolkit rebuilt with Tideline Marin, end slide), drafted on the phone 2026-12-03, scheduled Thu Dec 3, 4:45 PM PT (Metricool 453087652); builder `build_flood_dec4.py` (NOAA + 1.50 ft, 6.9 ft, +90 min, nearest 5 min). Delete once published.
-- `week_ahead_dec7/`: Template A week ahead, Mon Dec 7 - Thu Dec 10 (Pet Nights with Santa, Fratello Marionettes, Nutcracker Puppet Show), 5 slides + caption.md + builder, drafted on the phone 2026-12-04 approved; scheduled Sun Dec 6, 4:30 PM PT (Metricool 454689227). Delete once published.
 - `holiday_weekend_dec11/`: Holiday weekend #2 carousel (Dec 11-13), DRAFT 2026-12-07, not scheduled. Delete once published, with approval.
