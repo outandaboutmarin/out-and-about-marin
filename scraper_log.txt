@@ -1,6 +1,6 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-07
-Time: 04:26:40
+Date: 2026-12-08
+Time: 21:26:30
 
 Total events in events.json: 549
 Active events: 486
@@ -11,16 +11,16 @@ Events by type:
   Farmers Market: 18
   Festival: 14
   Fitness: 26
-  Grown-Ups Only!: 57
-  Kids Programs: 105
+  Grown-Ups Only!: 56
+  Kids Programs: 107
   Library: 140
-  Music and Movies: 71
+  Music and Movies: 70
 
 Events by town:
   Belvedere: 1
   Bolinas: 6
-  Calistoga: 32
-  Corte Madera: 33
+  Calistoga: 31
+  Corte Madera: 32
   Dolores: 10
   Fairfax: 18
   Greenbrae: 4
@@ -36,13 +36,13 @@ Events by town:
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 58
+  Novato: 61
   Point Reyes Station: 5
   Ridgway: 10
   Ross: 6
   San Anselmo: 12
   San Geronimo: 2
-  San Rafael: 75
+  San Rafael: 74
   Sausalito: 28
   St. Helena: 17
   Telluride: 29
