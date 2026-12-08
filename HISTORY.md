@@ -470,6 +470,11 @@ which made the fix easy to trust.
 - **Jumping Jacks (52, 53):** dated ALERTs for no class Dec 8, 22, 24, 29, 31 (San Rafael Library & Rec Instagram).
 - **Social Klub source #46 run:** nothing new on the website (Bluey 2190, Hiccapop 2193, gingerbread 2191/2192 all match); Frosty Tree Ornament ($5 add-on, Dec 5-20) offered for Holiday Happenings, not added; Instagram unreadable without login.
 - **Pill lint blind spot fixed (rule 31):** Alexandra saw Pavilion Play Group's cost pill wrap to a third line. The lint counted a pill that wraps inside itself as one row. `_pill_rows()` now counts every line; self-test added (107/107). Five costs shortened: 1156/1158 `$10 drop-in · punch cards`; 2103/2104/2106 `Free entry · paid extras` (old wording moved to notes).
+- **Novato Library Family Play Date (2223-2225):** Tue Dec 15, 22, 29, 10 AM, while storytime is on break (novatolibrary Instagram); id 11's Dec 15 ALERT became `skip: 2026-12-15`. Ids 2224/2225 reuse numbers the Dec 7 purge freed (offered to renumber; no answer).
+- **Caroling at the Depot (1951, Dec 13):** flyer matched the record; snacks line offered, not added.
+- **Christmas Pageant and Holiday Service at MV Episcopal Church (2226):** Thu Dec 24, 3-5 PM, Church of Our Saviour, 10 Old Mill St; title is Alexandra's; date from the church's Dec 6 bulletin.
+- **Instagram accessibility guide (@design.rehab.services, Dec 7):** only the caption and comments were readable without login; slides not read.
+- **Phone inbox:** new Taxes open item (2026 tax year: $250 SMMC fee + consulting fees paid to Alexandra Saavedra).
 
 ## 2026-12-06 (desktop sync)
 
