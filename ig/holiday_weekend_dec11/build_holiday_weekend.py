@@ -17,6 +17,7 @@ SAT1=[("8 AM","Pancake Breakfast with Santa","San Anselmo"),
 ("10 AM–1 PM","Battle of the Bells with Santa","Novato"),
 ("10 AM, 2 & 5 PM","How to Warm a Dragon","Ross"),
 ("10 AM–4 PM","Sausalito Winter Market","Sausalito"),
+("10 AM–4 PM","Free Day @ Discovery Museum","Sausalito"),
 ("11 AM–3 PM","Winter Petting Zoo","Larkspur"),
 ("11 AM–4 PM","Gift Wrapping & Santa","Corte Madera"),
 ("11 AM–5 PM","Winter Makers Market & Santa","Mill Valley")]
@@ -138,7 +139,7 @@ end=f'''<div class="slide dark" style="padding:90px 76px">
 <div style="position:absolute;left:76px;bottom:100px"><div style="background:#fff;color:{NAVY};border-radius:60px;padding:28px 48px;font-size:33px;font-weight:500;display:inline-block">outandaboutmarin.com</div><div class="kicker" style="font-size:25px;margin-top:28px">@outandaboutmarin</div></div></div>'''
 slides=[cover,
  dayslide("FRI","11","Friday",FRI,"10 EVENTS",2,T,rh=81,fs=31),
- dayslide("SAT","12","Saturday",SAT1+SAT2,"20 EVENTS",3,T,rh=40,fs=30),
+ dayslide("SAT","12","Saturday",SAT1+SAT2,"21 EVENTS",3,T,rh=38,fs=30),
  dayslide("SUN","13","Sunday",SUN1+SUN2,"16 EVENTS",4,T,rh=51,fs=29),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
