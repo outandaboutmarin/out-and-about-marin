@@ -476,6 +476,15 @@ which made the fix easy to trust.
 - **Instagram accessibility guide (@design.rehab.services, Dec 7):** only the caption and comments were readable without login; slides not read.
 - **Phone inbox:** new Taxes open item (2026 tax year: $250 SMMC fee + consulting fees paid to Alexandra Saavedra).
 
+## 2026-12-09 (phone session)
+- **Bay Area Discovery Museum Free Day (2251-2253):** Wed Dec 9, Sat Dec 12, Wed Dec 16, 10 AM-4 PM, cost 'Free for Marin residents', from the museum's flyer (Nextdoor); not on the museum's website. Retitled 'Free Day @ Bay Area Discovery Museum' at Alexandra's request.
+- **VMA Reopening Celebration (2254):** Sat Jan 9, 12-5 PM, Marin Center, featured; from themarincenter Instagram (county site blocks the cloud session).
+- **BelTib cookie decorating (2196):** time 3:30-4:30 PM, ages All ages, description from the library's Instagram.
+- Caroling at the Depot / Cafe Aroma caroling (1989): already listed, no change.
+- **Marin Mommies Dec 11-13 post reviewed:** all Marin items already listed or previously declined; Ornament Painting (MAGC) and Teddy Bear Tea (Le Petit Jardin, St. Vincent San Rafael, not Mill Valley as MM said) skipped by Alexandra; Chanukah Glowfest held (2026 date not confirmed).
+- **Holiday weekend #2 carousel:** added Tour de Lights 2250, It's a Wonderful Life 2243 and BADM Free Day 2252 (47 events; Saturday fits 21 rows with td line-height 1.2); end-slide screenshot retaken with the clock set to 7 AM; SCHEDULED Wed Dec 9, 4:30 PM PT, Metricool 461263060, images checked by md5.
+- Drafted an Instagram comment for @thelocalhypegirl's post (what the app is first, why Alexandra built it last); she posts it herself.
+
 ## 2026-12-06 (desktop sync)
 
 - Phone inbox applied (item 15: the Dec 2 carousel, Dec 3 Prince Tides post and Dec 6 week-ahead post all PUBLISHED per Metricool; item 21 Metta 2222; rule 31 pill lint). Slides for flood_dec4 and week_ahead_dec7 copied to Dropbox Instagram slides. No stray post from the desktop's interrupted Dec 2 Metricool call (only 451496589 exists for the carousel).
