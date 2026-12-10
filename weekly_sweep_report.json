@@ -1,10 +1,19 @@
 {
-  "sweep_date": "2026-12-09",
+  "sweep_date": "2026-12-10",
   "suggested_events": [
     {
       "date": "TBD",
       "day_label": "Check calendar",
       "title": "2027 Court Memberships &#8211; Registration Opens December 14",
+      "time": "See website",
+      "location": "Strawberry Recreation District, Mill Valley",
+      "source": "Strawberry Rec",
+      "source_type": "AUTO"
+    },
+    {
+      "date": "TBD",
+      "day_label": "Check calendar",
+      "title": "Winter Swim Lesson Registration",
       "time": "See website",
       "location": "Strawberry Recreation District, Mill Valley",
       "source": "Strawberry Rec",
@@ -250,39 +259,6 @@
       "website": "https://parks.marincounty.gov/discoverlearn/events-calendar"
     },
     {
-      "date": "2026-12-09",
-      "day_label": "Wednesday, 2026-12-09",
-      "title": "Canceled: Teen Advisory Board",
-      "time": "All day",
-      "location": "Mill Valley Public Library",
-      "description": "TAB meetings will be in-person at the library\u2019s Conference room, the 2nd Tuesday of every. More days will be added based on programs or outreach events teens are currently planning. Email Jasmyn, teen@cityofmillvalley.org if you have any questions. Visit www.millvalleylibrary.org/teen for all TAB in",
-      "source": "https://millvalleylibrary.libcal.com/event/17266947",
-      "website": "https://millvalleylibrary.libcal.com/event/17266947",
-      "source_type": "AUTO"
-    },
-    {
-      "date": "2026-12-09",
-      "day_label": "Wednesday, 2026-12-09",
-      "title": "Panel to Panel: Comicbook Launch Party",
-      "time": "All day",
-      "location": "Creekside Room",
-      "description": "Panel to Panel club invites you to an evening to mingle and be the first to view their printed anthology of comics! The comics are from current members ages 10-14. There will be a small panel presentation where all the members will answer a Q and A of their contribution to the comic and a viewing of",
-      "source": "https://millvalleylibrary.libcal.com/event/17267114",
-      "website": "https://millvalleylibrary.libcal.com/event/17267114",
-      "source_type": "AUTO"
-    },
-    {
-      "date": "2026-12-09",
-      "day_label": "Wednesday, 2026-12-09",
-      "title": "Tween Hangout (ages 9-13 Only) : Diamond Art",
-      "time": "10:30 PM",
-      "location": "Creekside Room",
-      "description": "Every Second Wed tweens will have a space to do a variety of things: crafts, work together to finish escape room kits, cook tasty treats and play games! Just drop in! Snacks provided. Ages 9-13 only registration required  Sep : Mini Mahjong Lesson  Oct: Haunted Gingerbread Houses  Nov: (Canceled) Fi",
-      "source": "https://millvalleylibrary.libcal.com/event/17266852",
-      "website": "https://millvalleylibrary.libcal.com/event/17266852",
-      "source_type": "AUTO"
-    },
-    {
       "date": "2026-12-10",
       "day_label": "Thursday, 2026-12-10",
       "title": "Nature Club - Winter Wonders",
@@ -426,6 +402,17 @@
       "source_type": "AUTO"
     },
     {
+      "date": "2027-01-13",
+      "day_label": "Wednesday, 2027-01-13",
+      "title": "Tween Hangout (ages 9-13 Only) : Paint\\, Sip & Chips",
+      "time": "10:30 PM",
+      "location": "Creekside Room",
+      "description": "Every Second Wed tweens will have a space to do a variety of things: crafts, work together to finish escape room kits, cook tasty treats and play games! Just drop in! Snacks provided. Ages 9-13 only registration required  Come enjoy a painting session with Sips (juice) and chips to snack on!  Feb: S",
+      "source": "https://millvalleylibrary.libcal.com/event/18017768",
+      "website": "https://millvalleylibrary.libcal.com/event/18017768",
+      "source_type": "AUTO"
+    },
+    {
       "date": "2027-01-25",
       "day_label": "Monday, 2027-01-25",
       "title": "Mahjong for Tweens",
@@ -434,6 +421,17 @@
       "description": "Don't know pung from chow? No idea what bams, cracks, or dots are? Or already mastered Mahjong and want to share it with others? Join us for a month-long series of hands-on lessons that build your Mahjong knowledge week after week. Together, we'll learn the basics, build the walls, and strategize wi",
       "source": "https://millvalleylibrary.libcal.com/event/18056624",
       "website": "https://millvalleylibrary.libcal.com/event/18056624",
+      "source_type": "AUTO"
+    },
+    {
+      "date": "2027-01-27",
+      "day_label": "Wednesday, 2027-01-27",
+      "title": "Books & Bites -  Grounded: Four Muslim Kids\\, One Stormy Night\\, and an Unexpected Airport Adventure",
+      "time": "10:30 PM",
+      "location": "Conference Room",
+      "description": "Join our book club for fourth and fifth graders. At the event we\u2019ll talk about the book, have a snack, and do a fun book-related activity. Sign up below, then come to the Library and pick up a free copy of the book, while supplies last. Fourth and fifth graders only. This month's book is Grounded: F",
+      "source": "https://millvalleylibrary.libcal.com/event/18017817",
+      "website": "https://millvalleylibrary.libcal.com/event/18017817",
       "source_type": "AUTO"
     },
     {
@@ -481,6 +479,17 @@
       "source_type": "AUTO"
     },
     {
+      "date": "2027-02-10",
+      "day_label": "Wednesday, 2027-02-10",
+      "title": "Tween Hangout (ages 9-13 Only) : Squishy and Fidget Toy Creations",
+      "time": "10:30 PM",
+      "location": "Creekside Room",
+      "description": "Every Second Wed tweens will have a space to do a variety of things: crafts, work together to finish escape room kits, cook tasty treats and play games! Just drop in! Snacks provided. Ages 9-13 only registration required  Make your own squishies and fidget toys!  Feb: Squishy and Fidget Toy Creation",
+      "source": "https://millvalleylibrary.libcal.com/event/18017769",
+      "website": "https://millvalleylibrary.libcal.com/event/18017769",
+      "source_type": "AUTO"
+    },
+    {
       "date": "2027-02-22",
       "day_label": "Monday, 2027-02-22",
       "title": "Mahjong for Tweens",
@@ -489,6 +498,17 @@
       "description": "Don't know pung from chow? No idea what bams, cracks, or dots are? Or already mastered Mahjong and want to share it with others? Join us for a month-long series of hands-on lessons that build your Mahjong knowledge week after week. Together, we'll learn the basics, build the walls, and strategize wi",
       "source": "https://millvalleylibrary.libcal.com/event/18056627",
       "website": "https://millvalleylibrary.libcal.com/event/18056627",
+      "source_type": "AUTO"
+    },
+    {
+      "date": "2027-02-24",
+      "day_label": "Wednesday, 2027-02-24",
+      "title": "Books & Bites - The Harlem Charade",
+      "time": "10:30 PM",
+      "location": "Conference Room",
+      "description": "Join our book club for fourth and fifth graders. At the event we\u2019ll talk about the book, have a snack, and do a fun book-related activity. Sign up below, then come to the Library and pick up a free copy of the book, while supplies last. Fourth and fifth graders only. This month's book is The Harlem ",
+      "source": "https://millvalleylibrary.libcal.com/event/18017818",
+      "website": "https://millvalleylibrary.libcal.com/event/18017818",
       "source_type": "AUTO"
     },
     {
