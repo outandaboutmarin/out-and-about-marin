@@ -485,6 +485,16 @@ which made the fix easy to trust.
 - **Holiday weekend #2 carousel:** added Tour de Lights 2250, It's a Wonderful Life 2243 and BADM Free Day 2252 (47 events; Saturday fits 21 rows with td line-height 1.2); end-slide screenshot retaken with the clock set to 7 AM; SCHEDULED Wed Dec 9, 4:30 PM PT, Metricool 461263060, images checked by md5.
 - Drafted an Instagram comment for @thelocalhypegirl's post (what the app is first, why Alexandra built it last); she posts it herself.
 
+## 2026-12-09 to 2026-12-10 (phone session)
+
+- **Instagram:** Holiday weekend #2 carousel (Dec 11-13, 47 events) published Wed Dec 9, 4:30 PM (Metricool 461263060, instagram.com/p/Dgv3y-NDN4V). Week ahead Mon Dec 14 - Thu Dec 17 scheduled Sun Dec 13, 4:30 PM (Metricool 463227090; events 2196, 2253, 2143; images checked by md5).
+- **Template A end slide is now standard** (Alexandra 2026-12-10): the app inside a tilted phone on the right, logo, name, tagline and COMMENT "OUT" on the left. Builder, render script, logo and `app_screenshot.js` (retakes the home-page screenshot for a given date, so no stale ALERT shows) are in `templates/template_a/`.
+- **Connect Claude to Instagram (Meta API):** no connector exists in the directory; the Meta developer app and token route is saved as a new open item for the desktop.
+- **Phoenix:** partner events 2255 (En Plein Air: Historical Fiction Book Club, Tue Jan 19, 6:30 PM, Mill Valley TBA) and 2256 (So You Want to Write a Children's Book?, Wed Jan 27, session 1 of 3; Feb 24 and Mar 31 not listed separately, and no Artist's Way listings, Alexandra: skip).
+- **Metta (item 58zzo):** the Dec 8 sweep's finding that Gentle Prenatal (2175) was missing from mettayogastudio.com/mama was wrong; the raw page lists "Gentle Prenatal, Mondays 6:45 pm in San Rafael". The sweep had used a summarizing fetch; read sponsor pages raw.
+- **The Cave:** at Alexandra's request (their email), sweep source #56 (Kids' Night Out, Ninja Night, Sunday Open Gym; camps skipped) and partner listings 2257 (Kids' Night Out: Winter Wonderland Night, Sat Dec 19, 4:30-9 PM, Corte Madera), 2258 and 2259 (Open Gym, Sundays 9-11 AM, Corte Madera and San Rafael, 6+, $32.70). No 2027 Ninja Night dates posted yet. Alexandra is emailing them about holiday Sundays (Dec 20, 27), 2027 Ninja Night and Jan/Feb KNO dates, 25 vs 425 Dodie St, and open gym ages/price.
+- **Lesson:** the container clock is UTC; at 4:37 PM Pacific it already read Dec 11, and the Cave work was first stamped with the wrong date. Fixed before sync. Always run `TZ=America/Los_Angeles date` before writing a date.
+
 ## 2026-12-06 (desktop sync)
 
 - Phone inbox applied (item 15: the Dec 2 carousel, Dec 3 Prince Tides post and Dec 6 week-ahead post all PUBLISHED per Metricool; item 21 Metta 2222; rule 31 pill lint). Slides for flood_dec4 and week_ahead_dec7 copied to Dropbox Instagram slides. No stray post from the desktop's interrupted Dec 2 Metricool call (only 451496589 exists for the carousel).
