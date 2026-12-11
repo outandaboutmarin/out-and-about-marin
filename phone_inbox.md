@@ -6,6 +6,7 @@ commits.** See "Phone inbox" in CLAUDE.md. Skip any entry the target file alread
 
 ## Pending
 
+- open_items.md, item 21 (sponsors), The Cave: 2026-12-11 phone session added source #56 (Kids' Night Out, Ninja Night, Sunday Open Gym; camps skipped) and partner listings 2257 (KNO Dec 19, Corte Madera), 2258/2259 (Sunday Open Gym 9-11 AM, Corte Madera and San Rafael). Alexandra is emailing The Cave: holiday open gym Dec 20/27, 2027 Ninja Night dates, Jan/Feb KNO dates, 25 vs 425 Dodie St, open gym ages/price. Add their answers when they reply.
 - 2026-12-10 (phone), open_items.md item 58zzo: CLOSE it. Gentle Prenatal Yoga (id 2175, Mon 6:45 PM, San Rafael) IS still on mettayogastudio.com/mama (read in full, raw, 2026-12-10: "Gentle Prenatal, Mondays 6:45 pm in San Rafael"). The Dec 8 sweep's finding was wrong, most likely a summarizing fetch dropping it. No need to ask Ashley; 2175 unchanged. Move to Recently closed and regenerate the dashboard.
 
 - 2026-12-10 (phone), FYI only (no Dropbox action unless the partner workbook tracks Phoenix listings): added Phoenix partner events 2255 En Plein Air: Historical Fiction Book Club (Tue Jan 19, 6:30 PM, Mill Valley TBA, $12 seat) and 2256 So You Want to Write a Children's Book? (Wed Jan 27, 6:30 PM, Mill Valley TBA, $175 series / $150 by Jan 5; series also Feb 24 and Mar 31) from their Dec-Jan flyer. The Artist's Way (Jan 12, 26) still not an event listing.
