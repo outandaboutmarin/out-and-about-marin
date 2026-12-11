@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "events": [
     {
       "id": 1,
@@ -18038,6 +18038,86 @@
       "notes": "Curtain raising at noon. No tickets required.",
       "location_group": "San Rafael",
       "internal_notes": "Source: themarincenter Instagram post (screenshot from Alexandra 2026-12-09). marincenter.marincounty.gov/vma50 blocked by Cloudflare from the cloud session, full schedule not read. Featured at Alexandra's OK."
+    },
+    {
+      "organization": "The Phoenix Used Bookshop",
+      "status": "Active",
+      "featured": false,
+      "partner": true,
+      "contact": {
+        "name": "The Phoenix Used Bookshop",
+        "phone": "(628) 276-0144",
+        "email": "info@phoenixusedbookshop.com",
+        "instagram": "phoenixusedbookshop"
+      },
+      "socials": {
+        "instagram": "phoenixusedbookshop"
+      },
+      "indoor_outdoor": "Indoor",
+      "id": 2255,
+      "event_name": "En Plein Air: Historical Fiction Book Club",
+      "event_name_es": "En Plein Air: club de lectura de ficción histórica",
+      "venue": "Location to be announced (Mill Valley)",
+      "address": "Location to be announced; Mill Valley",
+      "town": "Mill Valley",
+      "location_group": "Mill Valley",
+      "type": "Grown-Ups Only!",
+      "ages": "Adults",
+      "cost": "$12 seat; book + seat extra",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2027-01-19",
+      "expires": "2027-01-19",
+      "day": "Tuesday",
+      "time": "6:30 PM",
+      "time_of_day": "Evening",
+      "description": "The Phoenix's historical fiction book club, which meets outdoors around Southern Marin from April to October and indoors in the rainy season. Reserve your book and seat, or a seat only if you already own the book; this month's title will be revealed on The Phoenix's Instagram and newsletter.",
+      "description_es": "El club de lectura de ficción histórica de The Phoenix, que se reúne al aire libre en el sur de Marin de abril a octubre y bajo techo en la temporada de lluvias. Reserva tu libro y tu lugar, o solo el lugar si ya tienes el libro; el título del mes se anunciará en el Instagram y el boletín de The Phoenix.",
+      "registration": "Required: reserve on The Phoenix's website",
+      "website": "https://www.phoenixusedbookshop.com/book-club-outdoors",
+      "notes": "Location in Mill Valley to be announced.",
+      "internal_notes": "Added 2026-12-10 (phone) at Alexandra's request from The Phoenix's Dec-Jan flyer (photo she sent): Tue Jan 19, 6:30 PM, 'Our historical fiction book club, Mill Valley'. Partner record (Phoenix Featured Partner). phoenixusedbookshop.com/book-club-outdoors read 2026-12-10: Jan 19, location TBD, third Tuesday monthly, indoors Nov-Mar, adults only; seat-only reservation $12 (book + seat price not shown). Flyer says Mill Valley; the site says TBD. Book title not yet revealed. Future dates could become a Monthly (third Tuesday) record once locations are set.",
+      "logo": "assets/ads/phoenix_logo.png"
+    },
+    {
+      "organization": "The Phoenix Used Bookshop",
+      "status": "Active",
+      "featured": false,
+      "partner": true,
+      "contact": {
+        "name": "The Phoenix Used Bookshop",
+        "phone": "(628) 276-0144",
+        "email": "info@phoenixusedbookshop.com",
+        "instagram": "phoenixusedbookshop"
+      },
+      "socials": {
+        "instagram": "phoenixusedbookshop"
+      },
+      "indoor_outdoor": "Indoor",
+      "id": 2256,
+      "event_name": "So You Want to Write a Children's Book?",
+      "event_name_es": "So You Want to Write a Children's Book?",
+      "venue": "Location to be announced (Mill Valley)",
+      "address": "Location to be announced; Mill Valley",
+      "town": "Mill Valley",
+      "location_group": "Mill Valley",
+      "type": "Grown-Ups Only!",
+      "ages": "Adults",
+      "cost": "$175 series ($150 by Jan 5)",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "event_date": "2027-01-27",
+      "expires": "2027-01-27",
+      "day": "Wednesday",
+      "time": "6:30 PM",
+      "time_of_day": "Evening",
+      "description": "Have a picture book idea or a half-finished manuscript? This small group, limited to seven writers, meets once a month for three months with local children's author Audrey Nixon. Session 1 sets a goal for your book, and Stef from The Phoenix shares what she's learned about publishing board books and crowdfunding on Kickstarter. The series continues February 24 and March 31.",
+      "description_es": "¿Tienes una idea para un libro ilustrado o un manuscrito a medio terminar? Este grupo pequeño, de solo siete escritores, se reúne una vez al mes durante tres meses con la autora local de libros infantiles Audrey Nixon. En la primera sesión fijas una meta para tu libro, y Stef de The Phoenix comparte lo que ha aprendido sobre publicar libros de cartón y financiarlos en Kickstarter. La serie continúa el 24 de febrero y el 31 de marzo.",
+      "registration": "Required: sign up on The Phoenix's website (7 spots)",
+      "website": "https://www.phoenixusedbookshop.com/workshops",
+      "notes": "Session 1 of 3. Just 7 spots. Early bird price until January 5.",
+      "internal_notes": "Added 2026-12-10 (phone) at Alexandra's request from The Phoenix's Dec-Jan flyer (Wed Jan 27, 'Session 1 with local author Audrey, Mill Valley'). Partner record. phoenixusedbookshop.com/workshops read 2026-12-10: meets Jan 27, Feb 24 and Mar 31 at 6:30 PM; 3-session series $175, $150 early bird until 1/5/27; just 7 spots; tagged Adult, Mill Valley. Added as one listing for the series start (a sign-up series, not drop-in); add Feb 24 / Mar 31 records only if Alexandra asks. Title kept in English in Spanish too, like the other Phoenix titles.",
+      "logo": "assets/ads/phoenix_logo.png"
     }
   ]
 }

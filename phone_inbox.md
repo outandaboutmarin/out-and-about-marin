@@ -6,6 +6,8 @@ commits.** See "Phone inbox" in CLAUDE.md. Skip any entry the target file alread
 
 ## Pending
 
+- 2026-12-10 (phone), FYI only (no Dropbox action unless the partner workbook tracks Phoenix listings): added Phoenix partner events 2255 En Plein Air: Historical Fiction Book Club (Tue Jan 19, 6:30 PM, Mill Valley TBA, $12 seat) and 2256 So You Want to Write a Children's Book? (Wed Jan 27, 6:30 PM, Mill Valley TBA, $175 series / $150 by Jan 5; series also Feb 24 and Mar 31) from their Dec-Jan flyer. The Artist's Way (Jan 12, 26) still not an event listing.
+
 - 2026-12-10 (phone), Template A (item 15 / Instagram templates): Alexandra made the new end slide STANDARD: app screenshot inside a tilted phone on the right, logo + name, "Your resource for family fun and local things to do with kids!", "Filter by town, ages, day and cost.", COMMENT "OUT" button and web address on the left. Update `build_template_a_4x5.py` in Dropbox to match `templates/template_a/build_template_a_week_ahead.py` (repo); retake `app_home.png` per post with `templates/template_a/app_screenshot.js`. Add a note to the Instagram process docs/memory.
 
 - 2026-12-10 (phone), open_items.md item 15: Week ahead Mon Dec 14 - Thu Dec 17 SCHEDULED Sun Dec 13, 4:30 PM PT, Metricool 463227090 (Template A, 3 events: 2196 cookie crafternoon, 2253 Discovery Museum free day, 2143 Jolly Thursdays; new end slide with a tilted-phone app screenshot). Copy `ig/week_ahead_dec13/` to Dropbox Instagram slides once it publishes.
