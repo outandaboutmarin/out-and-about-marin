@@ -6,6 +6,8 @@ commits.** See "Phone inbox" in CLAUDE.md. Skip any entry the target file alread
 
 ## Pending
 
+- 2026-12-10 (phone), open_items.md item 15: Week ahead Mon Dec 14 - Thu Dec 17 SCHEDULED Sun Dec 13, 4:30 PM PT, Metricool 463227090 (Template A, 3 events: 2196 cookie crafternoon, 2253 Discovery Museum free day, 2143 Jolly Thursdays; new end slide with a tilted-phone app screenshot). Copy `ig/week_ahead_dec13/` to Dropbox Instagram slides once it publishes.
+
 - 2026-12-09 (phone), open_items.md, new item in Marketing: **Connect Claude to Instagram (Meta API).** Goal (Alexandra): Claude replies by DM to people who comment (e.g. "OUT"), responds to followers, publishes, reads Reels stats, like the @iknowig "Claude + Instagram" post. No official claude.ai Instagram connector exists (directory searched 2026-12-09). Plan: at a computer, Claude walks her through creating a Meta developer app ("OAA Claude") linked to @outandaboutmarin (Business/Creator account + Facebook Page) and a long-lived access token; the token is saved via the secure credential form for graph.facebook.com (never pasted in chat); Claude tests by reading recent comments (sends nothing). DMs to the public need Meta app review (screencast + privacy policy page). Instant auto-replies would need an always-on Supabase Edge Function (show her first). She approves all reply wording before anything is sent. **Needs from you:** start the walkthrough when at the computer.
 
 - 2026-12-09 (phone), open_items.md item 15: Holiday weekend #2 carousel (Dec 11-13, 47 events) SCHEDULED Wed Dec 9, 4:30 PM PT, Metricool 461263060. Copy `ig/holiday_weekend_dec11/` to Dropbox Instagram slides once it publishes.
