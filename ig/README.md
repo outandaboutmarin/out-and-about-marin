@@ -8,3 +8,6 @@ Current folders and when to delete them:
 - tag_oaa_blurb2/  "Tag Out and About" Tuesdays, Blurb 2 (Oct 27); after Tue Dec 8
 - tag_oaa_posts/   "Tag Out and About" Tuesdays (Oct 13, Nov 10, Dec 8, Dec 15 (moved from Nov 24)); after Tue Dec 15
 - `holiday_weekend_dec11/`: Holiday weekend #2 carousel (Dec 11-13), DRAFT 2026-12-07, not scheduled. Delete once published, with approval.
+- `week_ahead_dec13/`: Week ahead Dec 14-17, SCHEDULED Sun Dec 13, 4:30 PM (Metricool 463227090). Delete once published, with approval.
+
+Template A builder, end slide and app-screenshot script live permanently in `templates/template_a/` (see its README).
