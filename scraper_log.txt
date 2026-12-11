@@ -1,13 +1,13 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-10
-Time: 02:41:25
+Time: 07:39:14
 
-Total events in events.json: 559
-Active events: 496
+Total events in events.json: 561
+Active events: 498
 Temp. closed: 0
 
 Events by type:
-  Community Event: 118
+  Community Event: 120
   Farmers Market: 18
   Festival: 14
   Fitness: 26
@@ -24,7 +24,7 @@ Events by town:
   Dolores: 10
   Fairfax: 18
   Greenbrae: 3
-  Inverness: 3
+  Inverness: 4
   Larkspur: 40
   Marin City: 9
   Marin County: 1
@@ -37,7 +37,7 @@ Events by town:
   Nicasio/San Geronimo: 2
   Norwood: 18
   Novato: 60
-  Point Reyes Station: 5
+  Point Reyes Station: 6
   Ridgway: 10
   Ross: 6
   San Anselmo: 12
@@ -54,7 +54,6 @@ Events by town:
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
-  🔔 PAGE CHANGED: Mill Valley Public Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
