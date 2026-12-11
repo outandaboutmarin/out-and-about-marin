@@ -56,11 +56,14 @@ for k,e in enumerate(ev):
 <h2 style="font-size:{fs}px">{html.escape(e["name"])}</h2><div class="where">{html.escape(e["where"])}</div>
 <div class="pills">{pills}</div><div class="time">{e["time"]}</div><div class="desc">{html.escape(e["desc"])}</div></div>
 <div class="foot"><div class="dots">{dots}</div><div class="lib">LINK IN BIO</div></div></div>''')
-H.append(f'''<div class="slide dark"><img class="logo" src="logo_white.png" style="width:180px;margin-top:86px">
-<div class="brand" style="font-size:80px;margin-top:40px">{brand}</div>
-<div style="font-family:'Playfair Display',serif;font-size:70px;line-height:1.25;margin:70px 120px 0">Your resource for family fun and local things to do with kids!</div>
-<div class="btn" style="margin-top:72px">COMMENT &ldquo;OUT&rdquo;</div>
-<div style="font-family:'Playfair Display',serif;font-size:54px;line-height:1.3;margin-top:64px">and we'll send you the link<br>to the web app!</div>
-<div style="position:absolute;bottom:62px;left:0;right:0;font-size:44px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>''')
+H.append(f'''<div class="slide dark" style="text-align:left">
+<div style="position:absolute;right:-10px;top:300px;width:430px;height:950px;transform:rotate(8deg);border:14px solid #05080F;border-radius:62px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 3px #3A4A72;background:#fff"><img src="app_home.png" style="width:100%;display:block"></div>
+<div style="position:absolute;left:76px;top:80px;display:flex;align-items:center;gap:26px"><img src="logo_white.png" style="width:96px"><div class="brand" style="font-size:58px">{brand}</div></div>
+<div style="position:absolute;left:76px;top:300px;width:540px">
+<div style="font-family:'Playfair Display',serif;font-size:66px;line-height:1.2">Your resource for family fun and local things to do with kids!</div>
+<div style="font-size:36px;line-height:1.45;color:#C9CEDB;margin-top:36px">Filter by town, ages, day and cost.</div>
+<div style="background:#fff;color:{NAVY};font-weight:600;font-size:50px;letter-spacing:3px;border-radius:80px;padding:30px 0;text-align:center;margin-top:60px;width:500px">COMMENT &ldquo;OUT&rdquo;</div>
+<div style="font-family:'Playfair Display',serif;font-size:44px;line-height:1.3;margin-top:40px">and we'll send you the link to the web app!</div></div>
+<div style="position:absolute;bottom:62px;left:76px;font-size:40px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>''')
 H.append('</body></html>')
 open('deck.html','w',encoding='utf-8').write('\n'.join(H))
