@@ -1,6 +1,6 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-11
-Time: 02:33:04
+Time: 07:44:31
 
 Total events in events.json: 551
 Active events: 489
@@ -54,7 +54,6 @@ Events by town:
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
-  🔔 PAGE CHANGED: San Anselmo Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
