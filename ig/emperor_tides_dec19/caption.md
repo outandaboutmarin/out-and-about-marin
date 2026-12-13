@@ -16,4 +16,4 @@ Swipe for closure times, then check the WET app before you go. Send this to a fr
 
 ## First comment
 
-Presents first, tide chart second. Who's driving to Grandma's?
+Santa's swapping the sleigh for a paddleboard this year. Do you have your canoe ready!?
