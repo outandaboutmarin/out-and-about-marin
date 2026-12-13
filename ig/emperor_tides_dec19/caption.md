@@ -8,7 +8,7 @@ NOT scheduled yet.
 
 ## Caption
 
-Move over, King Tides. The Emperor Tides are flooding Manzanita and Lucky Drive every day, Sat Dec 19 to Sun Dec 27, right through Christmas.
+Move over, King Tides. The Emperor Tides could flood Manzanita and Lucky Drive every day from Sat Dec 19 to Sun Dec 27, right through Christmas.
 
 Swipe for closure times, then check the WET app before you go. Send this to a friend who drives 101 💙
 
