@@ -87,14 +87,17 @@ cover=f'''<div class="slide" style="padding:72px 88px 0">
 <svg style="position:absolute;left:0;bottom:0" width="1080" height="160"><path d="M0 60 Q270 0 540 50 T1080 40 V160 H0Z" fill="#DCE1E7"/><path d="M0 100 Q300 50 560 95 T1080 90 V160 H0Z" fill="#B9C5D2"/></svg>
 <div style="position:absolute;left:88px;right:88px;bottom:40px;display:flex;justify-content:space-between;align-items:center">
 <div class="brand" style="color:{NAVY}">Out<small>AND</small>About Marin</div><div style="font-size:28px;letter-spacing:2px;color:{MUTED}">outandaboutmarin.com</div></div></div>'''
-end=f'''<div class="slide" style="background:{NAVY};color:#fff;padding:72px 88px 0">
-<div style="font-weight:600;letter-spacing:7px;font-size:30px;color:#B9C5D2">OUT AND ABOUT MARIN</div>
-<div class="pf" style="font-size:104px;font-weight:700;line-height:1.08;margin-top:150px">Want more?<br><i style="font-weight:500;color:#B9C5D2">It’s all in<br>the web app.</i></div>
-<div style="font-size:42px;line-height:1.5;margin-top:56px;color:#E8ECF2">Daily tide times for Tam Junction, Lucky Drive, Hwy 37 and Bolinas on the <b style="color:#fff;font-weight:600">Resources</b> tab, plus storytimes, playgroups and holiday happenings all over Marin.</div>
-<div style="position:absolute;left:88px;right:88px;bottom:120px;display:flex;justify-content:space-between;align-items:center">
-<div style="background:#fff;color:{NAVY};border-radius:60px;padding:30px 54px;font-size:36px;font-weight:500">outandaboutmarin.com</div>
-<div style="font-weight:600;letter-spacing:4px;font-size:26px;color:#B9C5D2">LINK IN BIO</div></div>
-<svg style="position:absolute;left:0;bottom:0" width="1080" height="90"><path d="M0 40 Q270 0 540 35 T1080 30 V90 H0Z" fill="#1C2C55"/></svg></div>'''
+# End slide: Template A phone end slide (Alexandra 2026-12-13), copied from templates/template_a/build_template_a_week_ahead.py
+BR='<span style="font-family:\'Playfair Display\',serif;font-weight:700;display:inline-flex;align-items:baseline;gap:22px;white-space:nowrap;font-size:58px">Out<small style="font-family:Jost,sans-serif;font-weight:500;letter-spacing:3px;font-size:.42em;margin:0">AND</small>About Marin</span>'
+end=f'''<div class="slide" style="background:{NAVY};color:#fff;text-align:left">
+<div style="position:absolute;right:-10px;top:300px;width:430px;height:950px;transform:rotate(8deg);border:14px solid #05080F;border-radius:62px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 3px #3A4A72;background:#fff"><img src="app_home.png" style="width:100%;display:block"></div>
+<div style="position:absolute;left:76px;top:80px;display:flex;align-items:center;gap:26px"><img src="logo_white.png" style="width:96px">{BR}</div>
+<div style="position:absolute;left:76px;top:300px;width:540px">
+<div style="font-family:'Playfair Display',serif;font-size:66px;line-height:1.2">Your resource for family fun and local things to do with kids!</div>
+<div style="font-size:36px;line-height:1.45;color:#C9CEDB;margin-top:36px">Filter by town, ages, day and cost.</div>
+<div style="background:#fff;color:{NAVY};font-weight:600;font-size:50px;letter-spacing:3px;border-radius:80px;padding:30px 0;text-align:center;margin-top:60px;width:500px">COMMENT &ldquo;OUT&rdquo;</div>
+<div style="font-family:'Playfair Display',serif;font-size:44px;line-height:1.3;margin-top:40px">and we'll send you the link to the web app!</div></div>
+<div style="position:absolute;bottom:62px;left:76px;font-size:40px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>'''
 def card(icon,title,text,link):
     return f'''<div style="display:flex;gap:34px;align-items:center;background:#fff;border:2px solid #E5E2DC;border-radius:30px;padding:20px 32px;margin-top:18px">
 <div style="flex:none;width:92px;height:92px;border-radius:50%;background:{NAVY};display:flex;align-items:center;justify-content:center">{icon}</div>
@@ -115,7 +118,7 @@ toolkit=f'''<div class="slide" style="padding:64px 72px 0">
 {card(I_CAM,'101N Manzanita Exit Webcam','Live views of the freeway ramp and Shoreline Hwy in Mill Valley.','clubevexia.com/live-web-cams')}
 {card(I_BELL,'King Tide Alert','Free emails 7 days and 48 hours before the Sausalito Bay Trail floods.','kingtidealert.com')}
 </div>
-<div class="pf" style="text-align:center;font-size:40px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.3">Bookmark these now.<br><b style="font-style:normal;font-weight:700;color:{NAVY}">Thank yourself Saturday morning.</b></div>
+<div class="pf" style="text-align:center;font-size:40px;font-style:italic;font-weight:500;color:{BLUE};margin-top:26px;line-height:1.3">Bookmark these now.<br><b style="font-style:normal;font-weight:700;color:{NAVY}">Thank yourself Christmas morning.</b></div>
 <div class="foot"><div class="brand">Out<small>AND</small>About Marin</div><div style="font-size:26px;letter-spacing:2px;color:#C9D3E0">outandaboutmarin.com</div></div></div>'''
 slides=[cover, station_slide('tam','Manzanita','Shoreline Hwy at Hwy 101 · Mill Valley'),
         station_slide('corte','Lucky Drive','Lucky Drive at Hwy 101 · Larkspur'), toolkit, end]
