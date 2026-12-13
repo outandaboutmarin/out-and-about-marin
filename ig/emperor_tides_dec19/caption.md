@@ -8,7 +8,7 @@ NOT scheduled yet.
 
 ## Caption
 
-Move over, King Tides. The Emperor Tides are here, and they're bigger: up to 8.6 ft, flooding Manzanita and Lucky Drive every single day from Saturday Dec 19 to Sunday Dec 27.
+Move over, King Tides. The Emperor Tides are here, and they're bigger, flooding Manzanita and Lucky Drive every single day from Saturday Dec 19 to Sunday Dec 27.
 
 The flooding shifts a little later each day, from early morning this weekend to early afternoon by Christmas weekend. That means Christmas Eve and Christmas Day errands, airport runs and trips to Grandma's are right in the window. Swipe for the estimated closure times at both spots, then check the WET app before you head out.
 
@@ -20,4 +20,4 @@ Link in bio
 
 ## First comment
 
-Christmas morning plans: open presents, then check the tide chart before going anywhere. Who's driving to Grandma's on the 24th?
+Presents first, tide chart second. Who's driving to Grandma's?
