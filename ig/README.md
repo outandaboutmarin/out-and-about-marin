@@ -9,5 +9,6 @@ Current folders and when to delete them:
 - tag_oaa_posts/   "Tag Out and About" Tuesdays; the Dec 15 post moved to Metricool DRAFTS 2026-12-07 (January); keep until it posts
 - `holiday_weekend_dec11/`: Holiday weekend #2 carousel (Dec 11-13), PUBLISHED Wed Dec 9 (Metricool 461263060, instagram.com/p/Dgv3y-NDN4V). Copy to Dropbox, then delete with approval.
 - `week_ahead_dec13/`: Week ahead Dec 14-17, SCHEDULED Sun Dec 13, 4:30 PM (Metricool 463227090). Delete once published, with approval.
+- `emperor_tides_dec19/`: Emperor Tides flood post (Dec 19-27), SCHEDULED Thu Dec 17, 4:45 PM (Metricool 468356865). Delete once published, with approval.
 
 Template A builder, end slide and app-screenshot script live permanently in `templates/template_a/` (see its README).

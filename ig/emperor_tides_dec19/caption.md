@@ -4,7 +4,7 @@ Slides: slide-1 cover "The ~~King~~ Emperor Tides are here." (Alexandra 2026-12-
 slide-2 Manzanita, slide-3 Lucky Drive (nine days each), slide-4 Flood Toolkit ("Thank yourself Christmas morning."), slide-5 Template A phone end slide (app shown for Thu Dec 17; COMMENT "OUT"). Builder
 `build_emperor_tides.py` (copy of the Prince Tides builder): NOAA + 1.50 ft, closure when 6.9 ft or more, bar = high tide
 -30 / +90 min. Every day floods at both spots; peak 8.5 ft (Manzanita) / 8.6 ft (Lucky Drive) on Dec 23-24.
-NOT scheduled yet.
+SCHEDULED Thu Dec 17, 4:45 PM PT (Metricool 468356865, 2026-12-14); all five images verified identical to Metricool's copies (md5).
 
 ## Caption
 
