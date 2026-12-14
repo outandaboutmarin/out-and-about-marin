@@ -1370,7 +1370,7 @@
       "town": "San Rafael",
       "address": "200 N. San Pedro Road, San Rafael, CA 94903",
       "ages": "0-30 months",
-      "cost": "$15 drop-in",
+      "cost": "$20 drop-in",
       "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
       "cadence": "Weekly",
@@ -1383,11 +1383,11 @@
       "description": "90-minute drop-in indoor play space for children birth to 30 months. Age-appropriate gym equipment encourages crawling, running, jumping, and exploration. A great place for young families to connect. No membership required — all are welcome.",
       "registration": "Not required — drop in or pre-register online",
       "website": "https://www.marinjcc.org/preschool/jym-babies/",
-      "notes": "$20 drop-in or $180 for a 10-class package. | ALERT[2026-12-23]: Cancelled Wednesday, December 23: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2027-02-17]: Cancelled Wednesday, February 17: no JymBabies class. | ALERT[2027-04-07]: Cancelled Wednesday, April 7: no JymBabies class. | skip: 2027-01-27",
+      "notes": "$20 drop-in, or $180 for 9 classes plus 1 free class credit that never expires. | ALERT[2026-12-23]: Cancelled Wednesday, December 23: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2027-02-17]: Cancelled Wednesday, February 17: no JymBabies class. | ALERT[2027-04-07]: Cancelled Wednesday, April 7: no JymBabies class. | skip: 2027-01-27",
       "location_group": "San Rafael",
       "event_name_es": "JymBabies Indoor Play",
-      "description_es": "Espacio de juego interior de 90 minutos para niños de nacimiento a 30 meses en el JCC de Marin. Equipo de gimnasio apropiado para la edad. No se requiere membresía. $15 por visita.",
-      "internal_notes": "San Rafael runs Wednesdays 9:30-11:00 AM year-round (no summer shutdown - unlike the Mill Valley location, id 59). Exception dates refreshed 2026-07-29 (previously showed a stale 'No class April 8'). CORRECTED 2026-09-03 (sweep Q12): notes read '$15 drop-in or $135 for 10-class package', so we were publishing a price 25% below the real one - and `notes` renders verbatim to the public (rule 19). marinjcc.org/preschool/jym-babies/ now states $20 drop-in / $180 for ten. The same sentence also still carried 'No classes June 17 and August 12', both long past, and that has been dropped. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: Dec 23 and Dec 30 cancellations from the JCC page. | 2026-12-14: skip 2027-01-27, replaced that day by the free Out AND About special session (see the new one-off)."
+      "description_es": "Espacio de juego interior de 90 minutos para niños de nacimiento a 30 meses en el JCC de Marin. Equipo de gimnasio apropiado para la edad. No se requiere membresía. $20 por visita.",
+      "internal_notes": "San Rafael runs Wednesdays 9:30-11:00 AM year-round (no summer shutdown - unlike the Mill Valley location, id 59). Exception dates refreshed 2026-07-29 (previously showed a stale 'No class April 8'). CORRECTED 2026-09-03 (sweep Q12): notes read '$15 drop-in or $135 for 10-class package', so we were publishing a price 25% below the real one - and `notes` renders verbatim to the public (rule 19). marinjcc.org/preschool/jym-babies/ now states $20 drop-in / $180 for ten. The same sentence also still carried 'No classes June 17 and August 12', both long past, and that has been dropped. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: Dec 23 and Dec 30 cancellations from the JCC page. | 2026-12-14: skip 2027-01-27, replaced that day by the free Out AND About special session (see the new one-off). | 2026-12-14 (phone), Alexandra 'update all pricing': cost $15 -> $20 drop-in and Spanish description $15 -> $20 (marinjcc.org/preschool/jym-babies/ read raw 2026-12-14: $20 drop-in, $180 buy 9 get 1 free); package wording matched to the page; duplicate Dec 30 ALERT removed."
     },
     {
       "id": 59,
@@ -1414,11 +1414,11 @@
       "description": "90-minute drop-in indoor play space for children birth to 30 months. Age-appropriate gym equipment encourages crawling, running, jumping, and exploration. A great place for young families to connect. No membership required — all are welcome. Runs until 12:00 PM.",
       "registration": "Not required — drop in",
       "website": "https://www.marinjcc.org/preschool/jym-babies/",
-      "notes": "Mondays, 9:30 AM – 11:00 AM. Drop in and pay at the door. Parking on South Knoll. | ALERT[2026-11-23]: Cancelled Monday, November 23: no JymBabies class. | ALERT[2026-12-21]: Cancelled Monday, December 21: no JymBabies class. | ALERT[2026-12-28]: Cancelled Monday, December 28: no JymBabies class. | ALERT[2027-01-18]: Cancelled Monday, January 18: no JymBabies class. | ALERT[2027-02-15]: Cancelled Monday, February 15: no JymBabies class. | ALERT[2027-04-05]: Cancelled Monday, April 5: no JymBabies class.",
+      "notes": "Mondays, 9:30 AM – 11:00 AM. Drop in and pay at the door. $20 drop-in, or $180 for 9 classes plus 1 free class credit that never expires. Parking on South Knoll. | ALERT[2026-11-23]: Cancelled Monday, November 23: no JymBabies class. | ALERT[2026-12-21]: Cancelled Monday, December 21: no JymBabies class. | ALERT[2026-12-28]: Cancelled Monday, December 28: no JymBabies class. | ALERT[2027-01-18]: Cancelled Monday, January 18: no JymBabies class. | ALERT[2027-02-15]: Cancelled Monday, February 15: no JymBabies class. | ALERT[2027-04-05]: Cancelled Monday, April 5: no JymBabies class.",
       "location_group": "Mill Valley",
       "event_name_es": "JymBabies Indoor Play",
       "description_es": "Espacio de juego interior de 90 minutos para niños de nacimiento a 30 meses en el JCC South en Mill Valley. No se requiere membresía. $20 por visita.",
-      "internal_notes": "REACTIVATED 2026-08-27. The summer shutdown (Jun 8 - Aug 30) is over and the JCC's own 'Let's Play — Drop in Jymbabies in Mill Valley' flyer, forwarded by Alexandra, confirms Mondays 9:30 AM - 12:00 PM at JCC South, pay at the door. That flyer also SETTLES the contradiction on marinjcc.org/preschool/jym-babies/, which said 'Monday' while giving the session as 'September 9th - November 18th' (both Wednesdays): Monday is correct and the date range is the Wednesday MusicBabies session bleeding into the JymBabies block. Contact rweiss@marinjcc.org. Time corrected from a bare 9:30 AM to the full 9:30-12:00 window. 2026-10-08: End time 12:00 -> 11:00 per the JCC page (Oct 8 sweep). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-23, 2026-12-21, 2026-12-28 (no JymBabies class). | 2026-12-14 (phone): added no-class ALERTs Jan 18, Feb 15, Apr 5 2027 from marinjcc.org/preschool/jym-babies/ (read raw), at Alexandra's go."
+      "internal_notes": "REACTIVATED 2026-08-27. The summer shutdown (Jun 8 - Aug 30) is over and the JCC's own 'Let's Play — Drop in Jymbabies in Mill Valley' flyer, forwarded by Alexandra, confirms Mondays 9:30 AM - 12:00 PM at JCC South, pay at the door. That flyer also SETTLES the contradiction on marinjcc.org/preschool/jym-babies/, which said 'Monday' while giving the session as 'September 9th - November 18th' (both Wednesdays): Monday is correct and the date range is the Wednesday MusicBabies session bleeding into the JymBabies block. Contact rweiss@marinjcc.org. Time corrected from a bare 9:30 AM to the full 9:30-12:00 window. 2026-10-08: End time 12:00 -> 11:00 per the JCC page (Oct 8 sweep). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-23, 2026-12-21, 2026-12-28 (no JymBabies class). | 2026-12-14 (phone): added no-class ALERTs Jan 18, Feb 15, Apr 5 2027 from marinjcc.org/preschool/jym-babies/ (read raw), at Alexandra's go. | 2026-12-14 (phone): package price added to notes from the JCC page ($180 buy 9 get 1 free)."
     },
     {
       "id": 64,
@@ -16576,8 +16576,8 @@
       "address": "200 N. San Pedro Road, San Rafael, CA 94903",
       "town": "San Rafael",
       "location_group": "San Rafael",
-      "event_name": "JymBabies Special Session for Out AND About Families",
-      "event_name_es": "Sesión especial de JymBabies para familias de Out AND About",
+      "event_name": "Free JymBabies Mother/Child Event at JCC. OAA Partnered Event!",
+      "event_name_es": "Evento gratuito de JymBabies para madres e hijos en el JCC. ¡Evento en colaboración con OAA!",
       "type": "Kids Programs",
       "day": "Wednesday",
       "time": "9:30 AM – 11:00 AM",
@@ -16588,7 +16588,7 @@
       "website": "https://www.marinjcc.org/preschool/jym-babies/",
       "description": "A free JymBabies session at the Osher Marin JCC just for Out AND About families. Ninety minutes of indoor play for children birth to 30 months, with age-appropriate gym equipment for crawling, climbing and exploring, and a chance to meet other young families.",
       "description_es": "Una sesión gratuita de JymBabies en el Osher Marin JCC solo para familias de Out AND About. Noventa minutos de juego bajo techo para niños desde el nacimiento hasta los 30 meses, con equipo de gimnasio apropiado para explorar, gatear y trepar, y la oportunidad de conocer a otras familias jóvenes.",
-      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's request: special JymBabies session for Out AND About subscribers, Wednesday Jan 27 2027, free. Time and place assumed from the regular San Rafael Wednesday slot (9:30-11 AM, id 58), which skips this date. Alexandra was proposing it to Rachel Weiss (JCC) the same day: confirm with Rachel and update if the time, place or wording changes."
+      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's request: special JymBabies session for Out AND About subscribers, Wednesday Jan 27 2027, free. Time and place assumed from the regular San Rafael Wednesday slot (9:30-11 AM, id 58), which skips this date. Alexandra was proposing it to Rachel Weiss (JCC) the same day: confirm with Rachel and update if the time, place or wording changes. | Title set by Alexandra 2026-12-14."
     }
   ]
 }
