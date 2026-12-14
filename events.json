@@ -1383,11 +1383,11 @@
       "description": "90-minute drop-in indoor play space for children birth to 30 months. Age-appropriate gym equipment encourages crawling, running, jumping, and exploration. A great place for young families to connect. No membership required — all are welcome.",
       "registration": "Not required — drop in or pre-register online",
       "website": "https://www.marinjcc.org/preschool/jym-babies/",
-      "notes": "$20 drop-in or $180 for a 10-class package. | ALERT[2026-12-23]: Cancelled Wednesday, December 23: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2027-02-17]: Cancelled Wednesday, February 17: no JymBabies class. | ALERT[2027-04-07]: Cancelled Wednesday, April 7: no JymBabies class.",
+      "notes": "$20 drop-in or $180 for a 10-class package. | ALERT[2026-12-23]: Cancelled Wednesday, December 23: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2026-12-30]: Cancelled Wednesday, December 30: no JymBabies class. | ALERT[2027-02-17]: Cancelled Wednesday, February 17: no JymBabies class. | ALERT[2027-04-07]: Cancelled Wednesday, April 7: no JymBabies class. | skip: 2027-01-27",
       "location_group": "San Rafael",
       "event_name_es": "JymBabies Indoor Play",
       "description_es": "Espacio de juego interior de 90 minutos para niños de nacimiento a 30 meses en el JCC de Marin. Equipo de gimnasio apropiado para la edad. No se requiere membresía. $15 por visita.",
-      "internal_notes": "San Rafael runs Wednesdays 9:30-11:00 AM year-round (no summer shutdown - unlike the Mill Valley location, id 59). Exception dates refreshed 2026-07-29 (previously showed a stale 'No class April 8'). CORRECTED 2026-09-03 (sweep Q12): notes read '$15 drop-in or $135 for 10-class package', so we were publishing a price 25% below the real one - and `notes` renders verbatim to the public (rule 19). marinjcc.org/preschool/jym-babies/ now states $20 drop-in / $180 for ten. The same sentence also still carried 'No classes June 17 and August 12', both long past, and that has been dropped. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: Dec 23 and Dec 30 cancellations from the JCC page."
+      "internal_notes": "San Rafael runs Wednesdays 9:30-11:00 AM year-round (no summer shutdown - unlike the Mill Valley location, id 59). Exception dates refreshed 2026-07-29 (previously showed a stale 'No class April 8'). CORRECTED 2026-09-03 (sweep Q12): notes read '$15 drop-in or $135 for 10-class package', so we were publishing a price 25% below the real one - and `notes` renders verbatim to the public (rule 19). marinjcc.org/preschool/jym-babies/ now states $20 drop-in / $180 for ten. The same sentence also still carried 'No classes June 17 and August 12', both long past, and that has been dropped. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: Dec 23 and Dec 30 cancellations from the JCC page. | 2026-12-14: skip 2027-01-27, replaced that day by the free Out AND About special session (see the new one-off)."
     },
     {
       "id": 59,
@@ -16560,6 +16560,35 @@
       "description": "A free family Purim celebration at the Osher Marin JCC in San Rafael. Purim is the festive Jewish holiday of costumes, noise-makers and treats.",
       "description_es": "Una celebración familiar gratuita de Purim en el Osher Marin JCC de San Rafael. Purim es la festiva fiesta judía de disfraces, matracas y golosinas.",
       "internal_notes": "Added 2026-12-14 (phone) at Alexandra's go, from Rachel Weiss's email to Alexandra (screenshot): 'Purim Palooza will be March 21st likely 11-2', free. The JCC Family Connections page still says Purim Sun Mar 14, time TBD; Rachel's email is newer, so Mar 21 (rule 25). Time is 'likely': confirm and remove the public note once posted. Also in the email, held: Jr Jews and JBaby Purim, Fri Mar 19, 5 PM, free (TBD)."
+    },
+    {
+      "id": 2266,
+      "status": "Active",
+      "featured": false,
+      "event_date": "2027-01-27",
+      "expires": "2027-01-27",
+      "cadence": "One-off",
+      "notes": "",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Active",
+      "organization": "Osher Marin JCC",
+      "venue": "Osher Marin JCC",
+      "address": "200 N. San Pedro Road, San Rafael, CA 94903",
+      "town": "San Rafael",
+      "location_group": "San Rafael",
+      "event_name": "JymBabies Special Session for Out AND About Families",
+      "event_name_es": "Sesión especial de JymBabies para familias de Out AND About",
+      "type": "Kids Programs",
+      "day": "Wednesday",
+      "time": "9:30 AM – 11:00 AM",
+      "time_of_day": "Morning",
+      "ages": "0-30 months",
+      "cost": "Free",
+      "registration": "Not required",
+      "website": "https://www.marinjcc.org/preschool/jym-babies/",
+      "description": "A free JymBabies session at the Osher Marin JCC just for Out AND About families. Ninety minutes of indoor play for children birth to 30 months, with age-appropriate gym equipment for crawling, climbing and exploring, and a chance to meet other young families.",
+      "description_es": "Una sesión gratuita de JymBabies en el Osher Marin JCC solo para familias de Out AND About. Noventa minutos de juego bajo techo para niños desde el nacimiento hasta los 30 meses, con equipo de gimnasio apropiado para explorar, gatear y trepar, y la oportunidad de conocer a otras familias jóvenes.",
+      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's request: special JymBabies session for Out AND About subscribers, Wednesday Jan 27 2027, free. Time and place assumed from the regular San Rafael Wednesday slot (9:30-11 AM, id 58), which skips this date. Alexandra was proposing it to Rachel Weiss (JCC) the same day: confirm with Rachel and update if the time, place or wording changes."
     }
   ]
 }
