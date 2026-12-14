@@ -4638,7 +4638,7 @@
       "id": 954,
       "featured": false,
       "status": "Seasonal - Inactive",
-      "notes": "Drop-in is $30 per class with pre-registration; the full 10-class session is $250. No class September 21. skip: 2026-09-21",
+      "notes": "Drop-in is $30 per class with pre-registration; the full 10-class session is $250. No class January 18 or February 15. skip: 2027-01-18 | skip: 2027-02-15",
       "registration": "Drop-in with pre-registration, or book the full session",
       "website": "https://www.marinjcc.org/preschool/musicbabies/",
       "indoor_outdoor": "Indoor",
@@ -4656,12 +4656,12 @@
       "address": "200 N San Pedro Rd, San Rafael, CA 94903",
       "ages": "6-30 months",
       "cadence": "Seasonal",
-      "season_start": "09/14",
-      "season_end": "11/23",
+      "season_start": "01/11",
+      "season_end": "03/29",
       "description": "A music class for babies and toddlers run with JAMaROO — puppets, instruments and seasonal themes, for children 6 to 30 months and their grown-ups.",
       "description_es": "Una clase de música para bebés y niños pequeños realizada con JAMaROO — títeres, instrumentos y temas de temporada, para niños de 6 a 30 meses y sus adultos.",
       "location_group": "San Rafael",
-      "internal_notes": "Added from the 2026-08-27 sweep, source #6. Alexandra asked specifically for the drop-in cost to be called out, so it leads the public note. Fall term Sep 14 - Nov 23 stored as season bounds; the published 'no class Sep 21' is encoded as a skip rather than left as prose (rule 15)."
+      "internal_notes": "Added from the 2026-08-27 sweep, source #6. Alexandra asked specifically for the drop-in cost to be called out, so it leads the public note. Fall term Sep 14 - Nov 23 stored as season bounds; the published 'no class Sep 21' is encoded as a skip rather than left as prose (rule 15). | 2026-12-14 (phone): winter session per Rachel Weiss's email to Alexandra (screenshot): Mondays Jan 11 - Mar 29 2027, 10-week session, no class 1/18 and 2/15, $250 session, drop-in available. Season and skips updated; fall skip removed. Status left for the scraper to flip on Jan 11."
     },
     {
       "id": 955,
@@ -4690,7 +4690,7 @@
       "description": "A music class for babies and toddlers run with JAMaROO — puppets, instruments and seasonal themes, for children 6 to 30 months and their grown-ups.",
       "description_es": "Una clase de música para bebés y niños pequeños realizada con JAMaROO — títeres, instrumentos y temas de temporada, para niños de 6 a 30 meses y sus adultos.",
       "location_group": "Mill Valley",
-      "internal_notes": "Added from the 2026-08-27 sweep, source #6. Drop-in cost called out in the public note at Alexandra's request. Fall term Sep 9 - Nov 18 as season bounds, 'no class Nov 11' encoded as a skip (rule 15). Parking on South Knoll. 2026-10-08: RETIRED: no longer on the JCC MusicBabies page, which lists only San Rafael (954) (Oct 8 sweep, approved)."
+      "internal_notes": "Added from the 2026-08-27 sweep, source #6. Drop-in cost called out in the public note at Alexandra's request. Fall term Sep 9 - Nov 18 as season bounds, 'no class Nov 11' encoded as a skip (rule 15). Parking on South Knoll. 2026-10-08: RETIRED: no longer on the JCC MusicBabies page, which lists only San Rafael (954) (Oct 8 sweep, approved). | 2026-12-14: Rachel Weiss (email to Alexandra): Mill Valley MusicBabies cancelled, too few kids registered (needs 5). Stays Inactive."
     },
     {
       "id": 965,
@@ -16531,6 +16531,35 @@
       "description": "A free morning for families with children birth to three, and their siblings, celebrating Tu B'Shevat, the Jewish New Year of the Trees. Indoor and outdoor play, art activities, music, song and dance, cooking activities and child-friendly snacks.",
       "description_es": "Una mañana gratuita para familias con niños desde el nacimiento hasta los tres años, y sus hermanos, para celebrar Tu B'Shevat, el Año Nuevo judío de los árboles. Juego bajo techo y al aire libre, actividades de arte, música, canto y baile, actividades de cocina y refrigerios para niños.",
       "internal_notes": "Added 2026-12-14 (phone) at Alexandra's go, from marinjcc.org/preschool/family-connections/ (read raw): Mill Valley, Tu B'Shevat, Sunday, January 24, 10:30 am to 12 pm; all Family Connections events free for birth-3 and siblings. The page names Mill Valley but no address; JCC South (36 Tiburon Blvd) assumed, as for 1716/1717, to confirm with Rachel Weiss. No RSVP link on this one (the Chanukah one had RSVP), so registration 'Not required'. Purim Sun Mar 14 (San Rafael) waits for a time (page says TBD). | 2026-12-14: Alexandra confirmed the Mill Valley JCC programs are at JCC South, 36 Tiburon Blvd."
+    },
+    {
+      "id": 2265,
+      "status": "Active",
+      "featured": false,
+      "event_date": "2027-03-21",
+      "expires": "2027-03-21",
+      "cadence": "One-off",
+      "notes": "Time to be confirmed closer to the date.",
+      "indoor_outdoor": "Both",
+      "active_sedentary": "Active",
+      "organization": "Osher Marin JCC",
+      "venue": "Osher Marin JCC",
+      "address": "200 N San Pedro Rd, San Rafael, CA 94903",
+      "town": "San Rafael",
+      "location_group": "San Rafael",
+      "event_name": "Purim Palooza",
+      "event_name_es": "Purim Palooza",
+      "type": "Community Event",
+      "day": "Sunday",
+      "time": "11:00 AM – 2:00 PM",
+      "time_of_day": "Morning",
+      "ages": "Families",
+      "cost": "Free",
+      "registration": "Not required",
+      "website": "https://www.marinjcc.org/events/",
+      "description": "A free family Purim celebration at the Osher Marin JCC in San Rafael. Purim is the festive Jewish holiday of costumes, noise-makers and treats.",
+      "description_es": "Una celebración familiar gratuita de Purim en el Osher Marin JCC de San Rafael. Purim es la festiva fiesta judía de disfraces, matracas y golosinas.",
+      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's go, from Rachel Weiss's email to Alexandra (screenshot): 'Purim Palooza will be March 21st likely 11-2', free. The JCC Family Connections page still says Purim Sun Mar 14, time TBD; Rachel's email is newer, so Mar 21 (rule 25). Time is 'likely': confirm and remove the public note once posted. Also in the email, held: Jr Jews and JBaby Purim, Fri Mar 19, 5 PM, free (TBD)."
     }
   ]
 }
