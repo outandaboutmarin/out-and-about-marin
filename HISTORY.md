@@ -485,6 +485,27 @@ which made the fix easy to trust.
 - **Holiday weekend #2 carousel:** added Tour de Lights 2250, It's a Wonderful Life 2243 and BADM Free Day 2252 (47 events; Saturday fits 21 rows with td line-height 1.2); end-slide screenshot retaken with the clock set to 7 AM; SCHEDULED Wed Dec 9, 4:30 PM PT, Metricool 461263060, images checked by md5.
 - Drafted an Instagram comment for @thelocalhypegirl's post (what the app is first, why Alexandra built it last); she posts it herself.
 
+## 2026-12-13 to 2026-12-15 (phone session)
+
+- **Emperor Tides flood post (Dec 19-27)** built and SCHEDULED Thu Dec 17, 4:45 PM PT (Metricool 468356865, images
+  verified by md5; `ig/emperor_tides_dec19/`, builder `build_emperor_tides.py`, a copy of the Prince Tides builder).
+  Cover "The ~~King~~ Emperor Tides are here." (King struck out in red), "Bigger than the November tides" (true: Dec peak
+  8.5/8.6 ft vs Nov 8.3/8.4 ft), "could flood". Nine compact day rows per station, axis 6 AM-4 PM; every day floods at
+  both spots. Toolkit slide "Thank yourself Christmas morning."; end slide is the Template A phone slide. Caption short,
+  no heights; first comment "Santa's swapping the sleigh for a paddleboard this year. Do you have your canoe ready!?"
+  **Alexandra's preferences for flood captions: short, say "could flood", no tide heights.**
+- **JCC winter check (source #6, read raw):** JymBabies Mill Valley (59) got no-class ALERTs Jan 18, Feb 15, Apr 5;
+  Family Connections Tu B'Shevat added (2264, Sun Jan 24, Mill Valley). Rachel Weiss answered Alexandra's email:
+  MusicBabies San Rafael winter Mon Jan 11 - Mar 29 (954, skips Jan 18, Feb 15, $250 / $30 drop-in); Mill Valley
+  MusicBabies cancelled (955 Inactive); Purim Palooza Sun Mar 21, likely 11-2 (2265, public note "time to be
+  confirmed"); Jr Jews and JBaby Purim Fri Mar 19, 5 PM, held until confirmed. Mill Valley programs are at JCC South,
+  36 Tiburon Blvd (Alexandra confirmed). Side by Side partnership offered (10% code): **skipped for now**.
+- **OAA partnered event:** "Free JymBabies Indoor Play at JCC. OAA Partnered Event!" (2266, Wed Jan 27, 9:30-11 AM,
+  San Rafael, free); regular JymBabies 58 skips that date.
+- **Pricing:** JymBabies 58 showed $15 (cost and Spanish description); now $20 drop-in / $180 for 9 + 1 free, on 58
+  and 59. Shabbat ShaBabies is always free (Alexandra): 1364-1367 changed from "Not listed" to Free.
+- Health: 522 events, max id 2266; all lints 0; duplicate scan 3 known findings.
+
 ## 2026-12-09 to 2026-12-12 (phone session)
 
 - **Instagram:** Holiday weekend #2 carousel (Dec 11-13, 47 events) published Wed Dec 9, 4:30 PM (Metricool 461263060, instagram.com/p/Dgv3y-NDN4V). Week ahead Mon Dec 14 - Thu Dec 17 scheduled Sun Dec 13, 4:30 PM (Metricool 463227090; events 2196, 2253, 2143; images checked by md5).
