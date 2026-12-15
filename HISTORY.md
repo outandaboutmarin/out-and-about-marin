@@ -487,6 +487,8 @@ which made the fix easy to trust.
 
 ## 2026-12-13 to 2026-12-15 (phone session)
 
+- **Angel Island State Park 2027 'Sea You, Saturday!' (Instagram flyer, 2026-12-15):** Alexandra chose the kid-friendly ones only, all added now, cost Free: ids 2267 Second Day Bike (Jan 2), 2268 Island Scavenger Hunt (Feb 13), 2269-2271 4th of July Weekend (Jul 3-5), 2272 Kayaks & Harbor Seals (Aug 21), 2273-2274 Fleet Week Weekend (Oct 9-10). Time TBA on all: fill in times and details from events.parks.ca.gov as each is posted. Skipped as adult-leaning: baking class, Spanish-American War, film screening, State Parks Week, WWII, mahjong, art talk.
+
 - **New optional event field `feature_window` {from, to}** (index.html `inFW()` in `selectFeatured()`, build 2026-12-15.1), approved by Alexandra 2026-12-15: inside the window the record gets a guaranteed Featured slot like a pin, skips the 6-day look-ahead and the 3-per-town cap, and keeps its real date on the card. First use: id 2266 (free JymBabies, Jan 27), window Jan 20-27 2027, plus featured:true. Tested headless on simulated dates in a normal and a crowded week (20 fake festivals): shown Jan 20-27 in both, gone Jan 28.
 
 - **Emperor Tides flood post (Dec 19-27)** built and SCHEDULED Thu Dec 17, 4:45 PM PT (Metricool 468356865, images
