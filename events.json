@@ -16564,7 +16564,7 @@
     {
       "id": 2266,
       "status": "Active",
-      "featured": false,
+      "featured": true,
       "event_date": "2027-01-27",
       "expires": "2027-01-27",
       "cadence": "One-off",
@@ -16588,7 +16588,11 @@
       "website": "https://www.marinjcc.org/preschool/jym-babies/",
       "description": "A free JymBabies session at the Osher Marin JCC just for Out AND About families. Ninety minutes of indoor play for children birth to 30 months, with age-appropriate gym equipment for crawling, climbing and exploring, and a chance to meet other young families.",
       "description_es": "Una sesión gratuita de JymBabies en el Osher Marin JCC solo para familias de Out AND About. Noventa minutos de juego bajo techo para niños desde el nacimiento hasta los 30 meses, con equipo de gimnasio apropiado para explorar, gatear y trepar, y la oportunidad de conocer a otras familias jóvenes.",
-      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's request: special JymBabies session for Out AND About subscribers, Wednesday Jan 27 2027, free. Time and place assumed from the regular San Rafael Wednesday slot (9:30-11 AM, id 58), which skips this date. Alexandra was proposing it to Rachel Weiss (JCC) the same day: confirm with Rachel and update if the time, place or wording changes. | Title set by Alexandra 2026-12-14. Renamed by Alexandra 2026-12-15."
+      "internal_notes": "Added 2026-12-14 (phone) at Alexandra's request: special JymBabies session for Out AND About subscribers, Wednesday Jan 27 2027, free. Time and place assumed from the regular San Rafael Wednesday slot (9:30-11 AM, id 58), which skips this date. Alexandra was proposing it to Rachel Weiss (JCC) the same day: confirm with Rachel and update if the time, place or wording changes. | Title set by Alexandra 2026-12-14. Renamed by Alexandra 2026-12-15. Feature window Jan 20-27 2027 added 2026-12-15 at Alexandra's request: guaranteed a Featured carousel slot the week before the event.",
+      "feature_window": {
+        "from": "2027-01-20",
+        "to": "2027-01-27"
+      }
     }
   ]
 }

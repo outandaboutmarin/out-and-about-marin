@@ -4502,6 +4502,13 @@ function selectFeatured(){
   var BOOST=['festival','fair','parade','pride','mountain play','juneteenth','western weekend','father'];
   var DEM=['fundraiser','garage sale','popsicle','rummage','yard sale'];
   function pd(x){if(!x)return null;var p=x.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+  // FEATURE WINDOW (added 2026-12-15, Alexandra, first used on id 2266): optional
+  // feature_window {from:'YYYY-MM-DD', to:'YYYY-MM-DD'}. On those dates (local time,
+  // both ends included) the record is guaranteed a slot like a pin: it skips the
+  // 6-day look-ahead and the 3-per-town cap. Unlike a pin it keeps its real date on
+  // the card, and outside the window it is an ordinary record again. A One-off also
+  // drops out once its own date has passed.
+  function inFW(e){var w=e.feature_window;if(!w||!w.from||!w.to)return false;var t=new Date();var s=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);if(s<w.from||s>w.to)return false;if(e.cadence==='One-off'&&e.event_date&&s>e.event_date)return false;return true;}
   function elig(e){var n=e.event_name||'';if(regionOf(e)!==activeCounty)return false;if(shouldShowEvent(e)==='hide')return false;/* 2026-10-13: the strip never checked status, so retired (Inactive) records such as id 789 still featured */if(n.indexOf('Learning Bus')>=0)return false;if(e.type==='Farmers Market')return false;
     // PINNED records bypass the cadence rule entirely and are held at the front
     // of the strip. Added 2026-09-03 for Dolly Parton's Imagination Library, which
@@ -4511,13 +4518,14 @@ function selectFeatured(){
     // no_feature: keeps a record out of the strip while it stays in the list (2026-10-19, Alexandra, id 1331).
     if(e.no_feature===true)return false;
     if(e.pinned===true)return true;
+    if(inFW(e))return true;
     var isStorytimeReserve=e.featured===true&&e.cadence==='Monthly'&&e.type==='Kids Programs';
     if(e.cadence!=='One-off'&&!isStorytimeReserve)return false;
     if(e.type==='Music and Movies'&&e.time_of_day==='Evening'&&n.toLowerCase().indexOf('movie')<0)return false;
     // The 2026-09-01 "no Napa music" rule was retired 2026-10-09 (Alexandra): the strip is now
     // region-scoped (first line of elig), so Napa music can only appear in the Napa view.
     return ['Festival','Music and Movies','Community Event','Kids Programs','Library','Fitness'].indexOf(e.type)>=0;}
-  function occ(e,lo,hi){if(e.pinned===true)return new Date(lo);if(e.cadence==='One-off'){var d=pd(e.event_date);return (d&&d>=lo&&d<=hi)?d:null;}var c=new Date(lo);while(c<=hi){if(typeof doesEventOccurOnDate==='function'&&doesEventOccurOnDate(e,new Date(c)))return new Date(c);c.setDate(c.getDate()+1);}return null;}
+  function occ(e,lo,hi){if(e.pinned===true)return new Date(lo);if(inFW(e)&&e.cadence==='One-off'){var fd=pd(e.event_date);if(fd)return fd;}if(e.cadence==='One-off'){var d=pd(e.event_date);return (d&&d>=lo&&d<=hi)?d:null;}var c=new Date(lo);while(c<=hi){if(typeof doesEventOccurOnDate==='function'&&doesEventOccurOnDate(e,new Date(c)))return new Date(c);c.setDate(c.getDate()+1);}return null;}
   function isLibHi(e){var o=(e.organization||'').toLowerCase();return e.type==='Library'&&e.cadence==='One-off'&&(o.indexOf('mill valley public library')>=0||o.indexOf('sausalito public library')>=0);}
   function score(e){var n=(e.event_name||'').toLowerCase();var s=({Festival:5,'Music and Movies':3,'Community Event':3,'Kids Programs':3,Fitness:3,Library:2}[e.type])||1;if(e.type==='Festival'&&e.expires&&e.expires!==e.event_date)s+=2;if(e.cadence==='One-off')s+=1;if(BOOST.some(function(b){return n.indexOf(b)>=0;}))s+=2;if(DEM.some(function(x){return n.indexOf(x)>=0;}))s-=5;if(isLibHi(e))s+=2;if(e.featured===true)s+=10;return s;}
   function skey(e){return (e.event_name||'').split(':')[0].replace(/\s*[\u2014-]\s*.*$/,'').trim().toLowerCase();}
@@ -4531,7 +4539,8 @@ function selectFeatured(){
     // Pins first, ahead of the reserved library slots, so a pinned card is the
     // first thing in the strip. reserved[] is emptied into out[] before the
     // general scored loop runs, so order within reserved IS the display order.
-    var reserved=c.filter(function(x){return x.e.pinned===true;});
+    // Feature-window records join the pins at the head of reserved[] (2026-12-15).
+    var reserved=c.filter(function(x){return x.e.pinned===true||inFW(x.e);});
     var lib=c.filter(function(x){return isLibHi(x.e);});
     var nPins=reserved.length;
     ['mill valley public library','sausalito public library'].forEach(function(org){
@@ -6551,7 +6560,7 @@ function swimInitTopScrollSync() {
 // if a newer build is live it reloads, so a tab left open never runs old code against new data.
 // That is what put Colorado events in the Marin feed on 2026-10-10 (pre-region page + new events.json).
 // Reloads at most once per remote build (sessionStorage guard), so CDN lag cannot cause a loop.
-const APP_BUILD = '2026-12-03.1';
+const APP_BUILD = '2026-12-15.1';
 let lastBuildCheck = 0;
 function checkForNewBuild(force) {
   const now = Date.now();
