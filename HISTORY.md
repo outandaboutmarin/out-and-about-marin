@@ -487,6 +487,8 @@ which made the fix easy to trust.
 
 ## 2026-12-13 to 2026-12-15 (phone session)
 
+- **New optional event field `feature_window` {from, to}** (index.html `inFW()` in `selectFeatured()`, build 2026-12-15.1), approved by Alexandra 2026-12-15: inside the window the record gets a guaranteed Featured slot like a pin, skips the 6-day look-ahead and the 3-per-town cap, and keeps its real date on the card. First use: id 2266 (free JymBabies, Jan 27), window Jan 20-27 2027, plus featured:true. Tested headless on simulated dates in a normal and a crowded week (20 fake festivals): shown Jan 20-27 in both, gone Jan 28.
+
 - **Emperor Tides flood post (Dec 19-27)** built and SCHEDULED Thu Dec 17, 4:45 PM PT (Metricool 468356865, images
   verified by md5; `ig/emperor_tides_dec19/`, builder `build_emperor_tides.py`, a copy of the Prince Tides builder).
   Cover "The ~~King~~ Emperor Tides are here." (King struck out in red), "Bigger than the November tides" (true: Dec peak
