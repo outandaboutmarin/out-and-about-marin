@@ -3,7 +3,7 @@
 Standard since 2026-12-10 (Alexandra: "make it the format as part of Template A"): **the end slide shows the app
 inside a tilted phone** on the right, with the logo + name, "Your resource for family fun and local things to do
 with kids!", "Filter by town, ages, day and cost.", the COMMENT "OUT" button and the web address on the left.
-First used on the Sun Dec 13 week-ahead post (`ig/week_ahead_dec13/`, Metricool 463227090).
+First used on the Sun Dec 13 week-ahead post (Dropbox `Instagram slides\week_ahead_dec13`, Metricool 463227090).
 
 Files here (keep; unlike `ig/` folders they are not deleted after posting):
 - `build_template_a_week_ahead.py`: week-ahead builder (cover, 3 event slides, phone end slide). Copy it into a
