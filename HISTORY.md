@@ -1367,3 +1367,11 @@ publishing** — there is no staging.
   ("Today's date is MM/DD/YYYY, and the sweep should cover MM/DD/YYYY - MM/DD/YYYY") as its first sentence; "Telluride
   partner sweep" step 2 takes the window from those dates and asks her if they are missing or look wrong. The full
   six-line prompt is on `Telluride\PARTNER_SETUP.md`; keep that page and this section in step.
+
+## 2026-12-15 (weekly sweep, desktop)
+
+- **Marin weekly sweep, window Dec 15 – Jan 18. NOT YET PROCESSED: waiting for Alexandra's review.** Review file `daily_sweep_2026-12-15_review.xlsx` (Dropbox, OAA maintence and content; builder `sweep_tools/build15.py`): 49 candidate rows, 19 record fixes, 23 questions, Metta comparison, 56-row attestation (`--attestation` complete). events.json not touched.
+- **Not read:** only #9 Enjoy Mill Valley (Cloudflare, not bypassed). Claude in Chrome never connected; the in-app browser read what used to need Chrome (B&N both months, Instagram for #46 and #52, the Lark showtimes calendar). Not published yet: January Learning Bus PDF, January Marin Magazine, January Kitsch + Sync calendar; county, San Anselmo and BelTib January library listings are partial.
+- **The Lark's `/showtimes/` calendar lists films its Holidays page omits** (Prince of Egypt, extra Nutcracker dates, the Studio Ghibli series): read it every sweep. Its ticket host (agileticketing) is blocked, so prices come from the film pages only.
+- **Marin Mommies' next weekend post can be open at its guessable URL before the homepage links to it, and can still hold last year's items:** the Dec 18-20 page listed The Gift of Nothing, which marintheatre.org shows ran Dec 13-23, 2025. Confirm each item with the organiser and re-read once linked.
+- The holiday banner covers Dec 24, 25, 31 and Jan 1, so missing library sessions on those days get no ALERT (her Nov 19 decision).
