@@ -1,6 +1,6 @@
 # Holiday weekend #3 carousel (Fri Dec 18 - Sun Dec 20), drafted 2026-12-15 on the phone
 
-SCHEDULED Wed Dec 16, 5:00 PM PT (Metricool 470654622, 2026-12-15; 5 images checked by md5).
+SCHEDULED Wed Dec 16, 5:00 PM PT (Metricool 471754355; updated 2026-12-16 with the Winter Market Walk on the Saturday slide and "26" in the caption, was 470654622; 5 images checked by md5).
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Same layout as holiday weekend #2 (builder restored from commit d7e9c28); end slide switched to the Template A tilted phone + COMMENT "OUT" (app_home.png taken for 2026-12-18).
 Cover: "Holiday weekend #3 in Marin", headline "Lights, carols *and Santa's last stop.*" Fri 10, Sat 17, Sun 7 lines; 26 different happenings (4 all-weekend items repeat each day).
