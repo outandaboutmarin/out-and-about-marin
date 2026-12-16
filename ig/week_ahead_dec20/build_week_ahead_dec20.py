@@ -8,9 +8,9 @@ ev=[
  dict(day='Tuesday',date='Dec 22',name='Free Play Day at The Social Klub',where='The Social Klub · Sausalito',
       pills=[('Kids Programs','#8A4B08'),('0-7 yrs','#4B3FA0'),('Free','#0F5B3F')],time='9, 10 & 11 AM',
       desc='The Social Klub is gifting every family 60 minutes of free open play for Christmas. Book your session from December 20.'),
- dict(day='Wednesday',date='Dec 23',name="The Royal Ballet's Nutcracker at The Lark",where='The Lark Theater · Larkspur',
-      pills=[('Music and Movies','#1F4E8C'),('All ages','#4B3FA0'),('$17-$25','#0F5B3F')],time='6:30 PM',
-      desc="The Royal Ballet's Nutcracker on the big screen: Clara is whisked away to a world of enchantment on Christmas Eve."),
+ dict(day='Thursday',date='Dec 24',name='Christmas Eve Pageant at Church of Our Saviour',where='Church of Our Saviour · Mill Valley',
+      pills=[('Community Event','#72243E'),('All ages','#4B3FA0'),('Free','#0F5B3F')],time='3:00 PM – 5:00 PM',
+      desc='Every child is welcome to join the Christmas Eve pageant, with plenty of costumes to go around. Arrive at 3 for a quick practice; cookies and cider after.'),
 ]
 brand='Out<small>AND</small>About Marin'
 css=f"""*{{box-sizing:border-box;margin:0;padding:0}}body{{background:#555;font-family:'Jost',sans-serif}}
