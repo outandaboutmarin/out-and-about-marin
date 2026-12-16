@@ -3,7 +3,7 @@
 Target: Wed Dec 16, 4:30 PM PT. NOT scheduled yet (waiting for Alexandra's approval).
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Same layout as holiday weekend #2 (builder restored from commit d7e9c28); end slide switched to the Template A tilted phone + COMMENT "OUT" (app_home.png taken for 2026-12-18).
-Cover: "Holiday weekend #3 in Marin", headline "Lanterns, boats and *last call for Santa.*" Fri 10, Sat 16, Sun 7 lines; 25 different happenings (4 all-weekend items repeat each day).
+Cover: "Holiday weekend #3 in Marin", headline "Lights, carols *and Santa's last stop.*" Fri 10, Sat 16, Sun 7 lines; 25 different happenings (4 all-weekend items repeat each day).
 
 ## Caption (draft)
 

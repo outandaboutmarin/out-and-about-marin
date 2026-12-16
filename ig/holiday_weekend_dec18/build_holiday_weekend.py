@@ -103,7 +103,7 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div style="position:relative" class="brand">Out <small>AND</small> About Marin</div>
 <div class="kicker" style="position:absolute;left:76px;top:330px;font-size:46px;line-height:1.45;letter-spacing:6px;opacity:.92">Holiday<br>weekend #3<br>in Marin</div>
 <div style="position:absolute;left:76px;right:50px;top:660px">
-<h1 style="font-size:100px">Lanterns, boats and<br><i>last call for Santa.</i></h1>
+<h1 style="font-size:100px">Lights, carols<br><i>and Santa's last stop.</i></h1>
 <div class="rule"></div>
 <div class="sub">Lighted boats on the canal, lanterns, caroling and the last Santa Saturdays.</div>
 <div class="kicker" style="margin-top:44px;opacity:.85">Fri 18 to Sun 20 December</div></div>
