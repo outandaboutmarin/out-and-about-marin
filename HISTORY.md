@@ -485,6 +485,11 @@ which made the fix easy to trust.
 - **Holiday weekend #2 carousel:** added Tour de Lights 2250, It's a Wonderful Life 2243 and BADM Free Day 2252 (47 events; Saturday fits 21 rows with td line-height 1.2); end-slide screenshot retaken with the clock set to 7 AM; SCHEDULED Wed Dec 9, 4:30 PM PT, Metricool 461263060, images checked by md5.
 - Drafted an Instagram comment for @thelocalhypegirl's post (what the app is first, why Alexandra built it last); she posts it herself.
 
+## 2026-12-15 (desktop): held Dec 8 record fixes and phone sync
+
+- **Dec 8 Record Fixes:** Alexandra said "Apply all 10". Applied 7: cancellation ALERTs 1627 (Dec 23), 1628 (Dec 30), 2157 (Dec 18); skips 13 and 21 (Jan 4), 39 (Dec 22, 29); 1929 "Sold out." Not applied: 16 (Dec 14) and 175 (Dec 12) had passed, 2193 (Dec 14) had left the app. The workbook now shows 'apply proposal' on all ten rows, so the blank read on Dec 8 was probably from before that edit was saved.
+- **Phone inbox applied:** open items 89 (Meta API) and 90 (Taxes) added, 58zzp JCC follow-ups, 58zzo and 58zs closed, items 15, 21 and 78 updated. Template A's desktop builder now makes the tilted-phone end slide, checked by rendering it beside the published Dec 13 slide. Holiday weekend #2, week ahead and Emperor Tides folders copied to Dropbox; `ig/holiday_weekend_dec11/` deleted (approved 2026-12-10).
+
 ## 2026-12-13 to 2026-12-15 (phone session)
 
 - **Angel Island State Park 2027 'Sea You, Saturday!' (Instagram flyer, 2026-12-15):** Alexandra chose the kid-friendly ones only, all added now, cost Free: ids 2267 Second Day Bike (Jan 2), 2268 Island Scavenger Hunt (Feb 13), 2269-2271 4th of July Weekend (Jul 3-5), 2272 Kayaks & Harbor Seals (Aug 21), 2273-2274 Fleet Week Weekend (Oct 9-10). Time TBA on all: fill in times and details from events.parks.ca.gov as each is posted. Skipped as adult-leaning: baking class, Spanish-American War, film screening, State Parks Week, WWII, mahjong, art talk.

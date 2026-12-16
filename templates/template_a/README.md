@@ -18,4 +18,4 @@ Files here (keep; unlike `ig/` folders they are not deleted after posting):
   day (or the first day the post covers), and look at the result: retake on another date if a red ALERT banner or
   a "Happening now" pill shows near the top.
 
-The desktop builder `build_template_a_4x5.py` (Dropbox) should get the same end slide.
+The desktop builder `build_template_a_4x5.py` (Dropbox) makes the same end slide since 2026-12-15.
