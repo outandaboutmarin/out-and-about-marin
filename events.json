@@ -363,11 +363,11 @@
       "description": "Spanish music, movement, and stories for very young children and their caregivers.",
       "registration": "Not required",
       "website": "https://marinlibrary.org",
-      "notes": "skip: 2026-12-21 | skip: 2026-12-28",
+      "notes": "skip: 2026-12-21 | skip: 2026-12-28 | skip: 2027-01-04",
       "location_group": "West Marin",
       "event_name_es": "¡Canta Conmigo!",
       "description_es": "Canciones en español, movimiento y juego para niños de 0 a 3 años y sus cuidadores en Point Reyes. ¡Ven a cantar con nosotros!",
-      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break)."
+      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: skip: 2027-01-04"
     },
     {
       "id": 14,
@@ -549,11 +549,11 @@
       "description": "Songs, rhymes, and a story for babies and toddlers. Indoors at the Town Council Chambers through March; back outside in Imagination Park from April.",
       "registration": "Not required",
       "website": "https://townofsananselmo.org",
-      "notes": "Indoors at the Town Council Chambers through March; back outside in Imagination Park from April. Carpet squares provided for family groups; blankets welcome. skip: 2026-08-24 skip: 2026-08-31 skip: 2026-09-07 skip: 2026-11-23 skip: 2026-12-21 skip: 2026-12-28",
+      "notes": "Indoors at the Town Council Chambers through March; back outside in Imagination Park from April. Carpet squares provided for family groups; blankets welcome. skip: 2026-08-24 skip: 2026-08-31 skip: 2026-09-07 skip: 2026-11-23 skip: 2026-12-21 skip: 2026-12-28 skip: 2027-01-04",
       "location_group": "San Anselmo/Ross",
       "event_name_es": "Hora del Cuento para Bebés y Pequeños",
       "description_es": "Cuentos, canciones y rimas para bebés y niños pequeños los lunes con sus cuidadores en San Anselmo. Bajo techo en la sala del Concejo Municipal (Town Council Chambers) hasta marzo; de vuelta al aire libre en Imagination Park desde abril.",
-      "internal_notes": "August break encoded as skip dates rather than a banner: a bare ALERT never expires and would sit on the card forever (rule 17). Address corrected 2026-08-28 at Alexandra's direction: 541 San Anselmo Ave, from the town's own facility page (sananselmo.gov/Facilities/Facility/Details/Imagination-Park-8). This closes the 535-vs-541 question in open item 26. Worth knowing the town contradicts ITSELF on this: /1975/Imagination-Park says 525, the facility page says 541, and Apple Maps and Yelp say 535. The storytime page /624/Storytime-Programs carries no address at all - only the library's own 110 Tunstead Ave. She chose 541, the facility page value. skip: 2026-09-07 added 2026-08-28 from the library flyer Alexandra sent, which prints \"No Storytime Monday, Sept. 7\" (Labor Day). Without it this record advertised a session on the one Monday it does not run. The flyer also CONFIRMS the three-record split - it names Mondays Storytime, Wednesdays Bilingual Spanish Storytime, Fridays Sing and Stomp - and confirms 10:30am in Imagination Park. 2026-10-06: location_group San Anselmo -> San Anselmo/Ross (Alexandra: Ross is a separate town; group it with San Anselmo). 2026-10-22: storytime page says it moves to Council Chambers November-March (Alexandra: follow recommendation). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break). 2026-12-02 (Pacific): venue moved from Imagination Park (541 San Anselmo Ave) to San Anselmo Town Council Chambers (525) for the Nov-Mar indoor season, per sananselmo.gov/624 ('moves to Council Chambers from November-March'), at Alexandra's request (venue audit). SWITCH BACK in April: venue Imagination Park, 541 San Anselmo Ave, Outdoor, and update notes/descriptions."
+      "internal_notes": "August break encoded as skip dates rather than a banner: a bare ALERT never expires and would sit on the card forever (rule 17). Address corrected 2026-08-28 at Alexandra's direction: 541 San Anselmo Ave, from the town's own facility page (sananselmo.gov/Facilities/Facility/Details/Imagination-Park-8). This closes the 535-vs-541 question in open item 26. Worth knowing the town contradicts ITSELF on this: /1975/Imagination-Park says 525, the facility page says 541, and Apple Maps and Yelp say 535. The storytime page /624/Storytime-Programs carries no address at all - only the library's own 110 Tunstead Ave. She chose 541, the facility page value. skip: 2026-09-07 added 2026-08-28 from the library flyer Alexandra sent, which prints \"No Storytime Monday, Sept. 7\" (Labor Day). Without it this record advertised a session on the one Monday it does not run. The flyer also CONFIRMS the three-record split - it names Mondays Storytime, Wednesdays Bilingual Spanish Storytime, Fridays Sing and Stomp - and confirms 10:30am in Imagination Park. 2026-10-06: location_group San Anselmo -> San Anselmo/Ross (Alexandra: Ross is a separate town; group it with San Anselmo). 2026-10-22: storytime page says it moves to Council Chambers November-March (Alexandra: follow recommendation). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break). 2026-12-02 (Pacific): venue moved from Imagination Park (541 San Anselmo Ave) to San Anselmo Town Council Chambers (525) for the Nov-Mar indoor season, per sananselmo.gov/624 ('moves to Council Chambers from November-March'), at Alexandra's request (venue audit). SWITCH BACK in April: venue Imagination Park, 541 San Anselmo Ave, Outdoor, and update notes/descriptions. 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: skip: 2027-01-04"
     },
     {
       "id": 24,
@@ -981,11 +981,11 @@
       "description": "Drop-in weekly craft program for school-age children in the Founder's Room. New craft theme each week, all materials supplied.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "School-age focused (grades K-5). Revive if the branch republishes it. | skip: 2026-12-15",
+      "notes": "School-age focused (grades K-5). Revive if the branch republishes it. | skip: 2026-12-15 | skip: 2026-12-22 | skip: 2026-12-29",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Tarde Creativa de los Martes",
       "description_es": "Manualidades para niños de 5 a 12 años los martes por la tarde en la Biblioteca de Belvedere-Tiburon. ¡Gratis, sin inscripción!",
-      "internal_notes": "RETIRED 2026-08-13 (library audit, open item 28): Tuesday Crafternoon — absent from all 7 pages of the Belvedere-Tiburon listing for the audit window. Reactivated 2026-08-20: the 2026-08-13 audit retired this as absent from the live calendar, but the branch runs it every Tuesday 3:30-4:30 PM (confirmed Aug 25 and Sep 1, 8, 15, 22, 29). The audit window was too narrow to see it. 2026-10-01 (sweep 2026-09-30, Alexandra approved): time 3:00-4:30 PM per beltiblibrary.org calendar (every Tuesday Oct-Nov). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): time 3:00 -> 3:30-4:30 PM: every Tuesday on the BelTib calendar. 2026-11-30: skip 2026-12-15, replaced that day by the Holiday Cookie Decorating Crafternoon one-off (newsletter)."
+      "internal_notes": "RETIRED 2026-08-13 (library audit, open item 28): Tuesday Crafternoon — absent from all 7 pages of the Belvedere-Tiburon listing for the audit window. Reactivated 2026-08-20: the 2026-08-13 audit retired this as absent from the live calendar, but the branch runs it every Tuesday 3:30-4:30 PM (confirmed Aug 25 and Sep 1, 8, 15, 22, 29). The audit window was too narrow to see it. 2026-10-01 (sweep 2026-09-30, Alexandra approved): time 3:00-4:30 PM per beltiblibrary.org calendar (every Tuesday Oct-Nov). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): time 3:00 -> 3:30-4:30 PM: every Tuesday on the BelTib calendar. 2026-11-30: skip 2026-12-15, replaced that day by the Holiday Cookie Decorating Crafternoon one-off (newsletter). 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: skip: 2026-12-22 | skip: 2026-12-29"
     },
     {
       "id": 40,
@@ -9861,10 +9861,10 @@
       "description_es": "Cuentacuentos bilingüe de música y movimiento en español e inglés para niños pequeños, dirigido por Ingrid.",
       "registration": "Not required",
       "website": "https://marinlibrary.bibliocommons.com/v2/events?locations=MH",
-      "notes": "",
+      "notes": "ALERT[2026-12-23]: Cancelled Wednesday, December 23: the library has cancelled this session.",
       "event_date": "2026-12-23",
       "expires": "2026-12-23",
-      "internal_notes": "Added 2026-10-14 from the weekly sweep (window Oct 14 - Dec 1), workbook daily_sweep_2026-10-14_review.xlsx, Alexandra marked add. Fortnightly series stored as dated one-offs (open item 47; see id 1030). Dates published in the MCFL feed on 2026-10-14. Alexandra: \"add if not already recurring\" - it is not."
+      "internal_notes": "Added 2026-10-14 from the weekly sweep (window Oct 14 - Dec 1), workbook daily_sweep_2026-10-14_review.xlsx, Alexandra marked add. Fortnightly series stored as dated one-offs (open item 47; see id 1030). Dates published in the MCFL feed on 2026-10-14. Alexandra: \"add if not already recurring\" - it is not. 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: cancellation alert [2026-12-23]: Cancelled Wednesday, December 23: the library has cancelled this session."
     },
     {
       "id": 1628,
@@ -9892,10 +9892,10 @@
       "description_es": "Cuentacuentos bilingüe de música y movimiento en español e inglés para niños pequeños, dirigido por Ingrid.",
       "registration": "Not required",
       "website": "https://marinlibrary.bibliocommons.com/v2/events?locations=MH",
-      "notes": "",
+      "notes": "ALERT[2026-12-30]: Cancelled Wednesday, December 30: the library has cancelled this session.",
       "event_date": "2026-12-30",
       "expires": "2026-12-30",
-      "internal_notes": "Added 2026-10-14 from the weekly sweep (window Oct 14 - Dec 1), workbook daily_sweep_2026-10-14_review.xlsx, Alexandra marked add. Fortnightly series stored as dated one-offs (open item 47; see id 1030). Dates published in the MCFL feed on 2026-10-14. Alexandra: \"add if not already recurring\" - it is not."
+      "internal_notes": "Added 2026-10-14 from the weekly sweep (window Oct 14 - Dec 1), workbook daily_sweep_2026-10-14_review.xlsx, Alexandra marked add. Fortnightly series stored as dated one-offs (open item 47; see id 1030). Dates published in the MCFL feed on 2026-10-14. Alexandra: \"add if not already recurring\" - it is not. 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: cancellation alert [2026-12-30]: Cancelled Wednesday, December 30: the library has cancelled this session."
     },
     {
       "id": 1646,
@@ -11288,9 +11288,9 @@
       "description_es": "Un homenaje navideño a A Charlie Brown Christmas de Vince Guaraldi con Jason Crosby, en una matiné para todas las edades el domingo por la tarde. Las puertas abren al mediodía.",
       "registration": "Tickets required",
       "website": "https://sweetwatermusichall.org/event/a-holiday-tribute-to-vince-guaraldis-a-charlie-brown-christmas-featuring-jason-crosby-4/sweetwater-music-hall/mill-valley-california/",
-      "notes": "",
+      "notes": "Sold out.",
       "location_group": "Mill Valley",
-      "internal_notes": "Added 2026-11-04 from the Nov 5-Jan 10 Marin sweep (source #5). The 1 PM matinee only; a 7 PM show the same day is excluded by the matinee rule.",
+      "internal_notes": "Added 2026-11-04 from the Nov 5-Jan 10 Marin sweep (source #5). The 1 PM matinee only; a 7 PM show the same day is excluded by the matinee rule. 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: Sold out.",
       "event_date": "2026-12-20",
       "expires": "2026-12-20",
       "id": 1929
@@ -13410,7 +13410,7 @@
       "day": "Friday",
       "time_of_day": "Afternoon",
       "registration": "Not required",
-      "notes": "Chess boards provided. All skill levels welcome.",
+      "notes": "Chess boards provided. All skill levels welcome. | ALERT[2026-12-18]: Cancelled Friday, December 18: the library has cancelled this session.",
       "organization": "Larkspur Library",
       "venue": "Larkspur Library",
       "address": "10 Rose Lane, Larkspur, CA 94939",
@@ -13428,7 +13428,7 @@
       "description_es": "Club de ajedrez en la Biblioteca de Larkspur, para todos los niveles. Hay tableros: ven a aprender lo básico o a jugar una partida estratégica.",
       "event_date": "2026-12-18",
       "website": "https://larkspurlibrary.libcal.com/event/18076085",
-      "internal_notes": "Added 2026-11-26 from the weekly sweep (window Nov 27 - Jan 4), workbook daily_sweep_2026-11-26_review.xlsx; Alexandra marked add. Source #41 (larkspurlibrary.libcal.com; no audience stated).",
+      "internal_notes": "Added 2026-11-26 from the weekly sweep (window Nov 27 - Jan 4), workbook daily_sweep_2026-11-26_review.xlsx; Alexandra marked add. Source #41 (larkspurlibrary.libcal.com; no audience stated). 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: cancellation alert [2026-12-18]: Cancelled Friday, December 18: the library has cancelled this session.",
       "id": 2157
     },
     {
