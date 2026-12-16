@@ -17,6 +17,7 @@ SAT1=[("10 AM","Holiday Craft @ Pottery Barn Kids","Corte Madera"),
 ("12–3 PM","Santa Saturdays at Bon Air","Greenbrae"),
 ("1 PM","The Royal Ballet's Nutcracker","Larkspur"),
 ("4–6 PM","Caroling & After-Party in Hamilton","Novato"),
+("4–8 PM","Winter Market Walk","San Anselmo"),
 ("4:30–9 PM","Kids' Night Out @ The Cave","Corte Madera")]
 SAT2=[("5–7 PM","Winter Lights Lanterns","San Rafael"),
 ("6 PM","Lighted Boat Parade","San Rafael"),
@@ -120,7 +121,7 @@ end=f'''<div class="slide dark" style="text-align:left">
 <div style="position:absolute;bottom:62px;left:76px;font-size:40px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>'''
 slides=[cover,
  dayslide("FRI","18","Friday",FRI,f"{len(FRI)} EVENTS",2,T,rh=78,fs=31),
- dayslide("SAT","19","Saturday",SAT1+SAT2,f"{len(SAT1+SAT2)} EVENTS",3,T,rh=46,fs=30),
+ dayslide("SAT","19","Saturday",SAT1+SAT2,f"{len(SAT1+SAT2)} EVENTS",3,T,rh=44,fs=30),
  dayslide("SUN","20","Sunday",SUN1+SUN2,f"{len(SUN1+SUN2)} EVENTS",4,T,rh=100,fs=32),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
