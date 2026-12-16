@@ -1,11 +1,11 @@
 # Holiday weekend #3 carousel (Fri Dec 18 - Sun Dec 20), drafted 2026-12-15 on the phone
 
-Target: Wed Dec 16, 4:30 PM PT. NOT scheduled yet (waiting for Alexandra's approval).
+SCHEDULED Wed Dec 16, 5:00 PM PT (Metricool 470654622, 2026-12-15; 5 images checked by md5).
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Same layout as holiday weekend #2 (builder restored from commit d7e9c28); end slide switched to the Template A tilted phone + COMMENT "OUT" (app_home.png taken for 2026-12-18).
 Cover: "Holiday weekend #3 in Marin", headline "Lights, carols *and Santa's last stop.*" Fri 10, Sat 16, Sun 7 lines; 25 different happenings (4 all-weekend items repeat each day).
 
-## Caption (draft)
+## Caption
 
 Holiday weekend #3 is here: 25 holiday happenings across Marin from Friday to Sunday.
 
@@ -17,9 +17,9 @@ Save this for the weekend. Send it to the friend who still needs a Santa photo ð
 
 #marincounty #marinkids #marinmoms
 
-## First comment (draft)
+## First comment
 
-Countdown check: how many sleeps are your kids announcing every morning?
+Real talk: how many elves have moved in your house this week?
 
 ## Events on the slides (ids)
 Fri: 2235, 1344, 2191/2192, 2148, 2108, 2245.
