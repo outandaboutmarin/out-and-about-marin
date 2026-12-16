@@ -490,13 +490,25 @@ which made the fix easy to trust.
 - **Dec 8 Record Fixes:** Alexandra said "Apply all 10". Applied 7: cancellation ALERTs 1627 (Dec 23), 1628 (Dec 30), 2157 (Dec 18); skips 13 and 21 (Jan 4), 39 (Dec 22, 29); 1929 "Sold out." Not applied: 16 (Dec 14) and 175 (Dec 12) had passed, 2193 (Dec 14) had left the app. The workbook now shows 'apply proposal' on all ten rows, so the blank read on Dec 8 was probably from before that edit was saved.
 - **Phone inbox applied:** open items 89 (Meta API) and 90 (Taxes) added, 58zzp JCC follow-ups, 58zzo and 58zs closed, items 15, 21 and 78 updated. Template A's desktop builder now makes the tilted-phone end slide, checked by rendering it beside the published Dec 13 slide. Holiday weekend #2, week ahead and Emperor Tides folders copied to Dropbox; `ig/holiday_weekend_dec11/` deleted (approved 2026-12-10).
 
+## 2026-12-15 to 2026-12-16 (phone session, continued)
+
+- **Larkspur Preschool Storytime with Toni (2275):** Thursdays 3:30 PM, Larkspur Library, Jan 28 - Feb 25 2027 (Seasonal), from the library's Instagram story.
+- **Marin Mommies Dec 18-20 roundup checked (discovery only, each confirmed at the organiser):** added **2350 San Anselmo Winter Market Walk** (Sat Dec 19, 4-8 PM, downtown San Anselmo, free; free lighted necklace at the Chamber table; source instagram.com/p/DhBMo9RoQol) and **2351 Disney's Frozen Sing-Along** (Sun Dec 20, 3-5 PM, Throckmorton Theatre, Mill Valley, featured; cost "Tickets required" because OvationTix is behind Cloudflare and the price could not be read). Already in the app: 82, 969, 2148, 2140, 2188, 1928, 64, plus the Light Spectacular and gingerbread houses in Holiday Happenings. **Skipped on purpose, do not re-propose:** Crown & Crumpet Holiday Tea (Marin Art and Garden Center, Dec 20-23, from about $103), Forage & Print workshop (sales ended), Winter Solstice Sound Bath (adults), Throckmorton Chorus concert, The Secret Garden final weekend (ages 9+; only the pay-what-you-will matinee was ever added), Light Spectacular string performances (not on the county page); Bay Area Discovery Museum is the standing exclusion.
+- **Instagram, all at 5:00 PM PT (Alexandra: "Schedule everything for 5pm"), images verified by md5:**
+  - Holiday weekend #3 (Dec 18-20, 27 events incl. 2350/2351), Wed Dec 16, Metricool **471755963**, `ig/holiday_weekend_dec18/`. Cover "Lights, carols and Santa's last stop."; first comment "Real talk: how many elves have moved in your house this week?" (a "five sleeps left" comment was dropped: wrong on Dec 16).
+  - Emperor Tides flood post, Thu Dec 17, Metricool **470662096** (was 468356865 at 4:45 PM), `ig/emperor_tides_dec19/`.
+  - Week ahead Dec 21-24, Sun Dec 20, Metricool **470662125**, `ig/week_ahead_dec20/`: solstice 2261, Social Klub 2194, and on Thursday "Pop-Up Pageant! Christmas Eve Children's Pageant at Church of Our Saviour" (2226; church's spelling), which replaced the Lark Nutcracker. First comment "Winter break, day one: are you a schedule family or a pajamas-till-noon family?"
+  - Nothing scheduled after Dec 20; the four January reposts (tag posts, Hot Tips #7/#8) are still Metricool drafts.
+- **Calendar:** "Visit with Mayza Wilson", Sat Dec 19, 8-9 AM, on Alexandra's Google Calendar; no invite sent (email unknown).
+- Health: 563 events, max id 2351; all lints 0; duplicate scan 5 known findings (the 3 recurring pairs, 2059 vs 2347 two different Napa NYE parties, and 2308 vs 175 on Jan 9, open in the phone inbox).
+
 ## 2026-12-13 to 2026-12-15 (phone session)
 
 - **Angel Island State Park 2027 'Sea You, Saturday!' (Instagram flyer, 2026-12-15):** Alexandra chose the kid-friendly ones only, all added now, cost Free: ids 2267 Second Day Bike (Jan 2), 2268 Island Scavenger Hunt (Feb 13), 2269-2271 4th of July Weekend (Jul 3-5), 2272 Kayaks & Harbor Seals (Aug 21), 2273-2274 Fleet Week Weekend (Oct 9-10). Time TBA on all: fill in times and details from events.parks.ca.gov as each is posted. Skipped as adult-leaning: baking class, Spanish-American War, film screening, State Parks Week, WWII, mahjong, art talk.
 
 - **New optional event field `feature_window` {from, to}** (index.html `inFW()` in `selectFeatured()`, build 2026-12-15.1), approved by Alexandra 2026-12-15: inside the window the record gets a guaranteed Featured slot like a pin, skips the 6-day look-ahead and the 3-per-town cap, and keeps its real date on the card. First use: id 2266 (free JymBabies, Jan 27), window Jan 20-27 2027, plus featured:true. Tested headless on simulated dates in a normal and a crowded week (20 fake festivals): shown Jan 20-27 in both, gone Jan 28.
 
-- **Emperor Tides flood post (Dec 19-27)** built and SCHEDULED Thu Dec 17, 4:45 PM PT (Metricool 468356865, images
+- **Emperor Tides flood post (Dec 19-27)** built and SCHEDULED Thu Dec 17, 4:45 PM PT, later moved to 5:00 PM (now Metricool 470662096; first id 468356865, images
   verified by md5; `ig/emperor_tides_dec19/`, builder `build_emperor_tides.py`, a copy of the Prince Tides builder).
   Cover "The ~~King~~ Emperor Tides are here." (King struck out in red), "Bigger than the November tides" (true: Dec peak
   8.5/8.6 ft vs Nov 8.3/8.4 ft), "could flood". Nine compact day rows per station, axis 6 AM-4 PM; every day floods at
