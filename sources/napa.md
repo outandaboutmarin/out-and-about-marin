@@ -45,7 +45,7 @@
 
 ### Monthly (not every sweep)
 
-26. **Napa Valley Vintners** — `napavintners.com/events/index.asp` (renders blank in the in-app browser; **real Chrome gets HTTP 403 "Access denied" as of 2026-10-29**, so attest it as blocked after all three tiers).
+26. **Napa Valley Vintners** — `napavalley.wine/visit/events` (URL updated 2026-12-15; the old `napavintners.com/events/index.asp` redirects there). Reads in the in-app browser. A finding aid: confirm dates with the venue (it dated Beringer's 2027 Lunar New Year Jan 3; the winery says Jan 30).
 27. **Festival Napa Valley** — `festivalnapavalley.org/calendar/` (filter to admission-free; was still showing fall 2025 on 2026-09-26).
 28. **Bandsintown: Calistoga** — `bandsintown.com/c/calistoga-ca`.
 29. **Bandsintown: Yountville** — `bandsintown.com/c/yountville-ca`.
