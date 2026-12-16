@@ -25,6 +25,7 @@ SAT2=[("5–7 PM","Winter Lights Lanterns","San Rafael"),
 ("6 PM","Santa Claus Conquers the Martians","Larkspur")]+ALLW
 SUN1=[("9 AM & 5 PM","White Christmas","Larkspur"),
 ("11 AM–4 PM","Mountain Play Gift Wrapping","Corte Madera"),
+("3–5 PM","Frozen Sing-Along","Mill Valley"),
 ("5–7 PM","Solstice Dance @ Kitsch + Sync","Novato")]
 SUN2=ALLW
 def flake(x,y,s,c,o=1,w=2):
@@ -122,6 +123,6 @@ end=f'''<div class="slide dark" style="text-align:left">
 slides=[cover,
  dayslide("FRI","18","Friday",FRI,f"{len(FRI)} EVENTS",2,T,rh=78,fs=31),
  dayslide("SAT","19","Saturday",SAT1+SAT2,f"{len(SAT1+SAT2)} EVENTS",3,T,rh=44,fs=30),
- dayslide("SUN","20","Sunday",SUN1+SUN2,f"{len(SUN1+SUN2)} EVENTS",4,T,rh=100,fs=32),
+ dayslide("SUN","20","Sunday",SUN1+SUN2,f"{len(SUN1+SUN2)} EVENTS",4,T,rh=90,fs=32),
  end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
