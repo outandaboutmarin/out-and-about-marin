@@ -17923,6 +17923,37 @@
       "notes": "Limited spots; sign up ahead.",
       "internal_notes": "Napa sweep 2026-12-15 (napa_sweep_2026-12-15_review.xlsx). Alexandra answered 'add' to Q7. No price or minimum age listed.",
       "id": 2349
+    },
+    {
+      "status": "Active",
+      "featured": false,
+      "cadence": "One-off",
+      "season_start": "",
+      "season_end": "",
+      "event_date": "2026-12-19",
+      "expires": "2026-12-19",
+      "day": "Saturday",
+      "time_of_day": "Afternoon",
+      "time": "4:00 PM – 8:00 PM",
+      "organization": "San Anselmo Chamber of Commerce",
+      "venue": "Downtown San Anselmo",
+      "event_name": "San Anselmo Winter Market Walk",
+      "event_name_es": "Paseo del Mercado de Invierno de San Anselmo",
+      "type": "Community Event",
+      "town": "San Anselmo",
+      "address": "San Anselmo Ave, San Anselmo, CA 94960",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Active",
+      "registration": "Not required",
+      "description": "An evening of holiday shopping along downtown San Anselmo, with small bites, refreshments and plenty of holiday cheer. The first 100 shoppers get a free lighted holiday necklace at the San Anselmo Chamber table.",
+      "description_es": "Una tarde de compras navideñas por el centro de San Anselmo, con pequeños bocados, refrescos y mucho espíritu festivo. Los primeros 100 compradores reciben un collar luminoso navideño gratis en la mesa de la Cámara de Comercio de San Anselmo.",
+      "website": "https://www.instagram.com/p/DhBMo9RoQol/",
+      "notes": "Pick up the free lighted necklace at the San Anselmo Chamber table while they last.",
+      "location_group": "San Anselmo/Ross",
+      "internal_notes": "Added 2026-12-16 at Alexandra's request from the Marin Mommies weekend roundup (Dec 18-20, source #1). Date, time and necklace giveaway confirmed on Visit San Anselmo's own Instagram post of Dec 16 (instagram.com/p/DhBMo9RoQol). Exact route/blocks not published; address set to San Anselmo Ave.",
+      "id": 2350
     }
   ]
 }
