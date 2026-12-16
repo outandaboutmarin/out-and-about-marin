@@ -17954,6 +17954,37 @@
       "location_group": "San Anselmo/Ross",
       "internal_notes": "Added 2026-12-16 at Alexandra's request from the Marin Mommies weekend roundup (Dec 18-20, source #1). Date, time and necklace giveaway confirmed on Visit San Anselmo's own Instagram post of Dec 16 (instagram.com/p/DhBMo9RoQol). Exact route/blocks not published; address set to San Anselmo Ave.",
       "id": 2350
+    },
+    {
+      "status": "Active",
+      "featured": true,
+      "cadence": "One-off",
+      "season_start": "",
+      "season_end": "",
+      "event_date": "2026-12-20",
+      "expires": "2026-12-20",
+      "day": "Sunday",
+      "time_of_day": "Afternoon",
+      "time": "3:00 PM – 5:00 PM",
+      "organization": "Throckmorton Theatre",
+      "venue": "Throckmorton Theatre",
+      "event_name": "Disney's Frozen Sing-Along",
+      "event_name_es": "Frozen de Disney: función para cantar",
+      "type": "Music and Movies",
+      "town": "Mill Valley",
+      "address": "142 Throckmorton Ave, Mill Valley, CA 94941",
+      "ages": "All ages",
+      "cost": "Tickets required",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "registration": "Buy tickets online",
+      "description": "Calling all snow queens, ice princesses and Olaf fans! The official sing-along edition of Disney's Frozen, with the lyrics on screen so the whole theatre can sing \"Let It Go\" together. It kicks off Throckmorton Theatre's new family cinema series. Costumes welcome, singing encouraged.",
+      "description_es": "¡Atención, reinas de las nieves, princesas del hielo y fans de Olaf! La edición oficial para cantar de Frozen de Disney, con la letra en pantalla para que todo el teatro cante \"Libre soy\" junto. Es el estreno de la nueva serie de cine familiar del Throckmorton Theatre. Se aceptan disfraces y se anima a cantar.",
+      "website": "https://www.throckmortontheatre.org/events/disneys-frozen-sing-a-long",
+      "notes": "Costumes welcome. The film runs 108 minutes.",
+      "location_group": "Mill Valley",
+      "internal_notes": "Added 2026-12-16 at Alexandra's request from the Marin Mommies weekend roundup (Dec 18-20, source #1). Date, 3-5 PM, venue and description confirmed on throckmortontheatre.org (event page JSON-LD). Ticket price not readable (OvationTix blocks automated reads): cost left as 'Tickets required'; update when known.",
+      "id": 2351
     }
   ]
 }
