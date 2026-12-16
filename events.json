@@ -148,11 +148,11 @@
       "description": "Interactive storytime with songs, movement, stories, and play for toddlers and caregivers.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go. | ALERT[2026-12-18]: No session listed for Friday, December 18: check with the library before you go.",
+      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go.",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hora del Cuento para Pequeños (Viernes)",
       "description_es": "Canciones interactivas, movimiento, cuentos y juego para niños pequeños y sus cuidadores los viernes por la mañana.",
-      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4)."
+      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4). | 2026-12-15: removed the Dec 18 ALERT; the BelTib calendar now lists Friday Toddler Storytime Fri Dec 18, 10:15-10:45, Children's Room."
     },
     {
       "id": 6,
