@@ -8,7 +8,7 @@ ev=[
  dict(day='Tuesday',date='Dec 22',name='Free Play Day at The Social Klub',where='The Social Klub · Sausalito',
       pills=[('Kids Programs','#8A4B08'),('0-7 yrs','#4B3FA0'),('Free','#0F5B3F')],time='9, 10 & 11 AM',
       desc='The Social Klub is gifting every family 60 minutes of free open play for Christmas. Book your session from December 20.'),
- dict(day='Thursday',date='Dec 24',name='Christmas Eve Pageant at Church of Our Saviour',where='Church of Our Saviour · Mill Valley',
+ dict(day='Thursday',date='Dec 24',name="Pop-Up Pageant! Christmas Eve Children's Pageant at Church of Our Saviour",where='Church of Our Saviour · Mill Valley',
       pills=[('Community Event','#72243E'),('All ages','#4B3FA0'),('Free','#0F5B3F')],time='3:00 PM – 5:00 PM',
       desc='Every child is welcome to join the Christmas Eve pageant, with plenty of costumes to go around. Arrive at 3 for a quick practice; cookies and cider after.'),
 ]
