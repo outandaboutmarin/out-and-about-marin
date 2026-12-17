@@ -1417,3 +1417,4 @@ publishing** — there is no staging.
   confirmed on seatrek.com). 1929 Charlie Brown Christmas: red Sold out banner for Dec 20. 2351 Frozen: cost $23 adults /
   $18 kids (Marin Buzz). Skipped by Alexandra: Makeroom Santa's Workshop (no address found), Fath Chamber Players
   (no 2026 date found), The Fly story slam. Nine other Marin Buzz items were already in the app.
+- **Week ahead post (Sun Dec 20, 5:00 PM PT) updated to v2** at Alexandra's request: the Point Reyes solstice slide (2261) replaced by the King Tide Kayak Tour (2361, Tue Dec 22); new caption line "Tue: paddle the king tide in Sausalito (ages 14+)."; first comment unchanged. Metricool 470662125 is now **473585531**; all five images checked by md5. Original `ig/week_ahead_dec20/` kept; new version in `ig/week_ahead_dec20_v2/`.

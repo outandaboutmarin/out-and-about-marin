@@ -2,7 +2,7 @@
 
 v2 of ig/week_ahead_dec20/ (original kept): Alexandra removed the Point Reyes Lighthouse solstice (2261) and added the
 King Tide Kayak Tour (2361, Tue Dec 22). Events now: 2361 (Tue), 2194 (Tue), 2226 (Thu). Same cover, end slide and
-app screenshot. Metricool post 470662125 (Sun Dec 20, 5:00 PM PT) still holds v1 until Alexandra approves the swap.
+app screenshot. Metricool post updated to v2 on 2026-12-17 (was 470662125, now **473585531**, Sun Dec 20, 5:00 PM PT); all five images checked by md5.
 
 ## Caption
 
