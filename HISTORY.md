@@ -1415,5 +1415,5 @@ publishing** — there is no staging.
   Mingle with Santa (Stinson Beach Community Center, Sun Dec 20, 4-6 PM; unconfirmed), 2360 Holiday Craft Fair at Toby's
   Feed Barn (Sat Dec 19, 10-4, Santa 2 PM; unconfirmed), 2361 King Tide Kayak Tour (Sea Trek, Tue Dec 22, 9-noon, 14+;
   confirmed on seatrek.com). 1929 Charlie Brown Christmas: red Sold out banner for Dec 20. 2351 Frozen: cost $23 adults /
-  $18 kids (Marin Buzz). Held: Makeroom Santa's Workshop (no address found), Fath Chamber Players (no 2026 date found).
-  Skipped: The Fly story slam. Nine other Marin Buzz items were already in the app.
+  $18 kids (Marin Buzz). Skipped by Alexandra: Makeroom Santa's Workshop (no address found), Fath Chamber Players
+  (no 2026 date found), The Fly story slam. Nine other Marin Buzz items were already in the app.
