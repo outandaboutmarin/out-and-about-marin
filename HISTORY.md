@@ -1387,3 +1387,17 @@ publishing** — there is no staging.
 - **The Lark's `/showtimes/` calendar lists films its Holidays page omits** (Prince of Egypt, extra Nutcracker dates, the Studio Ghibli series): read it every sweep. Its ticket host (agileticketing) is blocked, so prices come from the film pages only.
 - **Marin Mommies' next weekend post can be open at its guessable URL before the homepage links to it, and can still hold last year's items:** the Dec 18-20 page listed The Gift of Nothing, which marintheatre.org shows ran Dec 13-23, 2025. Confirm each item with the organiser and re-read once linked.
 - The holiday banner covers Dec 24, 25, 31 and Jan 1, so missing library sessions on those days get no ALERT (her Nov 19 decision).
+
+## 2026-12-17 (phone session)
+
+- **Metta Family Yoga added (ffb4eb3):** ids 2352-2357, Family Yoga with Michelle Wing / It's Yoga Kids, Sundays 11 AM-12 PM
+  at Metta Yoga San Rafael: Jan 17 (MLK Day), Feb 14, Mar 14, Apr 18, May 9, Jun 13 2027. $50/family or $120 3-pack. Source
+  `mettayogastudio.com/events/family-yoga`; Ashley (Metta) had texted that she emailed the Jan-June family classes. Partner
+  records, website = /mama. The Winter Kids Yoga Series (2222) was re-checked against its page: matches.
+- **Source #54 (Metta) rewritten** at Alexandra's request: the old text named 2168-2179 (2179 was deleted Dec 15), left out
+  2212/2213, still named the ended fall series 2167 and an "open as of 11-28" list that had been resolved. It now lists all 14
+  weekly classes (matching the card's 14 `hours` rows), 2222, 2352-2357 and 2276-2279, keeps her settled skips, adds the two
+  series pages to step 2, a rule to confirm Ashley's texts/emails on Metta's page, and a renewal reminder (card ends Feb 28).
+  CLAUDE.md "Where to pick up" items 3 and 6 corrected to match.
+- Ashley also asked Alexandra for a short video for Metta's Instagram (how she took classes at Metta and started the site).
+  A ~20-second script was drafted in chat; Alexandra will record it herself.
