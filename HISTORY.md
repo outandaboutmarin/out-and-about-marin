@@ -1407,3 +1407,6 @@ publishing** — there is no staging.
   Noon Year's Eve (Dec 31, 11-12) confirmed still on; 2121's note now advises arriving 11-11:30 AM. Item 58 zzg fully
   answered: its other question, 1864 (Happy Talk Holiday Pop-Up, Tue Dec 8), lapsed when the event passed and the
   nightly cleanup removed it on Dec 9.
+- **Kitsch + Sync open items reorganized (Alexandra):** open: card renewal by Jan 21, 2027; prices for 2110/2111 (Dec 21);
+  January event list. Closed: brand colour (#FFD200 already on the card) and the sweep-source question (#52 since Nov 10).
+  open_items.md and the dashboard are updated from phone_inbox.md at the desktop.
