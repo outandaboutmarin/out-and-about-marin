@@ -1404,5 +1404,6 @@ publishing** — there is no staging.
 - **Kitsch + Sync times confirmed by email (Alexandra's screenshot):** 2108 Holiday Family Karaoke Fri Dec 18 now 5-7 PM (was
   placeholder 5-8), 2117 Grinch Pajama Movie Night Wed Dec 23 5-6:30 PM (was 5-8), 2119 Shake Off the Sugar Sun Dec 27
   5-7 PM (was TBA); placeholder warnings removed from their notes. 2109 Solstice Jingle + Mingle (Dec 20, 5-7) and 2121
-  Noon Year's Eve (Dec 31, 11-12) confirmed still on; 2121's note now advises arriving 11-11:30 AM. Item 58 zzg answered
-  except 1864 (Happy Talk pop-up).
+  Noon Year's Eve (Dec 31, 11-12) confirmed still on; 2121's note now advises arriving 11-11:30 AM. Item 58 zzg fully
+  answered: its other question, 1864 (Happy Talk Holiday Pop-Up, Tue Dec 8), lapsed when the event passed and the
+  nightly cleanup removed it on Dec 9.
