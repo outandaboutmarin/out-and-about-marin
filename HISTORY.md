@@ -1419,5 +1419,33 @@ publishing** — there is no staging.
   (no 2026 date found), The Fly story slam. Nine other Marin Buzz items were already in the app.
 - **Week ahead post (Sun Dec 20, 5:00 PM PT) updated to v2** at Alexandra's request: the Point Reyes solstice slide (2261) replaced by the King Tide Kayak Tour (2361, Tue Dec 22); new caption line "Tue: paddle the king tide in Sausalito (ages 14+)."; first comment unchanged. Metricool 470662125 is now **473585531**; all five images checked by md5. Original `ig/week_ahead_dec20/` kept; new version in `ig/week_ahead_dec20_v2/`.
 - **Kitsch + Sync Parent Cheat Sheet (Instagram, Dec 18 - Jan 4) applied** (Alexandra approved): all 12 times matched. Holiday events marked as free (cost "Free", "Food and play passes for sale." moved to notes, because only an exact "Free" counts for the Free filter): 2108-2110, 2112-2115, 2118-2121. Grinch movie night 2117 now "$19 non-member · $6 member", sign up, title "The Grinch (2018)". Cookie decorating 2111: sign up and pay on the Sugar and Spice Novato site (price still unknown). Trivia 2113 and White Elephant 2118 need sign-up; White Elephant gift is $15. Parents' Happy Hour Thu Dec 24 (2116) retired: the sheet lists Tue/Wed only and they close at 2 PM that day. Holiday hours added to the Kitsch + Sync card (`ads.json` hours_note; remove after Jan 4).
+- **Tam Junktion Holiday Open House added (922e504):** id 2362, Grown-Ups Only!, Mon Dec 21, 6-8 PM, 256 Shoreline Hwy, Mill Valley (the flyer's address; the Luma map pin said 256 Almonte Blvd), free, RSVP on Luma.
 
+## 2026-12-18 to 2026-12-19 (phone session, continued)
 
+- **Metta Instagram Reel (Featured Partner package): mockups v1-v16 built in the phone session's scratchpad (not the repo).**
+  Plan agreed with Alexandra: a Collab Reel with @mettamamamarin, posting late January 2027; goal = new app sign-ups; call
+  to action = Metta's free first class; audience prenatal to young children; English only; casual phone-shot style. v16 is
+  ~49 seconds: four still photos with a sepia wash and an AI voice (edge-tts, Ava), captions burned in. (1) Metta's own
+  Yoga Nidra photo (K. Fox Photography, fall 2025 shoot, from mettayogastudio.com), cropped to the bump with the head out,
+  heading "PREGNANT → BABY → TODDLER. ONE STUDIO. METTA MAMA YOGA."; (2) Alexandra's own photo with her baby on a bed, a
+  small smiley over his face; (3) her son in downward dog; (4) the Template A end slide from `ig/week_ahead_dec20_v2/slide-5.png`
+  (says COMMENT "OUT"). Final script: "I'm Alexandra, a local Mom and Founder of Out AND About Marin, and I started at Metta
+  Mama when I was pregnant with my son." / "Then came baby yoga, where we both tried to touch our toes. Nobody cared if he
+  cried." / "Now we practice downward dog side by side. His lasts about four seconds before he's running laps... and nobody
+  cares!" / "Out AND About Marin is a free web app for family programming across Marin, featuring storytimes, fitness
+  classes and community events. I built it so moms and caregivers can easily sort and find all the best things to do with
+  their kiddos in one spot, including the over 10 weekly classes at Metta. So sign up at outandaboutmarin.com, and don't
+  forget that your first class at Metta is free." **Deliberately not committed:** the family photos must stay out of the
+  public repo. Open: ask Metta's permission for their photo; Alexandra records her own voiceover; whether the end slide
+  should say "First Metta class free" instead of COMMENT "OUT".
+- **Osher Marin JCC: partnership contact handed from Rachel Weiss to Kaitlyn, Director of Marketing & Communications.**
+  Kaitlyn emailed 2026-12-19 offering complimentary JymBabies sessions for Out AND About families a few times a year
+  (San Rafael and Mill Valley) in exchange for awareness, and asked for a call. Alexandra replied the same day (draft from
+  this session): yes to a call; Jan 27 (id 2266, time/place assumed 9:30-11 AM San Rafael) as the first free session,
+  asked her to confirm; proposed one free session per quarter alternating sites; OAA gives a Partner badge, an Instagram
+  post and a weekly-roundup mention; asked what the JCC can share back (newsletter, social, front-desk flyers). The paid
+  Featured Partner card is held for the call (mockups ready).
+- **Larkspur Library Preschool Storytime** (WhatsApp screenshot): already in the app as id 2275 (Thursdays 3:30 PM,
+  Jan 28-Feb 25 2027). The flyer confirms "best for children ages 3-5 and their caregivers"; end time, room and
+  registration still unknown (next sweep). The Friday 10:30 AM storytime it mentions is id 15, which matches.
