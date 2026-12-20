@@ -1449,3 +1449,11 @@ publishing** — there is no staging.
 - **Larkspur Library Preschool Storytime** (WhatsApp screenshot): already in the app as id 2275 (Thursdays 3:30 PM,
   Jan 28-Feb 25 2027). The flyer confirms "best for children ages 3-5 and their caregivers"; end time, room and
   registration still unknown (next sweep). The Friday 10:30 AM storytime it mentions is id 15, which matches.
+
+## 2026-12-20 (phone session)
+
+- **Flood Watch on Resources now shows the Emperor Tides post** (Alexandra: "add the flood slide to the top of the
+  resources page temporarily"): slides 1-4 of `ig/emperor_tides_dec19/` (cover, Manzanita, Lucky Drive, Flood Toolkit)
+  saved as `assets/flood/tide_dec19_1..4.jpg`, replacing the Nov 20 king tide images in `#floodWatch`; new alt text;
+  `data-until` 2026-12-27, so the box hides itself from Dec 28. Build bumped (2026-12-20.1). Checked headless at 390 px:
+  shows on Dec 20 with all 4 images loaded, hidden on Dec 28. The Nov images stay in `assets/flood/`.
