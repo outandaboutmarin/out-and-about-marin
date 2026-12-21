@@ -26,11 +26,11 @@
       "description": "Stories, rhymes, movement, and fingerplays for developing babies and their caregivers. Limited capacity.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "skip: 2027-01-04 | ALERT[2027-01-11]: No session listed for Monday, January 11: check with the library before you go. | ALERT[2027-01-18]: No session listed for Monday, January 18: check with the library before you go.",
+      "notes": "ALERT[2027-01-18]: No session listed for Monday, January 18: check with the library before you go.",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Saltos para Bebés",
       "description_es": "Canciones, rimas, movimiento y juegos de dedos para bebés en desarrollo y sus cuidadores. Una clase suave y divertida para estimular el desarrollo temprano.",
-      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): skipped Jan 4: not on the BelTib calendar. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-11: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-18: not on the calendar yet, recheck next sweep."
+      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): skipped Jan 4: not on the BelTib calendar. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-11: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-18: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed, and the January 4 skip lifted; Jan 18 is still not listed."
     },
     {
       "id": 2,
@@ -57,11 +57,11 @@
       "description": "Interactive songs, movement, stories, and play for toddlers and their caregivers.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "ALERT[2027-01-05]: No session listed for Tuesday, January 5: check with the library before you go. | ALERT[2027-01-12]: No session listed for Tuesday, January 12: check with the library before you go.",
+      "notes": "",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hora del Cuento para Pequeños (Martes)",
       "description_es": "Canciones interactivas, movimiento, cuentos y juego para niños pequeños y sus cuidadores. Una experiencia enriquecedora para los más pequeños.",
-      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-05: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-12: not on the calendar yet, recheck next sweep."
+      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-05: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-12: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
     },
     {
       "id": 3,
@@ -88,11 +88,11 @@
       "description": "Fun, interactive, silly storytime with songs, dance, and play for preschoolers.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "skip: 2026-11-11 skip: 2026-11-18 | skip: 2026-12-23 | ALERT[2027-01-06]: No session listed for Wednesday, January 6: check with the library before you go. | ALERT[2027-01-13]: No session listed for Wednesday, January 13: check with the library before you go.",
+      "notes": "skip: 2026-11-11 skip: 2026-11-18 | skip: 2026-12-23",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hora del Cuento Preescolar",
       "description_es": "Cuentos divertidos, interactivos y alegres con canciones, baile y juego para preescolares. ¡Perfecto para los niños de 3 a 5 años!",
-      "internal_notes": "A Sep 16 skip entry was added 2026-08-27, when the branch calendar showed no Preschool Storytime that day: the 3:30 slot was Mandarin Storytime, and the Grades 4 and 5 Book Club (id 952) also sat at 3:30, which the COLLISION scan had flagged. At that time the branch appeared to alternate Preschool fortnightly with Mandarin (Sep 9, Sep 23, Oct 7). THE LIBRARY HAS SINCE CHANGED THE SCHEDULE. Rechecked 2026-09-13 against the library calendar: Preschool Storytime now runs every Wednesday 3:30-4:00 PM from Sep 16 through Oct 28, and Mandarin moved to 4:00-4:30 PM. So Weekly is now correct, and the Sep 16 skip was removed at Alexandra's instruction (open item 58). The August note was accurate when written. The Grades 4 and 5 Book Club on Sep 16 at 3:30 (id 952) is a genuinely separate program in the same slot, so the COLLISION scan will flag this pair. It is not a duplicate. CHECKED 2026-09-26: the COLLISION scan pairs this record with id 1183 (Book Snacks!) on Wed Oct 21 at 3:30 PM. Not a duplicate. The library's own events list (beltiblibrary.org/events, page 6) shows BOTH on Oct 21: Preschool Storytime 3:30-4:00 PM in the Children's Room, and Book Snacks! (Grades 4 and 5) 3:30-4:30 PM, alongside a Pokémon Club at 3:30 in the Founders Room. Different programs for different ages; no skip needed. The scan will keep flagging the pair, as it does id 952. 2026-10-01 (sweep 2026-09-30, Alexandra approved): BelTib posts Preschool Storytime only through Nov 4; skipped Nov 11 and 18. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-23: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-06: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-13: not on the calendar yet, recheck next sweep."
+      "internal_notes": "A Sep 16 skip entry was added 2026-08-27, when the branch calendar showed no Preschool Storytime that day: the 3:30 slot was Mandarin Storytime, and the Grades 4 and 5 Book Club (id 952) also sat at 3:30, which the COLLISION scan had flagged. At that time the branch appeared to alternate Preschool fortnightly with Mandarin (Sep 9, Sep 23, Oct 7). THE LIBRARY HAS SINCE CHANGED THE SCHEDULE. Rechecked 2026-09-13 against the library calendar: Preschool Storytime now runs every Wednesday 3:30-4:00 PM from Sep 16 through Oct 28, and Mandarin moved to 4:00-4:30 PM. So Weekly is now correct, and the Sep 16 skip was removed at Alexandra's instruction (open item 58). The August note was accurate when written. The Grades 4 and 5 Book Club on Sep 16 at 3:30 (id 952) is a genuinely separate program in the same slot, so the COLLISION scan will flag this pair. It is not a duplicate. CHECKED 2026-09-26: the COLLISION scan pairs this record with id 1183 (Book Snacks!) on Wed Oct 21 at 3:30 PM. Not a duplicate. The library's own events list (beltiblibrary.org/events, page 6) shows BOTH on Oct 21: Preschool Storytime 3:30-4:00 PM in the Children's Room, and Book Snacks! (Grades 4 and 5) 3:30-4:30 PM, alongside a Pokémon Club at 3:30 in the Founders Room. Different programs for different ages; no skip needed. The scan will keep flagging the pair, as it does id 952. 2026-10-01 (sweep 2026-09-30, Alexandra approved): BelTib posts Preschool Storytime only through Nov 4; skipped Nov 11 and 18. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-23: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-06: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-13: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
     },
     {
       "id": 4,
@@ -119,11 +119,11 @@
       "description": "Interactive bilingual Spanish/English storytime for infants and toddlers. All ages welcome.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "ALERT[2027-01-07]: No session listed for Thursday, January 7: check with the library before you go. | ALERT[2027-01-14]: No session listed for Thursday, January 14: check with the library before you go.",
+      "notes": "",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Bilingual Storytime with Arlette",
       "description_es": "Cuentos bilingües en inglés y español con canciones y rimas. Una experiencia maravillosa para familias hispanohablantes y bilingües.",
-      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-07: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep."
+      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-07: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
     },
     {
       "id": 5,
@@ -150,11 +150,11 @@
       "description": "Interactive storytime with songs, movement, stories, and play for toddlers and caregivers.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go. | ALERT[2027-01-08]: No session listed for Friday, January 8: check with the library before you go. | ALERT[2027-01-15]: No session listed for Friday, January 15: check with the library before you go.",
+      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go.",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hora del Cuento para Pequeños (Viernes)",
       "description_es": "Canciones interactivas, movimiento, cuentos y juego para niños pequeños y sus cuidadores los viernes por la mañana.",
-      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4). | 2026-12-15: removed the Dec 18 ALERT; the BelTib calendar now lists Friday Toddler Storytime Fri Dec 18, 10:15-10:45, Children's Room. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-08: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-15: not on the calendar yet, recheck next sweep."
+      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4). | 2026-12-15: removed the Dec 18 ALERT; the BelTib calendar now lists Friday Toddler Storytime Fri Dec 18, 10:15-10:45, Children's Room. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-08: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-15: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
     },
     {
       "id": 6,
@@ -2302,11 +2302,11 @@
       "description": "Fun and interactive Saturday morning of music, movement, and stories for young children and their families. A great way to enjoy the weekend with singing, dancing, and storytime.",
       "registration": "Not required",
       "website": "https://www.beltiblibrary.org/event/?id=15904661",
-      "notes": "Ages 0-5. | skip: 2026-12-26 | skip: 2027-01-02 | ALERT[2027-01-09]: No session listed for Saturday, January 9: check with the library before you go. | ALERT[2027-01-16]: No session listed for Saturday, January 16: check with the library before you go.",
+      "notes": "Ages 0-5. | skip: 2026-12-26",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "CuentoMELODÍAS Familiar — Biblioteca de Belvedere-Tiburon",
       "description_es": "Una mañana sabatina divertida e interactiva de música, movimiento e historias para niños pequeños y sus familias. Una gran manera de disfrutar el fin de semana con canciones, baile y cuentos.",
-      "internal_notes": "Weekly Saturday (switched from Sunday effective August 1, 2026, per Alexandra). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-26, 2027-01-02: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-09: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-16: not on the calendar yet, recheck next sweep."
+      "internal_notes": "Weekly Saturday (switched from Sunday effective August 1, 2026, per Alexandra). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-26, 2027-01-02: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-09: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-16: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed, and the January 2 skip lifted."
     },
     {
       "id": 188,
@@ -4589,7 +4589,7 @@
       "id": 951,
       "featured": false,
       "status": "Active",
-      "notes": "ALERT[2027-01-14]: No session listed for Thursday, January 14: check with the library before you go.",
+      "notes": "",
       "registration": "Not required",
       "website": "https://beltiblibrary.org/events",
       "indoor_outdoor": "Indoor",
@@ -4610,7 +4610,7 @@
       "description": "A weekly drop-in chess club at the library. All levels welcome.",
       "description_es": "Un club de ajedrez semanal sin inscripción en la biblioteca. Todos los niveles son bienvenidos.",
       "location_group": "Tiburon/Belvedere",
-      "internal_notes": "Added from the 2026-08-27 sweep, source #26. Runs every Thursday. The library did not publish an age range and also runs a separate teen programme at the same hour — flagged on the review row and approved. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep."
+      "internal_notes": "Added from the 2026-08-27 sweep, source #26. Runs every Thursday. The library did not publish an age range and also runs a separate teen programme at the same hour — flagged on the review row and approved. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
     },
     {
       "id": 953,
