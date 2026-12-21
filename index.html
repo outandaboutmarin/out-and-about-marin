@@ -2336,7 +2336,7 @@ function mapDbUser(dbUser) {
       </div>
     </div>
     <h1 class="login-title">Out <span class="and">AND</span> About Marin</h1>
-    <p class="login-tagline">Discover · Explore · Connect</p>
+    <p class="login-tagline" data-es="Descubre · Explora · Conecta">Discover · Explore · Connect</p>
 
     <!-- Returning user login -->
     <div id="loginForm">
@@ -2346,14 +2346,14 @@ function mapDbUser(dbUser) {
         <p class="field-help" data-es="Cualquier número de 10 dígitos que recuerdes. <b>Te recomendamos tu número de teléfono</b>, así puedes restablecer tu PIN si lo olvidas.">Any 10 digits you'll remember. <b>We recommend your phone number</b>, so you can reset your PIN if you forget it.</p>
       </div>
       <div class="field-group">
-        <label class="field-label" for="loginPin">4-Digit PIN</label>
+        <label class="field-label" for="loginPin" data-es="PIN de 4 dígitos">4-Digit PIN</label>
         <input class="field-input" type="password" id="loginPin" placeholder="••••" style="color:#0D1B3E;font-size:2rem;letter-spacing:0.5em;-webkit-text-security:disc" maxlength="4" inputmode="numeric" autocomplete="current-password">
       </div>
       <div class="login-error" id="loginError" data-es="No reconocemos el número o el PIN. Inténtalo de nuevo.">Number or PIN not recognized. Please try again.</div>
-      <button class="btn-primary" onclick="handleLogin()">Sign In</button>
-      <button type="button" class="link-btn" onclick="openResetModal()">Forgot / Change PIN?</button>
-      <div class="or-divider"><div class="or-line"></div><div class="or-text">New here</div><div class="or-line"></div></div>
-      <button class="btn-secondary" onclick="showSignupStep1()">Create Account</button>
+      <button class="btn-primary" onclick="handleLogin()" data-es="Iniciar sesión">Sign In</button>
+      <button type="button" class="link-btn" onclick="openResetModal()" data-es="¿Olvidaste o quieres cambiar tu PIN?">Forgot / Change PIN?</button>
+      <div class="or-divider"><div class="or-line"></div><div class="or-text" data-es="¿Eres nuevo?">New here</div><div class="or-line"></div></div>
+      <button class="btn-secondary" onclick="showSignupStep1()" data-es="Crear cuenta">Create Account</button>
       <p class="privacy-note" data-es="Tu número solo se usa para iniciar sesión.<br>Nunca se compartirá ni se venderá.">Your number is used only to sign you in.<br>It will never be shared or sold.</p>
     </div>
 
@@ -2364,10 +2364,10 @@ function mapDbUser(dbUser) {
           <div class="step-dot active" style="width:6px;height:6px;border-radius:50%;background:var(--navy)"></div>
           <div class="step-dot" style="width:6px;height:6px;border-radius:50%;background:#E2E0D8"></div>
         </div>
-        <div style="font-size:0.7rem;color:var(--text-muted);font-weight:300">Step 1 of 2 — your details</div>
+        <div style="font-size:0.7rem;color:var(--text-muted);font-weight:300" data-es="Paso 1 de 2: tus datos">Step 1 of 2 — your details</div>
       </div>
       <div class="field-group">
-        <label class="field-label" for="signupName">First Name</label>
+        <label class="field-label" for="signupName" data-es="Nombre">First Name</label>
         <input class="field-input" type="text" id="signupName" placeholder="Sarah" autocomplete="given-name">
       </div>
       <div class="field-group">
@@ -2376,16 +2376,16 @@ function mapDbUser(dbUser) {
         <p class="field-help" data-es="Cualquier número de 10 dígitos que recuerdes. <b>Te recomendamos tu número de teléfono</b>, así puedes restablecer tu PIN si lo olvidas. Si no usas tu teléfono, elige un número que no sea el teléfono de otra persona, por ejemplo uno que empiece con 555.">Any 10 digits you'll remember. <b>We recommend your phone number</b>, so you can reset your PIN if you forget it. Not using your phone? Pick a number that isn't someone else's phone, like one starting with 555.</p>
       </div>
       <div class="field-group">
-        <label class="field-label" for="signupPin">Create a 4-Digit PIN</label>
+        <label class="field-label" for="signupPin" data-es="Crea un PIN de 4 dígitos">Create a 4-Digit PIN</label>
         <input class="field-input" type="password" id="signupPin" placeholder="••••" style="color:#0D1B3E;font-size:1.2rem;letter-spacing:0.3em" maxlength="4" inputmode="numeric" autocomplete="new-password">
       </div>
       <div class="field-group">
-        <label class="field-label" for="signupZip">ZIP Code</label>
+        <label class="field-label" for="signupZip" data-es="Código postal">ZIP Code</label>
         <input class="field-input" type="text" id="signupZip" placeholder="94901" maxlength="5" inputmode="numeric">
       </div>
       <div class="login-error" id="signupError1"></div>
-      <button class="btn-primary" onclick="goToSignupStep2()">Continue →</button>
-      <button class="btn-secondary" style="margin-top:0.625rem" onclick="showLoginForm()">‹ Back to sign in</button>
+      <button class="btn-primary" onclick="goToSignupStep2()" data-es="Continuar →">Continue →</button>
+      <button class="btn-secondary" style="margin-top:0.625rem" onclick="showLoginForm()" data-es="‹ Volver a iniciar sesión">‹ Back to sign in</button>
       <p class="privacy-note" data-es="Tu número solo se usa para iniciar sesión.<br>Nunca se compartirá ni se venderá.">Your number is used only to sign you in.<br>It will never be shared or sold.</p>
     </div>
   </div>
@@ -2396,40 +2396,40 @@ function mapDbUser(dbUser) {
 ═══════════════════════════════════════════════════ -->
 <div id="signupScreen2">
   <div class="signup-header">
-    <button class="back-btn" onclick="showLogin()">‹ Back to sign in</button>
-    <div class="signup-title-white">About your family</div>
-    <div class="signup-sub-white">Step 2 of 2 — helps us personalize your feed</div>
+    <button class="back-btn" onclick="showLogin()" data-es="‹ Volver a iniciar sesión">‹ Back to sign in</button>
+    <div class="signup-title-white" data-es="Sobre tu familia">About your family</div>
+    <div class="signup-sub-white" data-es="Paso 2 de 2: nos ayuda a personalizar tus eventos">Step 2 of 2 — helps us personalize your feed</div>
   </div>
   <div style="background:#0D1B3E;padding:0 1.25rem 0.75rem">
     <div class="step-dots"><div class="step-dot"></div><div class="step-dot active"></div></div>
   </div>
   <div class="signup-body">
     <div class="field-group">
-      <label class="field-label">How old are your kids? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(optional — select all that apply)</span></label>
+      <label class="field-label" data-es='¿Qué edad tienen tus hijos? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(opcional: elige todas las que apliquen)</span>'>How old are your kids? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(optional — select all that apply)</span></label>
       <div class="age-chips">
-        <div class="age-chip" onclick="toggleAge(this)" data-age="0-12 months">Under 1</div>
-        <div class="age-chip" onclick="toggleAge(this)" data-age="1-3 yrs">1–3 yrs</div>
-        <div class="age-chip" onclick="toggleAge(this)" data-age="3-5 yrs">3–5 yrs</div>
-        <div class="age-chip" onclick="toggleAge(this)" data-age="5-8 yrs">5–8 yrs</div>
-        <div class="age-chip" onclick="toggleAge(this)" data-age="8-12 yrs">8–12 yrs</div>
-        <div class="age-chip" onclick="toggleAge(this)" data-age="No kids yet">No kids yet</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="0-12 months" data-es="Menos de 1">Under 1</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="1-3 yrs" data-es="1–3 años">1–3 yrs</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="3-5 yrs" data-es="3–5 años">3–5 yrs</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="5-8 yrs" data-es="5–8 años">5–8 yrs</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="8-12 yrs" data-es="8–12 años">8–12 yrs</div>
+        <div class="age-chip" onclick="toggleAge(this)" data-age="No kids yet" data-es="Aún sin hijos">No kids yet</div>
       </div>
     </div>
     <div class="field-divider"></div>
     <div class="field-group">
-      <label class="field-label">How did you hear about us? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(optional)</span></label>
+      <label class="field-label" data-es='¿Cómo nos conociste? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(opcional)</span>'>How did you hear about us? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#555555">(optional)</span></label>
       <select class="referral-select" id="referralSource">
-        <option value="">Select one…</option>
-        <option value="friend">A friend or family member</option>
-        <option value="social">Social media</option>
-        <option value="google">Google search</option>
+        <option value="" data-es="Elige una…">Select one…</option>
+        <option value="friend" data-es="Un amigo o familiar">A friend or family member</option>
+        <option value="social" data-es="Redes sociales">Social media</option>
+        <option value="google" data-es="Búsqueda en Google">Google search</option>
         <option value="nextdoor">Nextdoor</option>
-        <option value="library">At the library</option>
-        <option value="other">Other</option>
+        <option value="library" data-es="En la biblioteca">At the library</option>
+        <option value="other" data-es="Otro">Other</option>
       </select>
     </div>
-    <button class="btn-primary" style="margin-top:1.5rem" onclick="completeSignup()">Let's go →</button>
-    <p class="privacy-note" style="margin-top:1rem">You can update these preferences anytime in your profile settings.</p>
+    <button class="btn-primary" style="margin-top:1.5rem" onclick="completeSignup()" data-es="¡Vamos! →">Let's go →</button>
+    <p class="privacy-note" style="margin-top:1rem" data-es="Puedes cambiar estas preferencias cuando quieras en tu perfil.">You can update these preferences anytime in your profile settings.</p>
   </div>
 </div>
 
@@ -3211,7 +3211,7 @@ document.addEventListener('DOMContentLoaded', () => {
     loadEvents(); applyLanguage(); handleDeepLink();
   } else if (currentLang === 'es') {
     // Signed out: translate the sign-in screen and PIN reset sheet only
-    document.querySelectorAll('#loginScreen [data-es], #resetModal [data-es]').forEach(function(el){
+    document.querySelectorAll('#loginScreen [data-es], #signupScreen2 [data-es], #resetModal [data-es]').forEach(function(el){
       if (el.getAttribute('data-en-html') === null) el.setAttribute('data-en-html', el.innerHTML);
       el.innerHTML = el.getAttribute('data-es');
     });
@@ -3260,10 +3260,10 @@ function goToSignupStep2() {
   const zip = document.getElementById('signupZip').value.trim();
   const err = document.getElementById('signupError1');
 
-  if (!name) { err.style.display = 'block'; err.textContent = 'Please enter your first name.'; return; }
+  if (!name) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu nombre.' : 'Please enter your first name.'; return; }
   if (!phone) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu número de 10 dígitos.' : 'Please enter your 10-digit number.'; return; }
-  if (!pin || pin.length !== 4) { err.style.display = 'block'; err.textContent = 'Please create a 4-digit PIN.'; return; }
-  if (!zip || zip.length !== 5) { err.style.display = 'block'; err.textContent = 'Please enter your 5-digit ZIP code.'; return; }
+  if (!pin || pin.length !== 4) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Crea un PIN de 4 dígitos.' : 'Please create a 4-digit PIN.'; return; }
+  if (!zip || zip.length !== 5) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu código postal de 5 dígitos.' : 'Please enter your 5-digit ZIP code.'; return; }
   err.style.display = 'none';
 
   sessionStorage.setItem('oaam_signup_name', name);
@@ -3295,7 +3295,7 @@ async function completeSignup() {
 
   if (!phone || !pin) { alert(currentLang==='es' ? 'Vuelve e ingresa tu número y PIN.' : 'Please go back and enter your number and PIN.'); showLogin(); return; }
 
-  if (btn) { btn.textContent = 'Setting up…'; btn.disabled = true; }
+  if (btn) { btn.textContent = currentLang==='es' ? 'Preparando…' : 'Setting up…'; btn.disabled = true; }
 
   currentUser = {
     name, phone, pin, zip,
@@ -3310,7 +3310,7 @@ async function completeSignup() {
   const dbResult = await dbCreateUser(currentUser);
   if (dbResult && dbResult.exists) {
     currentUser = null;
-    if (btn) { btn.textContent = "Let's go →"; btn.disabled = false; }
+    if (btn) { btn.textContent = (currentLang==='es' ? '¡Vamos! →' : "Let's go →"); btn.disabled = false; }
     alert(currentLang==='es' ? 'Ese número ya está en uso. Si es tu teléfono, inicia sesión o toca «¿Olvidaste o quieres cambiar tu PIN?» para recibir un código por mensaje de texto. Si no, elige otro número de 10 dígitos.' : 'That number is already taken. If it\'s your phone, sign in, or tap Forgot / Change PIN to get a code by text. Otherwise, choose a different 10-digit number.');
     showLogin();
     return;
@@ -3333,7 +3333,7 @@ async function completeSignup() {
     });
   }
   localStorage.setItem('oaam_user', JSON.stringify(currentUser));
-  if (btn) { btn.textContent = "Let's go →"; btn.disabled = false; }
+  if (btn) { btn.textContent = (currentLang==='es' ? '¡Vamos! →' : "Let's go →"); btn.disabled = false; }
   checkDisclaimer();
   document.getElementById('signupScreen2').style.display = 'none';
   showScreen('app');
@@ -3355,7 +3355,7 @@ async function handleLogin() {
   if (!phone || !pin) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu número y tu PIN.' : 'Please enter your number and PIN.'; return; }
 
   // Show loading state
-  if (btn) { btn.textContent = 'Signing in…'; btn.disabled = true; }
+  if (btn) { btn.textContent = currentLang==='es' ? 'Iniciando sesión…' : 'Signing in…'; btn.disabled = true; }
   err.style.display = 'none';
 
   // 1. Try Supabase first
@@ -3365,7 +3365,7 @@ async function handleLogin() {
     currentUser.pin = await hashPin(pin);   // proof of ownership for save-profile
     localStorage.setItem('oaam_user', JSON.stringify(currentUser));
     logActivity('login');
-    if (btn) { btn.textContent = 'Sign In'; btn.disabled = false; }
+    if (btn) { btn.textContent = (currentLang==='es' ? 'Iniciar sesión' : 'Sign In'); btn.disabled = false; }
     showScreen('app');
     loadDefaultFilters();
     loadEvents();
@@ -3388,7 +3388,7 @@ async function handleLogin() {
       });
       currentUser.pin = pinHash;
       logActivity('login');
-      if (btn) { btn.textContent = 'Sign In'; btn.disabled = false; }
+      if (btn) { btn.textContent = (currentLang==='es' ? 'Iniciar sesión' : 'Sign In'); btn.disabled = false; }
       showScreen('app');
       loadDefaultFilters();
       loadEvents();
@@ -3396,7 +3396,7 @@ async function handleLogin() {
     }
   }
 
-  if (btn) { btn.textContent = 'Sign In'; btn.disabled = false; }
+  if (btn) { btn.textContent = (currentLang==='es' ? 'Iniciar sesión' : 'Sign In'); btn.disabled = false; }
   err.style.display = 'block';
   err.textContent = 'Phone number or PIN not recognized. Try again or create an account.';
 }
@@ -6626,7 +6626,7 @@ checkForNewBuild(true);
 <div class="modal-overlay" id="resetModal" onclick="closeResetModal(event)">
   <div class="modal-sheet">
     <div class="modal-handle"></div>
-    <div class="modal-title">Forgot / Change PIN</div>
+    <div class="modal-title" data-es="¿Olvidaste o quieres cambiar tu PIN?">Forgot / Change PIN</div>
 
     <!-- Step 1: phone -->
     <div id="resetStep1">
@@ -6636,34 +6636,34 @@ checkForNewBuild(true);
         <input class="field-input" type="tel" id="resetPhone" placeholder="415-555-0000" oninput="formatPhone(this)" maxlength="12" inputmode="numeric" autocomplete="tel">
       </div>
       <div class="reset-error" id="resetError1"></div>
-      <button class="modal-save" id="resetSendBtn" onclick="resetRequestCode()">Send code</button>
-      <button class="modal-cancel" onclick="closeResetModal()">Cancel</button>
+      <button class="modal-save" id="resetSendBtn" onclick="resetRequestCode()" data-es="Enviar código">Send code</button>
+      <button class="modal-cancel" onclick="closeResetModal()" data-es="Cancelar">Cancel</button>
     </div>
 
     <!-- Step 2: code + new PIN -->
     <div id="resetStep2" style="display:none">
-      <p class="reset-help">We texted a 6-digit code to <strong id="resetPhoneEcho"></strong>. Enter it below and choose a new 4-digit PIN.</p>
+      <p class="reset-help" data-es='Te enviamos un código de 6 dígitos por mensaje de texto a <strong id="resetPhoneEcho"></strong>. Ingrésalo abajo y elige un PIN nuevo de 4 dígitos.'>We texted a 6-digit code to <strong id="resetPhoneEcho"></strong>. Enter it below and choose a new 4-digit PIN.</p>
       <div class="field-group">
-        <label class="field-label" for="resetCode">6-Digit Code</label>
+        <label class="field-label" for="resetCode" data-es="Código de 6 dígitos">6-Digit Code</label>
         <input class="field-input" type="text" id="resetCode" placeholder="123456" maxlength="6" inputmode="numeric" autocomplete="one-time-code">
       </div>
       <div class="field-group" style="margin-top:0.75rem">
-        <label class="field-label" for="resetNewPin">New 4-Digit PIN</label>
+        <label class="field-label" for="resetNewPin" data-es="PIN nuevo de 4 dígitos">New 4-Digit PIN</label>
         <input class="field-input" type="password" id="resetNewPin" placeholder="••••" maxlength="4" inputmode="numeric">
       </div>
       <div class="field-group" style="margin-top:0.75rem">
-        <label class="field-label" for="resetConfirmPin">Confirm New PIN</label>
+        <label class="field-label" for="resetConfirmPin" data-es="Confirma el PIN nuevo">Confirm New PIN</label>
         <input class="field-input" type="password" id="resetConfirmPin" placeholder="••••" maxlength="4" inputmode="numeric">
       </div>
       <div class="reset-error" id="resetError2"></div>
-      <button class="modal-save" id="resetConfirmBtn" onclick="resetConfirm()">Reset PIN</button>
-      <button class="modal-cancel" onclick="resetBackToStep1()">Back</button>
+      <button class="modal-save" id="resetConfirmBtn" onclick="resetConfirm()" data-es="Restablecer PIN">Reset PIN</button>
+      <button class="modal-cancel" onclick="resetBackToStep1()" data-es="Atrás">Back</button>
     </div>
 
     <!-- Step 3: success -->
     <div id="resetStep3" style="display:none">
-      <p class="reset-help" style="text-align:center">✓ Your PIN has been reset. You can now sign in with your new PIN.</p>
-      <button class="modal-save" onclick="closeResetModal()">Done</button>
+      <p class="reset-help" style="text-align:center" data-es="✓ Tu PIN se restableció. Ya puedes iniciar sesión con tu PIN nuevo.">✓ Your PIN has been reset. You can now sign in with your new PIN.</p>
+      <button class="modal-save" onclick="closeResetModal()" data-es="Listo">Done</button>
     </div>
   </div>
 </div>
