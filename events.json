@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "events": [
     {
       "id": 1,
@@ -1477,10 +1477,11 @@
       "description": "Weekly certified farmers market with fresh local produce, artisan foods, and specialty vendors. Rain or shine. Accepts CalFresh EBT/SNAP and WIC.",
       "registration": "Not required",
       "website": "https://www.agriculturalinstitute.org",
-      "notes": "Year-round, rain or shine.",
+      "notes": "ALERT[2026-12-24]: No market today. This week's market is on Wednesday, Dec 23 instead, for the holiday. | Year-round, rain or shine.",
       "location_group": "San Rafael",
       "event_name_es": "Marin Farmers Market — Thursday",
-      "description_es": "Mercado de agricultores certificado semanal con productos locales frescos, alimentos artesanales y vendedores especializados. Llueva o brille. Se aceptan EBT/SNAP y WIC."
+      "description_es": "Mercado de agricultores certificado semanal con productos locales frescos, alimentos artesanales y vendedores especializados. Llueva o brille. Se aceptan EBT/SNAP y WIC.",
+      "internal_notes": "2026-12-21: Dec 24 market moved to Wed Dec 23 per agriculturalinstitute.org banner ('Thursday Marin Farmers Market will take place on Wednesday, December 23, for the holiday week. No market on Thursday, December 24.'); seen first in a Marin Magazine Instagram post. One-off for Dec 23 added alongside."
     },
     {
       "id": 66,
@@ -16473,6 +16474,37 @@
       "notes": "RSVP on Luma.",
       "location_group": "Mill Valley",
       "internal_notes": "Added 2026-12-18 at Alexandra's request from the venue's flyer (Instagram screenshot). Luma page (luma.com/k1ro1sxp, host Sam Hicks) confirms Mon Dec 21, 6-8 PM PT, free. Luma's map pin says 256 Almonte Blvd; flyer says 256 Shoreline Hwy, used at Alexandra's call. Grown-Ups Only! per Alexandra (nibbles and a toast; no kids mentioned)."
+    },
+    {
+      "id": 2363,
+      "organization": "Agricultural Institute of Marin",
+      "venue": "Veterans Memorial Auditorium Parking Lot",
+      "event_name": "Marin Farmers Market (Thursday market, moved to Wednesday)",
+      "type": "Farmers Market",
+      "day": "Wednesday",
+      "time": "8:00 AM – 1:00 PM",
+      "time_of_day": "Morning",
+      "town": "San Rafael",
+      "address": "10 Avenue of the Flags, San Rafael, CA 94903",
+      "ages": "All ages",
+      "cost": "Free to attend",
+      "indoor_outdoor": "Outdoor",
+      "active_sedentary": "Active",
+      "cadence": "One-off",
+      "season_start": "",
+      "season_end": "",
+      "event_date": "2026-12-23",
+      "expires": "2026-12-23",
+      "status": "Active",
+      "featured": false,
+      "description": "This week the Thursday Marin Farmers Market is on Wednesday, Dec 23 instead, for the holiday. Fresh local produce, artisan foods and specialty vendors by the Civic Center lagoon, just in time for Christmas Eve cooking. Accepts CalFresh EBT/SNAP and WIC.",
+      "registration": "Not required",
+      "website": "https://www.agriculturalinstitute.org",
+      "notes": "Holiday week only: no market on Thursday, Dec 24.",
+      "location_group": "San Rafael",
+      "event_name_es": "Mercado de Agricultores de Marin (el del jueves, se cambia al miércoles)",
+      "description_es": "El Mercado de Agricultores de Marin del jueves se adelanta al miércoles 23 por la semana festiva. Productos locales frescos, alimentos artesanales y vendedores especializados junto a la laguna del Civic Center, justo a tiempo para cocinar en Nochebuena. Se aceptan EBT/SNAP y WIC.",
+      "internal_notes": "Added 2026-12-21 from agriculturalinstitute.org banner (organiser) after a Marin Magazine Instagram post; Dec 23 is a Wednesday. Weekly id 65 carries ALERT[2026-12-24]."
     }
   ]
 }
