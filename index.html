@@ -975,7 +975,8 @@ function mapDbUser(dbUser) {
     transition: background 0.15s;
   }
   .btn-secondary:hover { background: #F0EEF8; }
-  .privacy-note {
+  .field-help { font-size: 0.78rem; color: #555555; font-weight: 400; line-height: 1.35; margin: 0.4rem 0 0; }
+.privacy-note {
     font-size: 0.625rem;
     color: var(--text-muted);
     text-align: center;
@@ -2340,19 +2341,20 @@ function mapDbUser(dbUser) {
     <!-- Returning user login -->
     <div id="loginForm">
       <div class="field-group">
-        <label class="field-label" for="loginPhone">Phone Number</label>
+        <label class="field-label" for="loginPhone" data-es="Tu número de 10 dígitos">Your 10-Digit Number</label>
         <input class="field-input" type="tel" id="loginPhone" placeholder="415-555-0000" autocomplete="tel" oninput="formatPhone(this)" maxlength="12">
+        <p class="field-help" data-es="Cualquier número de 10 dígitos que recuerdes. <b>Te recomendamos tu número de teléfono</b>, así puedes restablecer tu PIN si lo olvidas.">Any 10 digits you'll remember. <b>We recommend your phone number</b>, so you can reset your PIN if you forget it.</p>
       </div>
       <div class="field-group">
         <label class="field-label" for="loginPin">4-Digit PIN</label>
         <input class="field-input" type="password" id="loginPin" placeholder="••••" style="color:#0D1B3E;font-size:2rem;letter-spacing:0.5em;-webkit-text-security:disc" maxlength="4" inputmode="numeric" autocomplete="current-password">
       </div>
-      <div class="login-error" id="loginError">Phone number or PIN not recognized. Please try again.</div>
+      <div class="login-error" id="loginError" data-es="No reconocemos el número o el PIN. Inténtalo de nuevo.">Number or PIN not recognized. Please try again.</div>
       <button class="btn-primary" onclick="handleLogin()">Sign In</button>
       <button type="button" class="link-btn" onclick="openResetModal()">Forgot / Change PIN?</button>
       <div class="or-divider"><div class="or-line"></div><div class="or-text">New here</div><div class="or-line"></div></div>
       <button class="btn-secondary" onclick="showSignupStep1()">Create Account</button>
-      <p class="privacy-note">Your phone number is used only to identify your account.<br>It will never be shared or sold.</p>
+      <p class="privacy-note" data-es="Tu número solo se usa para iniciar sesión.<br>Nunca se compartirá ni se venderá.">Your number is used only to sign you in.<br>It will never be shared or sold.</p>
     </div>
 
     <!-- New user signup Step 1 (hidden by default) -->
@@ -2369,8 +2371,9 @@ function mapDbUser(dbUser) {
         <input class="field-input" type="text" id="signupName" placeholder="Sarah" autocomplete="given-name">
       </div>
       <div class="field-group">
-        <label class="field-label" for="signupPhone">Phone Number</label>
+        <label class="field-label" for="signupPhone" data-es="Elige un número de 10 dígitos">Choose a 10-Digit Number</label>
         <input class="field-input" type="tel" id="signupPhone" placeholder="415-555-0000" autocomplete="tel" oninput="formatPhone(this)" maxlength="12">
+        <p class="field-help" data-es="Cualquier número de 10 dígitos que recuerdes. <b>Te recomendamos tu número de teléfono</b>, así puedes restablecer tu PIN si lo olvidas. Si no usas tu teléfono, elige un número que no sea el teléfono de otra persona, por ejemplo uno que empiece con 555.">Any 10 digits you'll remember. <b>We recommend your phone number</b>, so you can reset your PIN if you forget it. Not using your phone? Pick a number that isn't someone else's phone, like one starting with 555.</p>
       </div>
       <div class="field-group">
         <label class="field-label" for="signupPin">Create a 4-Digit PIN</label>
@@ -2383,7 +2386,7 @@ function mapDbUser(dbUser) {
       <div class="login-error" id="signupError1"></div>
       <button class="btn-primary" onclick="goToSignupStep2()">Continue →</button>
       <button class="btn-secondary" style="margin-top:0.625rem" onclick="showLoginForm()">‹ Back to sign in</button>
-      <p class="privacy-note">Your phone number is used only to identify your account.<br>It will never be shared or sold.</p>
+      <p class="privacy-note" data-es="Tu número solo se usa para iniciar sesión.<br>Nunca se compartirá ni se venderá.">Your number is used only to sign you in.<br>It will never be shared or sold.</p>
     </div>
   </div>
 </div>
@@ -3206,6 +3209,12 @@ document.addEventListener('DOMContentLoaded', () => {
     loadDefaultFilters();
     showScreen('app');
     loadEvents(); applyLanguage(); handleDeepLink();
+  } else if (currentLang === 'es') {
+    // Signed out: translate the sign-in screen and PIN reset sheet only
+    document.querySelectorAll('#loginScreen [data-es], #resetModal [data-es]').forEach(function(el){
+      if (el.getAttribute('data-en-html') === null) el.setAttribute('data-en-html', el.innerHTML);
+      el.innerHTML = el.getAttribute('data-es');
+    });
   }
 });
 
@@ -3252,7 +3261,7 @@ function goToSignupStep2() {
   const err = document.getElementById('signupError1');
 
   if (!name) { err.style.display = 'block'; err.textContent = 'Please enter your first name.'; return; }
-  if (!phone) { err.style.display = 'block'; err.textContent = 'Please enter your phone number.'; return; }
+  if (!phone) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu número de 10 dígitos.' : 'Please enter your 10-digit number.'; return; }
   if (!pin || pin.length !== 4) { err.style.display = 'block'; err.textContent = 'Please create a 4-digit PIN.'; return; }
   if (!zip || zip.length !== 5) { err.style.display = 'block'; err.textContent = 'Please enter your 5-digit ZIP code.'; return; }
   err.style.display = 'none';
@@ -3284,7 +3293,7 @@ async function completeSignup() {
   const referral = document.getElementById('referralSource').value;
   const btn = document.querySelector('#signupScreen2 .btn-primary');
 
-  if (!phone || !pin) { alert(currentLang==='es' ? 'Vuelve e ingresa tu número y PIN.' : 'Please go back and enter your phone number and PIN.'); showLogin(); return; }
+  if (!phone || !pin) { alert(currentLang==='es' ? 'Vuelve e ingresa tu número y PIN.' : 'Please go back and enter your number and PIN.'); showLogin(); return; }
 
   if (btn) { btn.textContent = 'Setting up…'; btn.disabled = true; }
 
@@ -3302,7 +3311,7 @@ async function completeSignup() {
   if (dbResult && dbResult.exists) {
     currentUser = null;
     if (btn) { btn.textContent = "Let's go →"; btn.disabled = false; }
-    alert(currentLang==='es' ? 'Este número ya está registrado. Inicia sesión.' : 'This phone number is already registered. Please sign in instead.');
+    alert(currentLang==='es' ? 'Ese número ya está en uso. Si es tu teléfono, inicia sesión o toca «¿Olvidaste o quieres cambiar tu PIN?» para recibir un código por mensaje de texto. Si no, elige otro número de 10 dígitos.' : 'That number is already taken. If it\'s your phone, sign in, or tap Forgot / Change PIN to get a code by text. Otherwise, choose a different 10-digit number.');
     showLogin();
     return;
   }
@@ -3343,7 +3352,7 @@ async function handleLogin() {
   const err = document.getElementById('loginError');
   const btn = document.querySelector('#loginScreen .btn-primary');
 
-  if (!phone || !pin) { err.style.display = 'block'; err.textContent = 'Please enter your phone number and PIN.'; return; }
+  if (!phone || !pin) { err.style.display = 'block'; err.textContent = currentLang==='es' ? 'Ingresa tu número y tu PIN.' : 'Please enter your number and PIN.'; return; }
 
   // Show loading state
   if (btn) { btn.textContent = 'Signing in…'; btn.disabled = true; }
@@ -5642,7 +5651,7 @@ async function resetRequestCode() {
   const phone = normalizePhone(document.getElementById('resetPhone').value.trim());
   err.style.display = 'none';
   if (!phone || phone.length !== 10) {
-    err.textContent = currentLang === 'es' ? 'Ingresa un número de teléfono válido de 10 dígitos.' : 'Please enter a valid 10-digit phone number.';
+    err.textContent = currentLang === 'es' ? 'Ingresa un número válido de 10 dígitos.' : 'Please enter a valid 10-digit number.';
     err.style.display = 'block'; return;
   }
   btn.textContent = currentLang === 'es' ? 'Enviando…' : 'Sending…'; btn.disabled = true;
@@ -5736,8 +5745,9 @@ function formatPhone(input) {
 
 function validatePhone(phone) {
   const digits = phone.replace(/\D/g, '');
-  if (digits.length !== 10) return { valid: false, error: 'Please enter a 10-digit phone number.' };
-  if (digits.startsWith('1')) return { valid: false, error: 'Phone number cannot start with 1. Please enter your 10-digit local number.' };
+  const es = (typeof currentLang !== 'undefined' && currentLang === 'es');
+  if (digits.length !== 10) return { valid: false, error: es ? 'Ingresa un número de 10 dígitos.' : 'Please enter a 10-digit number.' };
+  if (digits.startsWith('1')) return { valid: false, error: es ? 'El número no puede empezar con 1.' : 'The number cannot start with 1.' };
   return { valid: true };
 }
 
@@ -6560,7 +6570,7 @@ function swimInitTopScrollSync() {
 // if a newer build is live it reloads, so a tab left open never runs old code against new data.
 // That is what put Colorado events in the Marin feed on 2026-10-10 (pre-region page + new events.json).
 // Reloads at most once per remote build (sessionStorage guard), so CDN lag cannot cause a loop.
-const APP_BUILD = '2026-12-20.1';
+const APP_BUILD = '2026-12-21.1';
 let lastBuildCheck = 0;
 function checkForNewBuild(force) {
   const now = Date.now();
@@ -6620,9 +6630,9 @@ checkForNewBuild(true);
 
     <!-- Step 1: phone -->
     <div id="resetStep1">
-      <p class="reset-help">Enter your phone number and we'll text you a 6-digit code to set a new PIN.</p>
+      <p class="reset-help" data-es="Ingresa tu número de 10 dígitos y te enviaremos por mensaje de texto un código de 6 dígitos para crear un PIN nuevo.<br><br><b>Solo funciona si tu número es un celular que recibe mensajes de texto.</b> Si elegiste otro número y olvidaste tu PIN, crea una cuenta nueva.">Enter your 10-digit number and we'll text you a 6-digit code to set a new PIN.<br><br><b>This only works if your number is a mobile phone that gets texts.</b> If you chose a different number and forgot your PIN, create a new account.</p>
       <div class="field-group">
-        <label class="field-label" for="resetPhone">Phone Number</label>
+        <label class="field-label" for="resetPhone" data-es="Tu número de 10 dígitos">Your 10-Digit Number</label>
         <input class="field-input" type="tel" id="resetPhone" placeholder="415-555-0000" oninput="formatPhone(this)" maxlength="12" inputmode="numeric" autocomplete="tel">
       </div>
       <div class="reset-error" id="resetError1"></div>
