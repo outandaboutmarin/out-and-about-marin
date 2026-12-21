@@ -13384,8 +13384,8 @@
       "description_es": "Gimnasio abierto los domingos por la mañana: los niños de 6 años en adelante pueden usar todo el piso de gimnasia, con salto, pista de tumbling, trampolín, vigas, barras, piso elástico y muchas colchonetas. Ven a practicar o simplemente a jugar con amigos.",
       "registration": "Not required; create an account online",
       "website": "https://www.inthecave.com/open-gym/?mks=outabout",
-      "notes": "No pre-registration; create an account on The Cave's website and show up. | ALERT[2026-12-20]: Holiday open gym is at Corte Madera only; San Rafael is closed. | ALERT[2026-12-27]: Holiday open gym is at Corte Madera only; San Rafael is closed.",
-      "internal_notes": "Source: The Cave's email to Alexandra (Dec 2026) plus inthecave.com read raw 2026-12-10. Partner record (The Cave is a sponsor). Added at Alexandra's go 2026-12-10. Open gym page inthecave.com/open-gym/ (every Sunday 9-11 AM, ages 6+; the 6-8 PM session is 13+ and left out). Class list shows both locations Sun 9-11 (ids 618 Corte Madera, 1199 San Rafael). Price: gymnastics pricing page, '2 hours (Open Gym 6+) $32.70'. Holiday Sundays (Dec 20, 27) asked of The Cave; add skip/ALERT if closed. San Rafael: site text says 25 Dodie St, map embed says 425; asked. The Cave (Kevin Bull) replied by email, 2026-12-12: holiday open gym (Dec 20, 27) is Corte Madera only; 2027 Ninja Night dates not up yet; KNO dates go up 2-3 weeks ahead, none yet for Jan/Feb; San Rafael is 25 Dodie St (425 on the contact page's map is a typo); Corte Madera is posted as 405 on some pages (they rent several addresses), we use 412 Tamal Plaza from their contact page; open gym ages 6+ and $32.70 confirmed (under 6 sometimes allowed with a parent, not advertised). Dated ALERTs for Dec 20/27 added."
+      "notes": "No pre-registration; create an account on The Cave's website and show up. | ALERT[2026-12-20]: Holiday open gym is at Corte Madera only; San Rafael is closed. | ALERT[2026-12-27]: Check with The Cave before going: they are closed for the holidays Dec 24 – Jan 1.",
+      "internal_notes": "Source: The Cave's email to Alexandra (Dec 2026) plus inthecave.com read raw 2026-12-10. Partner record (The Cave is a sponsor). Added at Alexandra's go 2026-12-10. Open gym page inthecave.com/open-gym/ (every Sunday 9-11 AM, ages 6+; the 6-8 PM session is 13+ and left out). Class list shows both locations Sun 9-11 (ids 618 Corte Madera, 1199 San Rafael). Price: gymnastics pricing page, '2 hours (Open Gym 6+) $32.70'. Holiday Sundays (Dec 20, 27) asked of The Cave; add skip/ALERT if closed. San Rafael: site text says 25 Dodie St, map embed says 425; asked. The Cave (Kevin Bull) replied by email, 2026-12-12: holiday open gym (Dec 20, 27) is Corte Madera only; 2027 Ninja Night dates not up yet; KNO dates go up 2-3 weeks ahead, none yet for Jan/Feb; San Rafael is 25 Dodie St (425 on the contact page's map is a typo); Corte Madera is posted as 405 on some pages (they rent several addresses), we use 412 Tamal Plaza from their contact page; open gym ages 6+ and $32.70 confirmed (under 6 sometimes allowed with a parent, not advertised). Dated ALERTs for Dec 20/27 added. 2026-12-21: The Cave's blog 'Holiday Closure' (inthecave.com/2026/12/19/holiday-closure-2/) says gymnastics and parkour are closed Dec 24 (11 AM) – Jan 1, resuming Jan 2, which conflicts with the Dec 12 email (Dec 27 open at Corte Madera). Dec 27 ALERT changed to 'check with The Cave' at Alexandra's go; she is asking The Cave. If closed, hide the Dec 27 date with a skip entry in notes; if open, restore the Corte-Madera-only wording."
     },
     {
       "id": 2259,
@@ -16183,6 +16183,48 @@
       "event_name_es": "Mercado de Agricultores de Marin (el del jueves, se cambia al miércoles)",
       "description_es": "El Mercado de Agricultores de Marin del jueves se adelanta al miércoles 23 por la semana festiva. Productos locales frescos, alimentos artesanales y vendedores especializados junto a la laguna del Civic Center, justo a tiempo para cocinar en Nochebuena. Se aceptan EBT/SNAP y WIC.",
       "internal_notes": "Added 2026-12-21 from agriculturalinstitute.org banner (organiser) after a Marin Magazine Instagram post; Dec 23 is a Wednesday. Weekly id 65 carries ALERT[2026-12-24]."
+    },
+    {
+      "id": 2364,
+      "organization": "The Cave",
+      "venue": "The Cave (San Rafael)",
+      "event_name": "Ninja Night at The Cave",
+      "event_name_es": "Noche Ninja en The Cave",
+      "type": "Kids Programs",
+      "day": "Saturday",
+      "time": "4:30 PM – 8:30 PM",
+      "time_of_day": "Evening",
+      "town": "San Rafael",
+      "address": "25 Dodie St, San Rafael, CA 94901",
+      "location_group": "San Rafael",
+      "ages": "5-12 yrs",
+      "cost": "$99",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Active",
+      "cadence": "One-off",
+      "event_date": "2027-03-27",
+      "expires": "2027-03-27",
+      "season_start": "",
+      "season_end": "",
+      "status": "Active",
+      "featured": false,
+      "partner": true,
+      "logo": "assets/ads/the_cave_logo.png",
+      "contact": {
+        "name": "The Cave",
+        "phone": "(415) 927-1630",
+        "email": "staff@inthecave.com",
+        "instagram": "thecavemarin"
+      },
+      "socials": {
+        "instagram": "thecavemarin"
+      },
+      "description": "The Cave's most popular kids' night, held only four times a year: a Saturday drop-off where kids 5 to 12 tackle ninja-style obstacle courses, play supervised games and make new friends while parents get a night out. Dinner and a Ninja Night T-shirt included.",
+      "description_es": "La noche para niños más popular de The Cave, solo cuatro veces al año: un sábado en el que los niños de 5 a 12 años recorren circuitos de obstáculos estilo ninja, juegan juegos supervisados y hacen nuevos amigos mientras los padres disfrutan de una noche libre. Incluye cena y una camiseta de Ninja Night.",
+      "registration": "Required; register online",
+      "website": "https://www.inthecave.com/events/ninja-night/?mks=outabout",
+      "notes": "Drop-off event. Spots fill quickly; register in advance.",
+      "internal_notes": "Source #56, read raw 2026-12-21: inthecave.com/events/ninja-night/ (2027 dates Mar 27, Jun 5, Sep 18, Nov 20; 4:30-8:30 PM; ages 5-12; $99 incl. dinner and T-shirt) and /events-schedule/ ('Ninja Night- Saturday March 27th in San Rafael, Ages 5-12, 4:30-8:30PM', 25 Dodie St). Partner record (The Cave is a sponsor). Added at Alexandra's go 2026-12-21. Jun 5, Sep 18, Nov 20: add each once location and registration are posted."
     }
   ]
 }
