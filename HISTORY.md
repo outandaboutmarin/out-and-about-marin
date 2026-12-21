@@ -1482,3 +1482,5 @@ publishing** — there is no staging.
   ("No market on Thursday, December 24"): one-off **2363** (Wed Dec 23, 8 AM-1 PM) and `ALERT[2026-12-24]` on weekly
   65. Checked headless: the alert shows on Dec 24 only; Dec 17 and 31 are normal. All lints clean; the duplicate scan's
   5 findings are all older and unrelated.
+
+- **Sign-in changed (Alexandra, 2026-12-21, build 2026-12-21.1):** the login asks for "Your 10-Digit Number" (any 10 digits; phone recommended so the PIN can be reset by text), not "Phone Number". Sign-up already accepted any 10 digits and rejected a taken number, so no Supabase change. The Forgot PIN sheet says reset only works for a mobile phone that gets texts; the taken-number message points to Forgot PIN; the sign-up help suggests a 555 number when not using a phone. The sign-in, sign-up (both steps) and PIN reset screens are now fully in Spanish, including for signed-out visitors whose language is Spanish.
