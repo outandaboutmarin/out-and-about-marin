@@ -1077,6 +1077,8 @@ Read this first, then the sections above as needed.
 
 **Phone session 2026-12-15 to 12-16**: `events.json` is **563 events, max id 2351**. Added 2275 (Larkspur Storytime with Toni), 2350 (San Anselmo Winter Market Walk), 2351 (Frozen Sing-Along, price unknown). Scheduled, all 5:00 PM PT: holiday weekend #3 Wed Dec 16 (471755963), Emperor Tides Thu Dec 17 (470662096), week ahead Sun Dec 20 (473585531, v2 since 2026-12-17). Details in HISTORY.md, "2026-12-15 to 2026-12-16 (phone session, continued)".
 
+**Phone session 2026-12-20 to 12-21**: `events.json` is **504 events, max id 2363**. Emperor Tides slides on Resources until Dec 27 (`da6fda3`); Thursday farmers market moved to Wed Dec 23 (2363, ALERT on 65, `7d154f9`); Metta Reel v17 (her own voice) rejected as janky, directions A-E offered (recommended A + B), waiting on her choice; Mart pony rides Dec 27 and Little Village Marin playdate not added. Details in HISTORY.md, "2026-12-20 to 2026-12-21 (phone session, continued)".
+
 **Phone session 2026-12-18 to 12-19**: `events.json` is **537 events, max id 2362** (the nightly cleanup removes past one-offs). Added Tam Junktion Holiday Open House 2362 (Dec 21); Kitsch + Sync cheat sheet applied (84d349c); Metta Instagram Reel mockups v1-v16 built (kept out of the repo: family photos); JCC contact now Kaitlyn. Details in HISTORY.md, "2026-12-18 to 2026-12-19 (phone session, continued)".
 
 **Phone session 2026-12-17**: `events.json` is **569 events, max id 2357**. Added Metta Family Yoga 2352-2357 (Sundays Jan 17-Jun 13 2027, partner); source #54 rewritten. Details in HISTORY.md, "2026-12-17 (phone session)".

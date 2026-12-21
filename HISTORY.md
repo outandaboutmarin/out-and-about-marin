@@ -1457,3 +1457,28 @@ publishing** — there is no staging.
   saved as `assets/flood/tide_dec19_1..4.jpg`, replacing the Nov 20 king tide images in `#floodWatch`; new alt text;
   `data-until` 2026-12-27, so the box hides itself from Dec 28. Build bumped (2026-12-20.1). Checked headless at 390 px:
   shows on Dec 20 with all 4 images loaded, hidden on Dec 28. The Nov images stay in `assets/flood/`.
+
+## 2026-12-20 to 2026-12-21 (phone session, continued)
+
+- **Little Village Marin playdate** (Mon Jan 11, 9:30-11 AM, JymBabies Mill Valley, free, RSVP): Alexandra sent the
+  flyer, then said "Stop, don't include." Not added; do not re-propose.
+- **Metta Mama Instagram Reel, v17 and a change of direction (item 21).** Alexandra recorded the script herself (one
+  Voice Memo, clean take, about 45 s). v17 used it in place of the AI voice: cleaned up (high-pass, light noise
+  reduction, compression, loudnorm to -16 LUFS), split at her pauses, captions timed from a word-level transcript
+  (faster-whisper, installed in the session). She then rejected the still-photo Reel: "very janky and unprofessional",
+  and asked for other directions. Diagnosis given: four different looks in 45 s, stills in a motion format, visible
+  workarounds (emoji over a face, cropped head). Options offered: **A** designed collab carousel in Template A style
+  with Metta's professional photos; **B** screen-recording Reel of the app (Fitness filter → Metta card → class
+  schedule → first class free) with her voice; **C** Metta films 10-15 s of class footage, she adds voice; **D** her on
+  camera, 15-20 s; **E** hire a local creator or Metta's photographer. Recommended **A + B** (carousel as the collab
+  launch, the app Reel a week later). **Waiting on her choice.** The recording, v17 and the photos stay out of the repo.
+- **Pony rides, Marin Country Mart, Sun Dec 27, 11 AM-3 PM** (from a Marin Magazine Instagram roundup): not on the
+  Mart's own events page (rendered in a browser on 2026-12-21). Summer record 127 (Seasonal, ended Sep 27) stays as it
+  is. Alexandra: skip for now, she will confirm with the Mart.
+- **Mart Littles Yoga on Sundays**: the Mart's events page lists Mart Littles Yoga at Love Story Yoga on Saturdays 9:30
+  AM **and Sundays 10:30 AM**; the app has only the Saturday class (1201). Asked Alexandra whether to add Sunday; not
+  answered yet.
+- **Thursday Marin Farmers Market moved to Wed Dec 23** (`7d154f9`), confirmed on agriculturalinstitute.org's banner
+  ("No market on Thursday, December 24"): one-off **2363** (Wed Dec 23, 8 AM-1 PM) and `ALERT[2026-12-24]` on weekly
+  65. Checked headless: the alert shows on Dec 24 only; Dec 17 and 31 are normal. All lints clean; the duplicate scan's
+  5 findings are all older and unrelated.
