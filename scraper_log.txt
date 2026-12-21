@@ -1,20 +1,20 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-20
-Time: 19:21:58
+Date: 2026-12-21
+Time: 19:03:46
 
-Total events in events.json: 513
-Active events: 447
+Total events in events.json: 504
+Active events: 438
 Temp. closed: 0
 
 Events by type:
-  Community Event: 87
-  Farmers Market: 18
+  Community Event: 86
+  Farmers Market: 19
   Festival: 3
   Fitness: 26
   Grown-Ups Only!: 65
-  Kids Programs: 102
+  Kids Programs: 97
   Library: 137
-  Music and Movies: 75
+  Music and Movies: 71
 
 Events by town:
   Angel Island: 8
@@ -25,27 +25,26 @@ Events by town:
   Dolores: 10
   Fairfax: 15
   Inverness: 5
-  Larkspur: 37
+  Larkspur: 35
   Marin City: 5
   Marin County: 1
   Marshall: 1
-  Mill Valley: 54
+  Mill Valley: 52
   Montrose: 12
   Muir Beach: 1
-  Napa: 9
+  Napa: 6
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 53
+  Novato: 52
   Point Reyes Station: 5
   Ridgway: 10
   Ross: 5
   San Anselmo: 9
-  San Geronimo: 6
-  San Rafael: 77
+  San Geronimo: 5
+  San Rafael: 78
   Sausalito: 21
   St. Helena: 16
-  Stinson Beach: 1
   Telluride: 29
   Tiburon: 34
   Tomales: 1
