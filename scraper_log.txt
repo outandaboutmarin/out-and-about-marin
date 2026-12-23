@@ -1,9 +1,9 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-23
-Time: 16:40:34
+Time: 20:44:09
 
-Total events in events.json: 493
-Active events: 427
+Total events in events.json: 494
+Active events: 428
 Temp. closed: 0
 
 Events by type:
@@ -12,7 +12,7 @@ Events by type:
   Festival: 3
   Fitness: 25
   Grown-Ups Only!: 64
-  Kids Programs: 94
+  Kids Programs: 95
   Library: 137
   Music and Movies: 70
 
@@ -43,7 +43,7 @@ Events by town:
   San Anselmo: 9
   San Geronimo: 5
   San Rafael: 78
-  Sausalito: 19
+  Sausalito: 20
   St. Helena: 16
   Telluride: 29
   Tiburon: 34
