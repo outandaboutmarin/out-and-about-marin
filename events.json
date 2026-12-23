@@ -15801,6 +15801,35 @@
       "website": "https://www.inthecave.com/events/ninja-night/?mks=outabout",
       "notes": "Drop-off event. Spots fill quickly; register in advance.",
       "internal_notes": "Source #56, read raw 2026-12-21: inthecave.com/events/ninja-night/ (2027 dates Mar 27, Jun 5, Sep 18, Nov 20; 4:30-8:30 PM; ages 5-12; $99 incl. dinner and T-shirt) and /events-schedule/ ('Ninja Night- Saturday March 27th in San Rafael, Ages 5-12, 4:30-8:30PM', 25 Dodie St). Partner record (The Cave is a sponsor). Added at Alexandra's go 2026-12-21. Jun 5, Sep 18, Nov 20: add each once location and registration are posted."
+    },
+    {
+      "id": 2365,
+      "featured": true,
+      "status": "Active",
+      "notes": "Tickets required, including for members. Capacity is limited, so book ahead. Babies under 1 free.",
+      "registration": "Tickets required; book ahead",
+      "website": "https://bayareadiscoverymuseum.org/events/noon-years-eve/",
+      "indoor_outdoor": "Both",
+      "active_sedentary": "Active",
+      "time_of_day": "Morning",
+      "organization": "Bay Area Discovery Museum",
+      "venue": "Bay Area Discovery Museum",
+      "event_name": "Noon Year's Eve at the Bay Area Discovery Museum",
+      "event_name_es": "Mediodía de Año Nuevo en el Bay Area Discovery Museum",
+      "type": "Kids Programs",
+      "day": "Thursday",
+      "time": "9:00 AM – 2:00 PM",
+      "town": "Sausalito",
+      "address": "557 McReynolds Road, Sausalito, CA 94965",
+      "ages": "0-8 yrs",
+      "cost": "$35 · members $10",
+      "cadence": "One-off",
+      "event_date": "2026-12-31",
+      "expires": "2026-12-31",
+      "description": "Skip the late night and ring in the new year at noon. The whole museum turns into a festive wonderland with music, hands-on crafts, a Countdown Crown to make, and a kid-friendly countdown to the noon ball drop. Tickets also include the Winter Wonderlab: iceless skating, a gingerbread workshop and the Toy Maker's Studio. Free parking, right by the Golden Gate Bridge.",
+      "description_es": "Olvídate de trasnochar y recibe el año nuevo al mediodía. Todo el museo se convierte en un mundo festivo con música, manualidades, una corona de cuenta regresiva para hacer y una cuenta regresiva para niños hasta la caída de la bola al mediodía. La entrada incluye también el Winter Wonderlab: patinaje sin hielo, taller de casitas de jengibre y el taller de juguetes. Estacionamiento gratis, junto al puente Golden Gate.",
+      "location_group": "Sausalito/Marin City",
+      "internal_notes": "Added 2026-12-23 (phone) at Alexandra's request from Marin Mommies' NYE roundup; confirmed on the museum's own page bayareadiscoverymuseum.org/events/noon-years-eve (Thu Dec 31 2026, 9 AM-2 PM; GA $35, members $10 ticket required, Discovery Circle free, EBT/WIC $10 at the event, under 1 free). No member hour that day."
     }
   ]
 }
