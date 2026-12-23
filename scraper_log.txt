@@ -1,18 +1,18 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-22
-Time: 20:52:30
+Date: 2026-12-23
+Time: 16:40:34
 
-Total events in events.json: 497
-Active events: 431
+Total events in events.json: 493
+Active events: 427
 Temp. closed: 0
 
 Events by type:
-  Community Event: 82
+  Community Event: 81
   Farmers Market: 19
   Festival: 3
-  Fitness: 26
+  Fitness: 25
   Grown-Ups Only!: 64
-  Kids Programs: 96
+  Kids Programs: 94
   Library: 137
   Music and Movies: 70
 
@@ -36,14 +36,14 @@ Events by town:
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 49
+  Novato: 47
   Point Reyes Station: 4
   Ridgway: 10
   Ross: 5
   San Anselmo: 9
   San Geronimo: 5
   San Rafael: 78
-  Sausalito: 21
+  Sausalito: 19
   St. Helena: 16
   Telluride: 29
   Tiburon: 34
