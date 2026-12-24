@@ -1484,3 +1484,38 @@ publishing** — there is no staging.
   5 findings are all older and unrelated.
 
 - **Sign-in changed (Alexandra, 2026-12-21, build 2026-12-21.1):** the login asks for "Your 10-Digit Number" (any 10 digits; phone recommended so the PIN can be reset by text), not "Phone Number". Sign-up already accepted any 10 digits and rejected a taken number, so no Supabase change. The Forgot PIN sheet says reset only works for a mobile phone that gets texts; the taken-number message points to Forgot PIN; the sign-up help suggests a 555 number when not using a phone. The sign-in, sign-up (both steps) and PIN reset screens are now fully in Spanish, including for signed-out visitors whose language is Spanish.
+
+## 2026-12-21 to 2026-12-24 (phone session, continued)
+
+- **Noon Year's Eve at Bay Area Discovery Museum added (2365, Thu Dec 31, 9 AM-2 PM, $35, members $10, tickets
+  required)** from Marin Mommies' New Year's Eve roundup, confirmed on the museum's own page (`e3caed4`). The other
+  Marin items in that roundup were already in the app.
+- **One-source sweep of Marin Mommies' weekend roundup for Dec 25-27: nothing new to add.** Checked against organisers:
+  the Light Spectacular movies are 5:30 and 7 PM per the county page (1930/1931 already right); Miracle on 34th Street
+  is Sun 3:15 PM per the Lark's ticket page (2249 right). Winter Wonderlab at BADM left out (drop-in programme rule).
+- **Holiday Happenings: the Sausalito Gingerbread House Tour row removed** (`8cdf777`, build 2026-12-24.1). Alexandra:
+  voting is over; the SurveyMonkey ballots were confirmed closed (voting ended Dec 12, not Dec 31 as the row said).
+  Checked headless: 8 rows remain, no errors.
+- **Instagram, three posts scheduled (Template A, Metricool images checked by md5 each time):**
+  - **Holiday Weekend #4, Christmas weekend Dec 25-27: Thu Dec 24, 4:00 PM PT (483773872)**, `ig/holiday_weekend_dec25/`.
+    Cover "Presents opened. *Now what?*" (headline 118 px, matching weekend #2); each event carries a gray "what it is"
+    line (e.g. "a holiday movie at the Lark"); 10 outings; Gingerbread Tour taken off (voting closed). First comment:
+    "Pajama day or out the door? Which team are you on this weekend?"
+  - **Winter break rainy-day post: Sat Dec 26, 5:00 PM PT (483785544)**, `ig/winter_break_rain_dec26/`. A refresh of the
+    Nov 22 "School's out. Rain's in." post: kicker WINTER BREAK, "No school. No sun. *No problem.*", "23 indoor escapes
+    for the week after Christmas", rainy window with a wreath and holiday lights, "WINTER BREAK PLAN" pill, note "Holiday
+    hours vary. Check before you go, especially Dec 31 and Jan 1." Towns Z to A (Sausalito first), places A to Z; same
+    23 places (Marin 14, Sonoma 5, SF 4). **Holiday hours of the 23 places were not checked.** First comment: "Tell us
+    your secret rainy-day spot. We might add it to the list!"
+  - **"Happy Noon Year, little ones!" (New Year's Eve ideas, replaces the Sun Dec 27 week-ahead): Sun Dec 27, 5:00 PM PT
+    (483821141; was 483801552 before the cover swap)**, `ig/noon_year_dec31/`. Events in her order: Bouncy Ball New Year
+    923 (Novato, noon), Kitsch + Sync Noon Year's Eve Balloon Drop 2121 (11-noon; free per their Parent Cheat Sheet,
+    "FREE except where noted"; the sheet does not say whether a play pass is needed, told her so), BADM 2365. Cover went
+    through several rounds: final layout (Alexandra asked "you are a creative I hired, how would you arrange this?") is a
+    small logo + name line, "NEW YEAR'S EVE · THU, DEC 31", a big three-line headline, "(Find a New Year's party that
+    ends before naps...)" in light italics, a gray-blue **ringing alarm clock** line drawing (she chose option 11 of 12
+    drawn: clock, balloons, sun in a party hat, bouncy balls, ball drop, "12:00", party horn, confetti popper, countdown
+    crown, fireworks, alarm clock, "2027"), and SWIPE. Live cover file `slide-1b.png` (source `cover.html`); the first
+    cover is kept as `slide-1_old_cover.png`. First comment: "What's your family's New Year's tradition with little ones?
+    Share it below!" (her pick, option 5).
+- **Login change** (10-digit number, Spanish) is recorded in the section above.
