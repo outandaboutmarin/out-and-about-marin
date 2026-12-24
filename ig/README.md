@@ -9,7 +9,7 @@ Current folders and when to delete them:
 - tag_oaa_posts/   "Tag Out and About" Tuesdays; the Dec 15 post moved to Metricool DRAFTS 2026-12-07 (January); keep until it posts
 - `holiday_weekend_dec18/`: holiday weekend #3 (Dec 18-20), SCHEDULED Wed Dec 16, 5:00 PM (Metricool 471755963). Delete once published, with approval.
 - `week_ahead_dec20/`: week ahead Dec 21-24, SCHEDULED Sun Dec 20, 5:00 PM (Metricool 470662125). Delete once published, with approval.
-- `winter_break_rain_dec26/`: winter break rainy-day post (refresh of Nov 22), SCHEDULED Sat Dec 26, 5:00 PM. Delete once published, with approval.
+- `winter_break_rain_dec26/`: winter break rainy-day post (refresh of Nov 22), SCHEDULED Sat Dec 26, 5:00 PM (Metricool 483785544). Delete once published, with approval.
 - `holiday_weekend_dec25/`: holiday weekend #4 (Christmas weekend, Dec 25-27), SCHEDULED Thu Dec 24, 4:00 PM (Metricool 483773872). Delete once published, with approval.
 - `emperor_tides_dec19/`: Emperor Tides flood post (Dec 19-27), SCHEDULED Thu Dec 17, 5:00 PM (Metricool 470662096). Delete once published, with approval.
 
