@@ -1,6 +1,6 @@
 # Holiday weekend #4 carousel (Fri Dec 25 - Sun Dec 27, Christmas weekend), drafted 2026-12-23 on the phone
 
-SCHEDULED Thu Dec 24, 4:00 PM PT (Metricool id below once created).
+SCHEDULED Thu Dec 24, 4:00 PM PT (Metricool 483773872; 5 images checked by md5).
 
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Same layout as holiday weekend #3; app_home.png taken for 2026-12-26 (the Dec 25 shot showed the Christmas Day notice at the top).
