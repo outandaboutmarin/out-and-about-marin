@@ -7,13 +7,13 @@ MIR="Miracle on 34th Street|Classic holiday movie"
 FRI=[("5:15 PM",NUT,"Larkspur")]+ALLW
 SAT1=[("9 AM",MIR,"Larkspur"),
 ("10 AM","Art & Harbor Days|Waterfront music and art","Sausalito"),
-("10 AM–2 PM","China Camp Winter Hike|Guided marsh walk, sign up","San Rafael"),
 ("5:30 PM","James and the Giant Peach|Free movie at the lights","San Rafael"),
 ("7 PM","The NeverEnding Story|Free movie at the lights","San Rafael")]
 SAT2=ALLW+ELF
 SUN1=[("10:30 AM","Marine Science Sunday|Marine mammal talk for kids","Sausalito"),
-("12:30 PM",NUT,"Larkspur"),
+("12:40 PM",NUT,"Larkspur"),
 ("3:15 PM",MIR,"Larkspur"),
+("4–6 PM","Live Music at the Depot|Free on the plaza, weather permitting","Mill Valley"),
 ("5–7 PM","Shake Off the Sugar|Kids' dance party","Novato")]
 SUN2=ALLW+ELF
 def flake(x,y,s,c,o=1,w=2):
@@ -96,7 +96,7 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div style="position:absolute;left:76px;right:50px;top:660px">
 <h1>Presents opened.<br><i>Now what?</i></h1>
 <div class="rule"></div>
-<div class="sub">Holiday movies, a ballet on the big screen, free movies under the lights and a winter hike.</div>
+<div class="sub">Holiday movies, a ballet on the big screen, free movies under the lights and live music on the plaza.</div>
 <div class="kicker" style="margin-top:44px;opacity:.85">Fri 25 to Sun 27 December</div></div>
 <div class="page">1 / {T}</div></div>'''
 brand2='Out<small>AND</small>About Marin'
@@ -111,7 +111,7 @@ end=f'''<div class="slide dark" style="text-align:left">
 <div style="position:absolute;bottom:62px;left:76px;font-size:40px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>'''
 slides=[cover,
  dayslide("FRI","25","Friday",FRI,f"CHRISTMAS DAY · {len(FRI)} EVENTS",2,T,rh=340,fs=46),
- dayslide("SAT","26","Saturday",SAT1+SAT2,f"{len(SAT1+SAT2)} EVENTS",3,T,rh=108,fs=33),
- dayslide("SUN","27","Sunday",SUN1+SUN2,f"{len(SUN1+SUN2)} EVENTS",4,T,rh=128,fs=34),
+ dayslide("SAT","26","Saturday",SAT1+SAT2,f"{len(SAT1+SAT2)} EVENTS",3,T,rh=126,fs=34),
+ dayslide("SUN","27","Sunday",SUN1+SUN2,f"{len(SUN1+SUN2)} EVENTS",4,T,rh=108,fs=33),
  end]
-open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
+open("deck.html","w",encoding="utf-8").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
