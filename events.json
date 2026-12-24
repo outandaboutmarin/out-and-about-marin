@@ -427,11 +427,11 @@
       "description": "Friday Family Storytime at Larkspur Library — songs, rhymes, and books for children ages 0–5 and their caregivers. A great way to introduce little ones to early literacy skills: talk, sing, read, write, and play. 10–10:30 am. Now at the new library location on Rose Lane. Special themed storytimes (bilingual, puppet shows, drumming) are posted separately.",
       "registration": "Not required",
       "website": "https://www.ci.larkspur.ca.us/333/Story-Times",
-      "notes": "Weekly Friday storytime, 0-5 yrs. New location: 10 Rose Lane (moved from Doherty Drive). Special themed weeks (bilingual, puppet shows etc.) are listed separately. On Aug 21 and Sep 18 the Cuentos con Ritmo bilingual session replaces the regular storytime. skip: 2026-08-21 skip: 2026-09-18 skip: 2026-09-25 skip: 2026-10-02 skip: 2026-10-16 skip: 2026-11-20 ALERT[2026-10-30]: Storytime is at 10:00 AM on October 23 and 30, then 10:30 AM from November 6. skip: 2026-12-18 skip: 2026-12-04 | ALERT[2026-11-27]: Cancelled Friday, November 27: the library is closed for Thanksgiving week.",
+      "notes": "Weekly Friday storytime, 0-5 yrs. New location: 10 Rose Lane (moved from Doherty Drive). Special themed weeks (bilingual, puppet shows etc.) are listed separately. On Aug 21 and Sep 18 the Cuentos con Ritmo bilingual session replaces the regular storytime. skip: 2026-08-21 skip: 2026-09-18 skip: 2026-09-25 skip: 2026-10-02 skip: 2026-10-16 skip: 2026-11-20 ALERT[2026-10-30]: Storytime is at 10:00 AM on October 23 and 30, then 10:30 AM from November 6. skip: 2026-12-18 skip: 2026-12-04 | ALERT[2026-11-27]: Cancelled Friday, November 27: the library is closed for Thanksgiving week. | skip: 2026-12-25",
       "location_group": "Larkspur/Greenbrae/Kentfield",
       "event_name_es": "Hora del Cuento",
       "description_es": "Cuentos semanales para niños de 0 a 5 años los viernes por la mañana en la Biblioteca de Larkspur.",
-      "internal_notes": "Replacement confirmed by Alexandra 2026-08-20; ids 699 (August) and 700 (September) carry those two dates. SKIPS ADDED 2026-09-10 (sweep Question 4). Larkspur's LibCal shows Storytime CANCELLED on Sep 25, and the Friday 10 AM slot given to Cuentos con Ritmo on Oct 2 and Oct 16. Without these the record advertised Storytime on three Fridays it does not run. 2026-10-01 (sweep 2026-09-30, Alexandra approved): Nov 20 is Cuentos con Ritmo instead. 2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). 2026-10-22 (Oct 22 sweep Record Fixes, Alexandra approved all 11): LibCal: Oct 23 and 30 at 10:00-10:30; Nov 6, 13, Dec 4, 11 at 10:30-11:00. 2026-11-11: Dec 4 slot is Chanukah Storytime (new record). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-27 (the library is closed for Thanksgiving week)."
+      "internal_notes": "Replacement confirmed by Alexandra 2026-08-20; ids 699 (August) and 700 (September) carry those two dates. SKIPS ADDED 2026-09-10 (sweep Question 4). Larkspur's LibCal shows Storytime CANCELLED on Sep 25, and the Friday 10 AM slot given to Cuentos con Ritmo on Oct 2 and Oct 16. Without these the record advertised Storytime on three Fridays it does not run. 2026-10-01 (sweep 2026-09-30, Alexandra approved): Nov 20 is Cuentos con Ritmo instead. 2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). 2026-10-22 (Oct 22 sweep Record Fixes, Alexandra approved all 11): LibCal: Oct 23 and 30 at 10:00-10:30; Nov 6, 13, Dec 4, 11 at 10:30-11:00. 2026-11-11: Dec 4 slot is Chanukah Storytime (new record). 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-27 (the library is closed for Thanksgiving week). 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-25: no storytime on the library calendar (Christmas Day)."
     },
     {
       "id": 16,
@@ -1323,11 +1323,11 @@
       "description": "Free children's music at the Marin Country Mart Farmers Market every Saturday morning. Part of the Saturday Farmers Market programming — shop local while the kids enjoy live music.",
       "registration": "Not required",
       "website": "https://marincountrymart.com/events",
-      "notes": "Part of the Saturday Farmers Market. Rain or shine.",
+      "notes": "Part of the Saturday Farmers Market. Rain or shine. | skip: 2026-12-26",
       "location_group": "Larkspur/Greenbrae/Kentfield",
       "event_name_es": "Mart Littles Music",
       "description_es": "Música infantil gratuita en el Mercado de Agricultores de Marin Country Mart todos los sábados por la mañana. ¡Ven de compras mientras los niños disfrutan música en vivo!",
-      "internal_notes": "2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). CHECKED 2026-10-10: id 1612 ('Music with Megan @ Marin Country Mart', Oct 10 9:30) deliberately shares this slot; Alexandra asked for the separate Megan listing."
+      "internal_notes": "2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). CHECKED 2026-10-10: id 1612 ('Music with Megan @ Marin Country Mart', Oct 10 9:30) deliberately shares this slot; Alexandra asked for the separate Megan listing. 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-26: Mart site says 'No Farmers' Market on 12/16! See you in the new year!', read as 12/26."
     },
     {
       "id": 57,
@@ -1354,11 +1354,11 @@
       "description": "Free drop-in kids crafts at the Marin Country Mart Farmers Market every Saturday. Part of the Saturday Farmers Market programming — runs from 10:30 AM to 1:30 PM.",
       "registration": "Not required",
       "website": "https://marincountrymart.com/events",
-      "notes": "Part of the Saturday Farmers Market. Runs 10:30 AM – 1:30 PM. Rain or shine.",
+      "notes": "Part of the Saturday Farmers Market. Runs 10:30 AM – 1:30 PM. Rain or shine. | skip: 2026-12-26",
       "location_group": "Larkspur/Greenbrae/Kentfield",
       "event_name_es": "Mart Littles Crafts",
       "description_es": "Manualidades gratuitas para niños en el Mercado de Agricultores de Marin Country Mart todos los sábados de 10:30 AM a 1:30 PM.",
-      "internal_notes": " 2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield')."
+      "internal_notes": "2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-26: Mart site says 'No Farmers' Market on 12/16! See you in the new year!', read as 12/26."
     },
     {
       "id": 58,
@@ -1508,11 +1508,11 @@
       "description": "Family-friendly Saturday farmers market with fresh produce, artisan foods, live children's music and crafts. Runs 9 AM–2 PM.",
       "registration": "Not required",
       "website": "https://www.marincountrymart.com/farmers-market",
-      "notes": "Year-round. Includes Mart Littles children's programming — music 9:30 AM and crafts 10:30 AM.",
+      "notes": "Year-round. Includes Mart Littles children's programming — music 9:30 AM and crafts 10:30 AM. | skip: 2026-12-26",
       "location_group": "Larkspur/Greenbrae/Kentfield",
       "event_name_es": "Marin Country Mart Farmers Market",
       "description_es": "Mercado de agricultores familiar los sábados con productos frescos, alimentos artesanales, música infantil en vivo y manualidades. De 9 AM a 2 PM.",
-      "internal_notes": " 2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield')."
+      "internal_notes": "2026-10-06: location_group Larkspur/Greenbrae -> Larkspur/Greenbrae/Kentfield (Alexandra: 'Larkspur should be with Greenbrae and Kentfield'). 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-26: Mart site says 'No Farmers' Market on 12/16! See you in the new year!', read as 12/26."
     },
     {
       "id": 67,
@@ -1902,11 +1902,11 @@
       "description": "Sing, dance, jump and play with musician Emily Bonn in this drop-in music and movement group. You are welcome to sit, but Emily's tunes will have you up and on your feet in no time! Ages 0-5. Indoors at the Town Council Chambers through March; back outside in Imagination Park from April.",
       "registration": "Not required",
       "website": "https://www.sananselmo.gov/624/Storytime-Programs",
-      "notes": "Indoors at the Town Council Chambers through March; back outside in Imagination Park from April. Carpet squares are provided for family groups, and you are welcome to bring your own blanket.",
+      "notes": "Indoors at the Town Council Chambers through March; back outside in Imagination Park from April. Carpet squares are provided for family groups, and you are welcome to bring your own blanket. | skip: 2026-12-25",
       "location_group": "San Anselmo/Ross",
       "event_name_es": "Canta y Zapatea con Emily Bonn",
       "description_es": "¡Canta, baila, salta y juega con la música de Emily Bonn en este grupo de música y movimiento! Bienvenidos a sentarse, pero las melodías de Emily te harán levantarte a bailar. Para niños de 0 a 5 años. Bajo techo en la sala del Concejo Municipal (Town Council Chambers) hasta marzo; de vuelta al aire libre en Imagination Park desde abril.",
-      "internal_notes": "August break encoded as skip dates rather than a banner: a bare ALERT never expires and would sit on the card forever (rule 17). Address corrected 2026-08-28 at Alexandra's direction: 541 San Anselmo Ave, from the town's own facility page (sananselmo.gov/Facilities/Facility/Details/Imagination-Park-8). This closes the 535-vs-541 question in open item 26. Worth knowing the town contradicts ITSELF on this: /1975/Imagination-Park says 525, the facility page says 541, and Apple Maps and Yelp say 535. The storytime page /624/Storytime-Programs carries no address at all - only the library's own 110 Tunstead Ave. She chose 541, the facility page value. CORRECTED 2026-09-03 (action item 9). notes still read 'On break for the rest of August - programs restart Wednesday September 2', which was live, public and out of date: the record is Active and the programme has resumed. Alexandra: 'if the event has reactivated and is live on the app, then correct the sentence.' Replaced with the venue and inclement-weather logistics, which is the part families actually need. Venue, time and address were re-verified against sananselmo.gov/624/Storytime-Programs today and are correct. 2026-10-06: location_group San Anselmo -> San Anselmo/Ross (Alexandra: Ross is a separate town; group it with San Anselmo). 2026-10-22: storytime page says it moves to Council Chambers November-March (Alexandra: follow recommendation). 2026-12-02 (Pacific): venue moved from Imagination Park (541 San Anselmo Ave) to San Anselmo Town Council Chambers (525) for the Nov-Mar indoor season, per sananselmo.gov/624 ('moves to Council Chambers from November-March'), at Alexandra's request (venue audit). SWITCH BACK in April: venue Imagination Park, 541 San Anselmo Ave, Outdoor, and update notes/descriptions."
+      "internal_notes": "August break encoded as skip dates rather than a banner: a bare ALERT never expires and would sit on the card forever (rule 17). Address corrected 2026-08-28 at Alexandra's direction: 541 San Anselmo Ave, from the town's own facility page (sananselmo.gov/Facilities/Facility/Details/Imagination-Park-8). This closes the 535-vs-541 question in open item 26. Worth knowing the town contradicts ITSELF on this: /1975/Imagination-Park says 525, the facility page says 541, and Apple Maps and Yelp say 535. The storytime page /624/Storytime-Programs carries no address at all - only the library's own 110 Tunstead Ave. She chose 541, the facility page value. CORRECTED 2026-09-03 (action item 9). notes still read 'On break for the rest of August - programs restart Wednesday September 2', which was live, public and out of date: the record is Active and the programme has resumed. Alexandra: 'if the event has reactivated and is live on the app, then correct the sentence.' Replaced with the venue and inclement-weather logistics, which is the part families actually need. Venue, time and address were re-verified against sananselmo.gov/624/Storytime-Programs today and are correct. 2026-10-06: location_group San Anselmo -> San Anselmo/Ross (Alexandra: Ross is a separate town; group it with San Anselmo). 2026-10-22: storytime page says it moves to Council Chambers November-March (Alexandra: follow recommendation). 2026-12-02 (Pacific): venue moved from Imagination Park (541 San Anselmo Ave) to San Anselmo Town Council Chambers (525) for the Nov-Mar indoor season, per sananselmo.gov/624 ('moves to Council Chambers from November-March'), at Alexandra's request (venue audit). SWITCH BACK in April: venue Imagination Park, 541 San Anselmo Ave, Outdoor, and update notes/descriptions. 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-25: library page: no storytimes Dec 21 - Jan 1."
     },
     {
       "id": 97,
@@ -2116,11 +2116,11 @@
       "description": "Drop-in Saturday morning program at the Bolinas Library with crafts and free play for families. All ages welcome.",
       "registration": "Not required",
       "website": "https://marinlibrary.bibliocommons.com/events/69f00728129f1274383b3cf1",
-      "notes": "West Marin — Bolinas Library. Confirmed running every Saturday 10 AM-12 PM from Aug 22 through Oct 3.",
+      "notes": "West Marin — Bolinas Library. Confirmed running every Saturday 10 AM-12 PM from Aug 22 through Oct 3. | skip: 2026-12-26",
       "location_group": "West Marin",
       "event_name_es": "Sábados en la Biblioteca: Manualidades y Juego",
       "description_es": "Programa de entrada libre los sábados por la mañana en la Biblioteca de Bolinas con manualidades y juego libre para familias. Todas las edades bienvenidas.",
-      "internal_notes": "RETIRED 2026-08-13: Alexandra spoke with the Bolinas librarian, who confirmed this program is not currently running. Reactivated 2026-08-20: Bolinas programs have restarted for the fall, as the librarian predicted when this was retired (open item 5). She may restart it in the fall and will post it to the library website at that point — so this record is kept and hidden rather than deleted. To bring it back, set status to Active and re-verify the day/time against the branch. Note Bolinas is absent from MCFL's bibliocommons calendar entirely, so it cannot be checked online; the branch phone is 415-868-1171. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: rule 24 reverse check, date(s) absent from the MCFL feed: 2026-11-28. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skipped Dec 12, 19, 26 and Jan 2: no listing on the library's own calendar (holiday break). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): removed the Nov 28 ALERT and the Dec 12/19/26 and Jan 2 skips: the MCFL feed now lists all five dates."
+      "internal_notes": "RETIRED 2026-08-13: Alexandra spoke with the Bolinas librarian, who confirmed this program is not currently running. Reactivated 2026-08-20: Bolinas programs have restarted for the fall, as the librarian predicted when this was retired (open item 5). She may restart it in the fall and will post it to the library website at that point — so this record is kept and hidden rather than deleted. To bring it back, set status to Active and re-verify the day/time against the branch. Note Bolinas is absent from MCFL's bibliocommons calendar entirely, so it cannot be checked online; the branch phone is 415-868-1171. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: rule 24 reverse check, date(s) absent from the MCFL feed: 2026-11-28. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skipped Dec 12, 19, 26 and Jan 2: no listing on the library's own calendar (holiday break). 2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): removed the Nov 28 ALERT and the Dec 12/19/26 and Jan 2 skips: the MCFL feed now lists all five dates. 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-26: session cancelled; the branch is closed for king tides."
     },
     {
       "id": 176,
@@ -6460,7 +6460,7 @@
       "featured": false,
       "event_date": "",
       "expires": "",
-      "notes": "Fridays: Musical Feast. No cover charge. skip: 2026-10-31",
+      "notes": "Fridays: Musical Feast. No cover charge. skip: 2026-10-31 | skip: 2026-12-25",
       "town": "Mill Valley",
       "location_group": "Mill Valley",
       "organization": "Depot Cafe & Bookstore",
@@ -6481,7 +6481,7 @@
       "description_es": "Música en vivo en el patio del Depot Cafe todos los viernes y sábados desde las 5:30 de la tarde: folk, country, bluegrass, jazz y americana, sin cover. La banda de Mill Valley Musical Feast toca todos los viernes, casi 150 viernes seguidos.",
       "registration": "Not required",
       "website": "https://www.depotcafeandbookstore.com/about-1",
-      "internal_notes": "Added 2026-10-04 at Alexandra's request, from depotcafeandbookstore.com/about-1 read in full: 'Every Friday and Saturday evening, the patio comes alive with live music ... no cover charge ... Musical Feast plays every Friday (and has for nearly 150 consecutive Fridays!) ... Tunes and vibes start at 5:30 PM.' No end time published. NOTE: the Mill Valley Briefing sweep had proposed this on 2026-09-28 and Alexandra declined it then; she has now asked for it, so the decline is reversed (run-sweep.md updated). The page also lists Thursday Trivia 5:30-7:30 and a first-Tuesday ArtWalk 5:30-7; not added (not requested). 2026-10-31 evening slot skipped: the Eldon Brown Band plays a 4-6 PM Halloween matinee that day (id 1709).",
+      "internal_notes": "Added 2026-10-04 at Alexandra's request, from depotcafeandbookstore.com/about-1 read in full: 'Every Friday and Saturday evening, the patio comes alive with live music ... no cover charge ... Musical Feast plays every Friday (and has for nearly 150 consecutive Fridays!) ... Tunes and vibes start at 5:30 PM.' No end time published. NOTE: the Mill Valley Briefing sweep had proposed this on 2026-09-28 and Alexandra declined it then; she has now asked for it, so the decline is reversed (run-sweep.md updated). The page also lists Thursday Trivia 5:30-7:30 and a first-Tuesday ArtWalk 5:30-7; not added (not requested). 2026-10-31 evening slot skipped: the Eldon Brown Band plays a 4-6 PM Halloween matinee that day (id 1709). 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-25: the Depot is closed Christmas Day.",
       "id": 1354
     },
     {
@@ -12008,8 +12008,8 @@
       "description_es": "Una clase posnatal para recuperar la fuerza del suelo pélvico y del abdomen, con respiración, yoga y meditación, y unos 10 minutos de yoga de desarrollo para el bebé. Ven tal como estás: bebés que lloran o duermen, lactancia o biberón, y acompañantes que apoyan a las mamás son bienvenidos. ¡Primera clase gratis!",
       "ages": "6 wks-crawling",
       "cost": "$35 drop-in or membership · first class free",
-      "notes": "For babies 6 weeks to pre-crawling. First class free for new students (pre and postnatal classes), then $35 drop-in. Memberships and discounted packages available.",
-      "internal_notes": "Added 2026-11-27 at Alexandra's go-live instruction ('I approve of the 12 weekly partner events'); Metta Mama is a Featured Partner from 12/01/2026 (3 months). Class list, days and times from mettayogastudio.com/mama (read 2026-11-27); descriptions condensed from that page (Baby Wearing has no description there). Weekly sweep source #54 re-checks times, days, locations and adds/removals each week. Sponsor link rule: website = /mama."
+      "notes": "For babies 6 weeks to pre-crawling. First class free for new students (pre and postnatal classes), then $35 drop-in. Memberships and discounted packages available. | skip: 2026-12-25",
+      "internal_notes": "Added 2026-11-27 at Alexandra's go-live instruction ('I approve of the 12 weekly partner events'); Metta Mama is a Featured Partner from 12/01/2026 (3 months). Class list, days and times from mettayogastudio.com/mama (read 2026-11-27); descriptions condensed from that page (Baby Wearing has no description there). Weekly sweep source #54 re-checks times, days, locations and adds/removals each week. Sponsor link rule: website = /mama. 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-25: no classes on Metta's schedule that day."
     },
     {
       "status": "Active",
@@ -12428,8 +12428,8 @@
       "description_es": "Crea espacio mental, física y espiritualmente, y forma comunidad con otras futuras mamás. Cada clase incluye respiración, meditación y movimiento para acompañar cada etapa del embarazo y prepararte para el parto, con modificaciones y accesorios para cada etapa. ¡Primera clase gratis!",
       "ages": "Expecting moms",
       "cost": "$35 drop-in or membership · first class free",
-      "notes": "First class free for new students (pre and postnatal classes), then $35 drop-in. Memberships and discounted packages available.",
-      "internal_notes": "Added 2026-11-28 at Alexandra's request (Fri 9:15 AM Prenatal, on mettayogastudio.com/mama, read 2026-11-28); copied from the Tuesday Prenatal Yoga record 2176. Metta Mama is a Featured Partner (card live 11/28/2026, billing from 12/01/2026). Weekly sweep source #54 re-checks times, days, locations and adds/removals. Sponsor link rule: website = /mama."
+      "notes": "First class free for new students (pre and postnatal classes), then $35 drop-in. Memberships and discounted packages available. | skip: 2026-12-25",
+      "internal_notes": "Added 2026-11-28 at Alexandra's request (Fri 9:15 AM Prenatal, on mettayogastudio.com/mama, read 2026-11-28); copied from the Tuesday Prenatal Yoga record 2176. Metta Mama is a Featured Partner (card live 11/28/2026, billing from 12/01/2026). Weekly sweep source #54 re-checks times, days, locations and adds/removals. Sponsor link rule: website = /mama. 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): skip 2026-12-25: no classes on Metta's schedule that day."
     },
     {
       "id": 2183,
@@ -12676,7 +12676,7 @@
       "internal_notes": "Source: cosmv.org News & Events slide (screenshot from Alexandra 2026-12-08) for the schedule; date from the Dec 6 2026 bulletin (cosmv.org/wp-content/uploads/2026/12/S20261206bulletin.pdf): 'Thursday, December 24, Community Christmas Pageant, Dress up & Costumes 3:00pm, Sanctuary & Fireside Room 4:00pm'. Title set by Alexandra."
     },
     {
-      "status": "Active",
+      "status": "Inactive",
       "featured": false,
       "cadence": "One-off",
       "season_start": "",
@@ -12703,7 +12703,7 @@
       "website": "https://friendsofchinacamp.app.neoncrm.com/event-detail?event=2811&from=list",
       "notes": "Free; registration required.",
       "location_group": "San Rafael",
-      "internal_notes": "Added 2026-12-08 from the weekly sweep (window Dec 9 - Jan 4), workbook daily_sweep_2026-12-08_review.xlsx; Alexandra marked add. Source #13 (Friends of China Camp detail page).",
+      "internal_notes": "Added 2026-12-08 from the weekly sweep (window Dec 9 - Jan 4), workbook daily_sweep_2026-12-08_review.xlsx; Alexandra marked add. Source #13 (Friends of China Camp detail page). 2026-12-24 (Dec 24 sweep, Alexandra 'Yes, hide them'): marked CANCELLED on friendsofchinacamp.org/events.",
       "id": 2240
     },
     {
