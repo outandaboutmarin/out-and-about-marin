@@ -1077,6 +1077,8 @@ Read this first, then the sections above as needed.
 
 **Phone session 2026-12-15 to 12-16**: `events.json` is **563 events, max id 2351**. Added 2275 (Larkspur Storytime with Toni), 2350 (San Anselmo Winter Market Walk), 2351 (Frozen Sing-Along, price unknown). Scheduled, all 5:00 PM PT: holiday weekend #3 Wed Dec 16 (471755963), Emperor Tides Thu Dec 17 (470662096), week ahead Sun Dec 20 (473585531, v2 since 2026-12-17). Details in HISTORY.md, "2026-12-15 to 2026-12-16 (phone session, continued)".
 
+**Desktop 2026-12-24**: `events.json` is **496 events, max id 2374**. Nine Belvedere-Tiburon one-offs added (2366-2374), closures and Ukulele Jam corrected, phone inbox processed. Details in HISTORY.md, "2026-12-24 (desktop)".
+
 **Phone session 2026-12-21 to 12-24**: `events.json` is **487 events, max id 2365** (the nightly cleanup removes past one-offs). Added Noon Year's Eve at BADM 2365; Sausalito Gingerbread row removed from Holiday Happenings (build 2026-12-24.1); Instagram scheduled: Holiday Weekend #4 Thu Dec 24 4 PM (483773872), winter break rainy-day Sat Dec 26 5 PM (483785544), "Happy Noon Year, little ones!" Sun Dec 27 5 PM (483821141, alarm clock cover). Details in HISTORY.md, "2026-12-21 to 2026-12-24 (phone session, continued)".
 
 **Phone session 2026-12-20 to 12-21**: `events.json` is **504 events, max id 2363**. Emperor Tides slides on Resources until Dec 27 (`da6fda3`); Thursday farmers market moved to Wed Dec 23 (2363, ALERT on 65, `7d154f9`); Metta Reel v17 (her own voice) rejected as janky, directions A-E offered (recommended A + B), waiting on her choice; Mart pony rides Dec 27 and Little Village Marin playdate not added. Details in HISTORY.md, "2026-12-20 to 2026-12-21 (phone session, continued)".

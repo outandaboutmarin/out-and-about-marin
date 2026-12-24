@@ -1519,3 +1519,9 @@ publishing** — there is no staging.
     cover is kept as `slide-1_old_cover.png`. First comment: "What's your family's New Year's tradition with little ones?
     Share it below!" (her pick, option 5).
 - **Login change** (10-digit number, Spanish) is recorded in the section above.
+
+## 2026-12-24 (desktop): Belvedere-Tiburon recheck applied, phone inbox processed
+
+- **Nine one-offs added (2366-2374)** from the Belvedere-Tiburon calendar (source #26, read to Feb 28), approved by Alexandra: Afterschool Lounge Jan 20 and 27, Hootenanny Jan 22, Ukulele Jam Jan 22, French Storytime Jan 27, THE HANGOUT! Jan 27, Puzzle Swap Jan 30, Zebra Day storytime Jan 31, Teddy Bear Tea Feb 27 (tickets Jan 12, price not published).
+- **Corrections:** Ukulele Jam 985 skips Jan 15; Baby Bounce 1 and Mosaic Monday 180 skip Jan 18 (closed, MLK Day); Chess Club 951 and THURS-DIY 984 skip Dec 31 (closes 1 PM). On Dec 21 the outdated January 'No session listed' warnings came off seven records.
+- Phone inbox (Dec 21-24) applied to open_items.md and emptied; the three scheduled posts' slides copied to Dropbox.
