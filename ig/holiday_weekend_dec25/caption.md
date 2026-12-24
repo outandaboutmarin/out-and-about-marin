@@ -1,6 +1,6 @@
 # Holiday weekend #4 carousel (Fri Dec 25 - Sun Dec 27, Christmas weekend), drafted 2026-12-23 on the phone
 
-SCHEDULED Thu Dec 24, 4:00 PM PT (Metricool 483773872; 5 images checked by md5).
+SCHEDULED Thu Dec 24, 4:00 PM PT (Metricool 484825443 since the Dec 24 correction; live slides 1, 3 and 4 are slide-1b, 3b and 4b in the repo; 5 images checked by md5).
 
 Rebuild: `python3 build_holiday_weekend.py`, then `NODE_PATH=$(npm root -g) node render_slides.js`.
 Same layout as holiday weekend #3; app_home.png taken for 2026-12-26 (the Dec 25 shot showed the Christmas Day notice at the top).
@@ -25,6 +25,6 @@ Pajama day or out the door? Which team are you on this weekend?
 ## Events on the slides (ids)
 Fri: 2289 (Nutcracker 5:15 PM).
 Sat: 2248, 97, 1930, 1931.
-Sun: 953, 2291, 2249, 2119.
+Sun: 953, 2291, 2249, 2375, 2119.
 All weekend (Holiday Happenings): Holiday Light Spectacular (nightly, holidays included); Downtown San Rafael Elf Hunt on Sat and Sun only (shops closed Christmas Day).
 Left off: recurring storytimes, classes and markets (holiday closures likely), 2290 Fiddler on the Roof (not holiday), 1996 Tracy Tandy storytime, 476 Ross Valley Farm Walk, 737 Marin City Flea, 2258 The Cave open gym (Dec 27 closure alert), 2107 Elf Hunt @ Kitsch + Sync (ended Dec 24).
