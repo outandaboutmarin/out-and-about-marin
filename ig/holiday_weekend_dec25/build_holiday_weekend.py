@@ -93,7 +93,7 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <svg style="position:absolute;inset:0" width="1080" height="1350"><defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#D9DEE7"/><stop offset=".6" stop-color="#9EA7B6"/><stop offset=".8" stop-color="#E9EDF3"/><stop offset="1" stop-color="#B7BFCC"/></linearGradient></defs>{tree(800,490,2.2,"#7383AD",1,6)}{snow}</svg>
 <div style="position:relative" class="brand">Out <small>AND</small> About Marin</div>
 <div class="kicker" style="position:absolute;left:76px;top:330px;font-size:46px;line-height:1.45;letter-spacing:6px;opacity:.92">Holiday<br>weekend #4<br>in Marin</div>
-<div style="position:absolute;left:76px;right:50px;top:660px">
+<div style="position:absolute;left:76px;right:50px;top:612px">
 <h1>Presents opened.<br><i>Now what?</i></h1>
 <div class="rule"></div>
 <div class="sub">Holiday movies, a ballet on the big screen, free movies under the lights and live music on the plaza.</div>

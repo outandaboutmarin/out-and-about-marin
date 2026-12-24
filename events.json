@@ -10552,9 +10552,9 @@
       "description_es": "Un club de lectura mensual para estudiantes de 3.º a 5.º grado a quienes les encanta leer, en la sala del Museo Histórico de la Biblioteca de San Anselmo.",
       "registration": "Not required",
       "website": "https://www.sananselmo.gov/Calendar.aspx?CID=22&Month=11&Year=2026",
-      "notes": "Second Friday of each month.",
+      "notes": "Second Friday of each month. | skip: 2027-01-08",
       "location_group": "San Anselmo/Ross",
-      "internal_notes": "Added 2026-11-04 from the Nov 5-Jan 10 Marin sweep (source #38). Nov 13 and Dec 11 are both 2nd Fridays (Dec: When You Trap a Tiger), so proposed as one Monthly record per 'recurring means recurring'. An older one-off (685, 'Bookworms Book Club by Gordon Korman') has expired. Meets in the Historical Museum room at the library address.",
+      "internal_notes": "Added 2026-11-04 from the Nov 5-Jan 10 Marin sweep (source #38). Nov 13 and Dec 11 are both 2nd Fridays (Dec: When You Trap a Tiger), so proposed as one Monthly record per 'recurring means recurring'. An older one-off (685, 'Bookworms Book Club by Gordon Korman') has expired. Meets in the Historical Museum room at the library address. 2026-12-24 (Alexandra: 'Yes, hide it'): skip 2027-01-08; January's club is Jan 22 (id 2388).",
       "id": 1892
     },
     {
@@ -11084,7 +11084,7 @@
     {
       "organization": "The Swel Club",
       "cadence": "One-off",
-      "status": "Active",
+      "status": "Inactive",
       "featured": false,
       "indoor_outdoor": "Indoor",
       "active_sedentary": "Active",
@@ -11107,7 +11107,7 @@
       "registration": "Tickets on Luma",
       "website": "https://luma.com/j5bfmna1",
       "notes": "Tickets required; spots are limited.",
-      "internal_notes": "Added 2026-11-08 at Alexandra's request ('add all') from The Swel Club Luma calendar (source #50): $300, 34 spots left on 2026-11-08.",
+      "internal_notes": "Added 2026-11-08 at Alexandra's request ('add all') from The Swel Club Luma calendar (source #50): $300, 34 spots left on 2026-11-08. 2026-12-24 (Alexandra: 'remove swell event', too expensive): hidden. Do not re-propose.",
       "id": 1974
     },
     {
