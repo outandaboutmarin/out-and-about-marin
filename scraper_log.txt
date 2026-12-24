@@ -1,9 +1,9 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-24
-Time: 16:33:42
+Time: 20:41:39
 
-Total events in events.json: 487
-Active events: 421
+Total events in events.json: 496
+Active events: 430
 Temp. closed: 0
 
 Events by type:
@@ -12,9 +12,9 @@ Events by type:
   Festival: 3
   Fitness: 25
   Grown-Ups Only!: 64
-  Kids Programs: 94
-  Library: 135
-  Music and Movies: 67
+  Kids Programs: 97
+  Library: 140
+  Music and Movies: 68
 
 Events by town:
   Angel Island: 8
@@ -46,7 +46,7 @@ Events by town:
   Sausalito: 20
   St. Helena: 16
   Telluride: 29
-  Tiburon: 34
+  Tiburon: 43
   Tomales: 1
   Virtual: 3
   Yountville: 1
