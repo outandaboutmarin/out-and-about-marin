@@ -119,11 +119,11 @@
       "description": "Interactive bilingual Spanish/English storytime for infants and toddlers. All ages welcome.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "",
+      "notes": "skip: 2026-12-24 | skip: 2026-12-31",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Bilingual Storytime with Arlette",
       "description_es": "Cuentos bilingües en inglés y español con canciones y rimas. Una experiencia maravillosa para familias hispanohablantes y bilingües.",
-      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-07: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
+      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-07: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed. 2026-12-24 (approved by Alexandra): hidden 2026-12-24, 2026-12-31: library closed Dec 24, 25 and Jan 1; Dec 31 not on the calendar."
     },
     {
       "id": 5,
@@ -150,11 +150,11 @@
       "description": "Interactive storytime with songs, movement, stories, and play for toddlers and caregivers.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org",
-      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go.",
+      "notes": "ALERT[2026-12-11]: No session listed for Friday, December 11: check with the library before you go. | skip: 2026-12-25 | skip: 2027-01-01",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hora del Cuento para Pequeños (Viernes)",
       "description_es": "Canciones interactivas, movimiento, cuentos y juego para niños pequeños y sus cuidadores los viernes por la mañana.",
-      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4). | 2026-12-15: removed the Dec 18 ALERT; the BelTib calendar now lists Friday Toddler Storytime Fri Dec 18, 10:15-10:45, Children's Room. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-08: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-15: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed."
+      "internal_notes": "2026-11-26 (Nov 26 sweep, Alexandra 'follow your recommendation'): Temp. paused: the BelTib calendar (Nov 27 - Jan 4, all pages) lists no Friday Toddler Storytime; ask the library (415-789-2665). 2026-11-30: back to Active: the library's December Kids Room newsletter lists Friday Toddler Storytime, Fridays 10:15 AM, ages 2-3 (Alexandra 'Add all'). 2026-12-08 (Dec 8 sweep Q4, Alexandra 'follow your rec'): ALERTs Dec 11 and Dec 18: not on the BelTib calendar (read to Jan 4). | 2026-12-15: removed the Dec 18 ALERT; the BelTib calendar now lists Friday Toddler Storytime Fri Dec 18, 10:15-10:45, Children's Room. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-08: not on the calendar yet, recheck next sweep. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-15: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed. 2026-12-24 (approved by Alexandra): hidden 2026-12-25, 2027-01-01: library closed Dec 24, 25 and Jan 1."
     },
     {
       "id": 6,
@@ -3547,12 +3547,12 @@
       "description": "Drop-in music jam, bring an instrument or your voice.",
       "registration": "Required",
       "website": "https://beltiblibrary.org/events",
-      "notes": "1st and 3rd Fridays of each month. Confirmed on the branch calendar: Aug 21, Sep 4, Sep 18, 2026. | skip: 2027-01-15",
+      "notes": "1st and 3rd Fridays of each month. Confirmed on the branch calendar: Aug 21, Sep 4, Sep 18, 2026. | skip: 2027-01-15 | skip: 2027-01-01",
       "location_group": "Tiburon/Belvedere",
       "event_name_es": "Hootenanny en la Biblioteca",
       "description_es": "Sesión de música informal, trae un instrumento o tu voz.",
       "id": 705,
-      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): January's only session is Fri Jan 8 (own record)."
+      "internal_notes": "2026-12-15 (Dec 15 sweep, Alexandra approved): January's only session is Fri Jan 8 (own record). 2026-12-24 (approved by Alexandra): hidden 2027-01-01: library closed Dec 24, 25 and Jan 1."
     },
     {
       "organization": "Larkspur Library",
@@ -4589,7 +4589,7 @@
       "id": 951,
       "featured": false,
       "status": "Active",
-      "notes": "skip: 2026-12-31",
+      "notes": "skip: 2026-12-31 | skip: 2026-12-24",
       "registration": "Not required",
       "website": "https://beltiblibrary.org/events",
       "indoor_outdoor": "Indoor",
@@ -4610,7 +4610,7 @@
       "description": "A weekly drop-in chess club at the library. All levels welcome.",
       "description_es": "Un club de ajedrez semanal sin inscripción en la biblioteca. Todos los niveles son bienvenidos.",
       "location_group": "Tiburon/Belvedere",
-      "internal_notes": "Added from the 2026-08-27 sweep, source #26. Runs every Thursday. The library did not publish an age range and also runs a separate teen programme at the same hour — flagged on the review row and approved. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed. 2026-12-24 (approved by Alexandra): library closes 1 PM on Dec 31."
+      "internal_notes": "Added from the 2026-08-27 sweep, source #26. Runs every Thursday. The library did not publish an age range and also runs a separate teen programme at the same hour — flagged on the review row and approved. 2026-12-15 (Dec 15 sweep, Alexandra approved): alert added for 2027-01-14: not on the calendar yet, recheck next sweep. 2026-12-21 (Alexandra asked for a recheck): January sessions are now on beltiblibrary.org/events, so the January 'No session listed' warnings were removed. 2026-12-24 (approved by Alexandra): library closes 1 PM on Dec 31. 2026-12-24 (approved by Alexandra): hidden 2026-12-24: library closed Dec 24, 25 and Jan 1."
     },
     {
       "id": 953,
@@ -4940,9 +4940,9 @@
       "description_es": "Manualidades y proyectos para estudiantes de 6º a 8º grado. No se requiere inscripción; trae a tus amigos.",
       "registration": "Not required",
       "website": "https://beltiblibrary.org/events",
-      "notes": "skip: 2026-12-31",
+      "notes": "skip: 2026-12-31 | skip: 2026-12-24",
       "location_group": "Tiburon/Belvedere",
-      "internal_notes": "Added 2026-09-03 from the weekly sweep (window Sep 4 - Oct 31), workbook daily_sweep_2026-09-03_review.xlsx, Alexandra marked Approve. Rule 11 borderline - grades 6-8 is roughly 11-14, so not strictly teen-only. Flagged as such in the workbook and Alexandra approved it. 2026-12-24 (approved by Alexandra): library closes 1 PM on Dec 31."
+      "internal_notes": "Added 2026-09-03 from the weekly sweep (window Sep 4 - Oct 31), workbook daily_sweep_2026-09-03_review.xlsx, Alexandra marked Approve. Rule 11 borderline - grades 6-8 is roughly 11-14, so not strictly teen-only. Flagged as such in the workbook and Alexandra approved it. 2026-12-24 (approved by Alexandra): library closes 1 PM on Dec 31. 2026-12-24 (approved by Alexandra): hidden 2026-12-24: library closed Dec 24, 25 and Jan 1."
     },
     {
       "id": 985,
