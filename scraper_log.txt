@@ -1,9 +1,9 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-25
-Time: 20:35:48
+Date: 2026-12-26
+Time: 15:44:10
 
-Total events in events.json: 512
-Active events: 438
+Total events in events.json: 511
+Active events: 437
 Temp. closed: 0
 
 Events by type:
@@ -14,7 +14,7 @@ Events by type:
   Grown-Ups Only!: 67
   Kids Programs: 104
   Library: 151
-  Music and Movies: 72
+  Music and Movies: 71
 
 Events by town:
   Angel Island: 8
@@ -25,7 +25,7 @@ Events by town:
   Dolores: 10
   Fairfax: 15
   Inverness: 4
-  Larkspur: 40
+  Larkspur: 39
   Marin City: 4
   Marin County: 1
   Marshall: 1

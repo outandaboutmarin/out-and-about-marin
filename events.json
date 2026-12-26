@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "events": [
     {
       "id": 1,
@@ -13121,37 +13121,6 @@
       "registration": "Sign up in advance on Kitsch + Sync's event calendar page",
       "notes": "Second Thursday of every month. Sign up in advance. Socks required in the play zone.",
       "internal_notes": "Added 2026-12-15, approved by Alexandra in chat. Source: booking page linked from kitschandsync.com/event-calendar, read 2026-12-15: Jan 14, Feb 11 and Mar 11 2027, 10:30-11:30 AM, $19, 20 spots. Partner record copied from 2105 (Dec 10). The Nov and Dec flyers said $19 includes a play pass; the booking page does not say so, so it is left out until Kitsch + Sync confirms."
-    },
-    {
-      "status": "Active",
-      "featured": false,
-      "cadence": "One-off",
-      "season_start": "",
-      "season_end": "",
-      "event_date": "2026-12-25",
-      "expires": "2026-12-25",
-      "day": "Friday",
-      "time_of_day": "Evening",
-      "time": "5:15 PM",
-      "event_name": "The Royal Ballet: The Nutcracker at The Lark",
-      "event_name_es": "El Cascanueces del Royal Ballet en The Lark",
-      "cost": "$17-$25",
-      "description": "The Royal Ballet's Nutcracker on the big screen: young Clara is whisked away to a world of enchantment on Christmas Eve.",
-      "description_es": "El Cascanueces del Royal Ballet en pantalla grande: la joven Clara es llevada a un mundo de encanto en Nochebuena.",
-      "notes": "Students 18 and under $17, seniors $24, general $25, plus a $2.25 online fee.",
-      "internal_notes": "Added 2026-12-15 from the Dec 15 sweep workbook (source #55), approved by Alexandra. New date on the showtimes calendar (Christmas Day). Not on the Holidays page yet.",
-      "organization": "The Lark Theater",
-      "venue": "The Lark Theater",
-      "type": "Music and Movies",
-      "town": "Larkspur",
-      "address": "549 Magnolia Ave, Larkspur, CA 94939",
-      "ages": "All ages",
-      "indoor_outdoor": "Indoor",
-      "active_sedentary": "Sedentary",
-      "registration": "Tickets online or at the box office",
-      "website": "https://larktheater.net/showtimes/",
-      "location_group": "Larkspur/Greenbrae/Kentfield",
-      "id": 2289
     },
     {
       "status": "Active",
