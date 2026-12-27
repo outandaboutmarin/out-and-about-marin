@@ -10,7 +10,7 @@
 | `county` value on records | `Napa` |
 | Sweep window | 8 weeks ahead of today |
 | Review workbook | `Dropbox\01. Out AND About Files\OAA maintence and content\napa_sweep_YYYY-MM-DD_review.xlsx`; also log the sweep in the Weekly Sweep Log tab of `Napa_Live_Music_Tracker_v2.xlsx` (same folder; read its Sweep Learnings tab first) |
-| Source count | 30 |
+| Source count | 32 |
 
 
 ## Sources
@@ -37,11 +37,14 @@
 18. **Girard Winery** — `girardwinery.com/events/` (select Saturdays only).
 19. **RO Restaurant & Lounge** — `rorestaurantandlounge.com/`.
 20. **Bardessono** — `bardessono.com/dining.htm`. Monitor only, for a Lucy music announcement (see Reference: excluded venues).
-21. **Visit Napa Valley outdoor concerts guide** — `visitnapavalley.com/blog/post/outdoor-concerts-in-the-napa-valley/` (season overview; a guide, not a venue).
+21. **Visit Napa Valley outdoor concerts guide** — `visitnapavalley.com/blog/post/outdoor-concerts-in-the-napa-valley/` (season overview; a guide, not a venue). The yearly **Napa Lighted Art Festival** (January to February) is on `visitnapavalley.com/events/annual-events/napa-lighted-art-festival/`.
 22. **Brannan Center** — `brannancenter.org/events` (added 2026-09-26). 1407 3rd St, Calistoga: concerts and the Kids Rock U music class. The listing renders fully in the browser; each event page gives the real start time and member price (sthelena.com mirrors it but shows pre-concert-talk times).
 23. **Clif Family Winery** — 709 Main St, St. Helena; Wednesday street food with patio music 4–7 PM. Its own site timed out and 404'd on 2026-09-26, so use its sthelena.com listings (source 5).
 24. **Ronnie's Awesome List** — `ronniesawesomelist.com/theawesomelist` (the old `/ronnies-awesome-list` URL 404s since Sep 2026).
 25. **Merryvale Vineyards** — `merryvale.com/events/`. **JS-rendered; needs real Chrome (tier 3).** Rendered EMPTY on 2026-09-06 and 2026-09-26; Merryvale posts its Music on the Terrace dates to sthelena.com (source 5), so use those. Phone 877-887-7763. **2026-10-29: real Chrome read it fine** (holiday dinner and 2027 trivia only).
+
+31. **Nimbus Arts class calendar** — `canvas.nimbusarts.org/classes` (added 2026-12-26, Alexandra). Script-built: use the in-app browser; the `/calendar` page only shows titles, `/classes` shows every date, age and price. Single-visit kids' and family workshops here never reach sthelena.com. Address is 649 Main St, St. Helena (sthelena.com wrongly says 1007); Napa classes are at 101 S Coombs St or 530 3rd St. Multi-week sign-up courses and U-Paint Pottery were declined 2026-12-26.
+32. **The Village Calistoga** — `villagecalistoga.com/whats-happening` (added 2026-12-26, Alexandra). Script-built: use the in-app browser. Confirm times on the booking pages at `shop.villagecalistoga.com/product/...`, which are right when the two differ. Sensory Session and After School Club are held as Weekly records.
 
 ### Monthly (not every sweep)
 

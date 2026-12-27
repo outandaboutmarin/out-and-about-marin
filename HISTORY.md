@@ -1525,3 +1525,11 @@ publishing** — there is no staging.
 - **Nine one-offs added (2366-2374)** from the Belvedere-Tiburon calendar (source #26, read to Feb 28), approved by Alexandra: Afterschool Lounge Jan 20 and 27, Hootenanny Jan 22, Ukulele Jam Jan 22, French Storytime Jan 27, THE HANGOUT! Jan 27, Puzzle Swap Jan 30, Zebra Day storytime Jan 31, Teddy Bear Tea Feb 27 (tickets Jan 12, price not published).
 - **Corrections:** Ukulele Jam 985 skips Jan 15; Baby Bounce 1 and Mosaic Monday 180 skip Jan 18 (closed, MLK Day); Chess Club 951 and THURS-DIY 984 skip Dec 31 (closes 1 PM). On Dec 21 the outdated January 'No session listed' warnings came off seven records.
 - Phone inbox (Dec 21-24) applied to open_items.md and emptied; the three scheduled posts' slides copied to Dropbox.
+
+## 2026-12-26 (desktop): Napa sweep Dec 27 - Jan 31 processed
+
+- `napa_sweep_2026-12-26_review.xlsx`, 32 sources read, attestation complete. **19 added (2407-2425)**: First Day Hike, EcoFitness Hike (now Monthly, replaces expired 2072), Brannan Center x4, five Nimbus workshops, Napa Lighted Art Festival (two Weekly rows, 2412/2414, Jan 16 - Feb 14), Merryvale trivia Jan 22, Beringer Lunar New Year, The Village's Sensory Session and After School Club, Teen Wednesdays, re:fresh.
+- 2338 became the weekly Teen Tuesdays listing (to Mar 2); 2339/2340 Inactive. 518 and 519 (The Saint) Temp. paused. 833 skips Jan 1.
+- All 8 record fixes applied: balloon drop 2063 ends 12:30 PM, rink 1847 opens 11 AM, Nimbus address 649 Main St, 2337 retitled, market link 2073/2074.
+- **Season trap:** the app matches `season_start`/`season_end` by whole week and in the year of that week's Monday. A mid-week start needs `skip:` dates (2412/2414), and a Jan 1-3 half of a split season never renders (1848), so 1847's `expires` now runs to 2027-01-03.
+- Held: Sock Monkey Workshop (Nimbus page gives two locations). Sources 31 (Nimbus) and 32 (The Village Calistoga) added to `sources/napa.md`.

@@ -1081,6 +1081,8 @@ Read this first, then the sections above as needed.
 
 **Desktop session 2026-12-24 (sweep Dec 25 - Jan 4)**: `events.json` is **528 events, max id 2406**. 32 added (2375-2406), holiday closures and record fixes applied; Social Klub January events are partner records 2377-2380. Marin Mommies per-day addresses no longer work (source #2 rewritten); source #57 Calendar Larkspur added. Holiday weekend #4 slides corrected before posting. Follow-ups are in `open_items.md` item 58.
 
+**Desktop session 2026-12-26 (Napa sweep Dec 27 - Jan 31)**: `events.json` is **530 events, max id 2425**. 19 Napa events added (2407-2425), all 8 record fixes applied, Napa source list now 32. Details in HISTORY.md, "2026-12-26 (desktop)".
+
 **Phone session 2026-12-21 to 12-24**: `events.json` is **487 events, max id 2365** (the nightly cleanup removes past one-offs). Added Noon Year's Eve at BADM 2365; Sausalito Gingerbread row removed from Holiday Happenings (build 2026-12-24.1); Instagram scheduled: Holiday Weekend #4 Thu Dec 24 4 PM (483773872), winter break rainy-day Sat Dec 26 5 PM (483785544), "Happy Noon Year, little ones!" Sun Dec 27 5 PM (483821141, alarm clock cover). Details in HISTORY.md, "2026-12-21 to 2026-12-24 (phone session, continued)".
 
 **Phone session 2026-12-20 to 12-21**: `events.json` is **504 events, max id 2363**. Emperor Tides slides on Resources until Dec 27 (`da6fda3`); Thursday farmers market moved to Wed Dec 23 (2363, ALERT on 65, `7d154f9`); Metta Reel v17 (her own voice) rejected as janky, directions A-E offered (recommended A + B), waiting on her choice; Mart pony rides Dec 27 and Little Village Marin playdate not added. Details in HISTORY.md, "2026-12-20 to 2026-12-21 (phone session, continued)".
