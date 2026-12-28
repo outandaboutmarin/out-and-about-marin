@@ -16649,6 +16649,37 @@
       "location_group": "Calistoga",
       "event_date": "2027-01-24",
       "time_of_day": "Afternoon"
+    },
+    {
+      "season_start": "",
+      "season_end": "",
+      "status": "Active",
+      "featured": false,
+      "event_date": "2027-01-09",
+      "expires": "2027-01-09",
+      "notes": "Before the store opens. Buy gear the same day and get a $50 Milkweed gift card.",
+      "town": "Mill Valley",
+      "location_group": "Mill Valley",
+      "organization": "Milkweed Kids",
+      "venue": "Milkweed Kids",
+      "address": "12 Miller Ave, Mill Valley, CA 94941",
+      "event_name": "Gear Demo Day @ Milkweed",
+      "event_name_es": "Día de demostración de equipo @ Milkweed",
+      "type": "Community Event",
+      "day": "Saturday",
+      "time": "9:00 AM",
+      "time_of_day": "Morning",
+      "ages": "Expecting and new parents",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "description": "A full demo of Milkweed's car seats and strollers before the store opens, so expecting and new parents can try the gear hands-on and ask questions. Buy gear the same day and get a $50 Milkweed gift card.",
+      "description_es": "Una demostración completa de las sillas de auto y carriolas de Milkweed antes de que abra la tienda, para que los futuros y nuevos padres prueben el equipo y hagan preguntas. Si compras equipo ese mismo día, recibes una tarjeta de regalo de Milkweed de $50.",
+      "registration": "Not required",
+      "website": "https://www.instagram.com/milkweedmillvalley/",
+      "internal_notes": "Added 2026-12-28 from a phone session at Alexandra's request ('Just add gear day'), from Milkweed's own Instagram January flyer ('What's happening at Milkweed: January'): Sat 9, Gear Demo Day, 9 AM, free, full demo of car seats and strollers before the store opens, purchase gear same day and receive a $50 Milkweed gift card. Jan 9 2027 is a Saturday. No end time given. A store promotion (flagged to Alexandra as adult/sales-focused; she approved). Same flyer: Music with Megan Jan 2 and 16 already covered by 1353; Little Folkies Fri Jan 15/22/29 ($35/class or $330 semester) not added at her call.",
+      "id": 2426
     }
   ]
 }
