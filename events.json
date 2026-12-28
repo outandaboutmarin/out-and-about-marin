@@ -2768,11 +2768,11 @@
       "description": "Free hands-on DIY workshop for kids ages 5–12. Each child builds a take-home wood project with all tools and materials provided, and gets a Kids Workshops apron, an achievement pin, and a certificate. A different take-home project each month (e.g., Goalie Game in June, Go Kart in July). Held the first Saturday of each month, drop in anytime 9 a.m.–noon, while supplies last. A parent or guardian should help their child. Registration recommended to reserve a kit.",
       "registration": "Not required",
       "website": "https://www.homedepot.com/c/kids-workshop",
-      "notes": "First Saturday of each month, 9 a.m.–noon. Free; supplies are limited, so registration is recommended to reserve a kit: homedepot.com/workshops. San Rafael store #657. An extra workshop is also held November 21, 2026. 2026 themes (project varies monthly): Feb 7 Penguin Mailbox; Mar 7 Leprechaun Trap; Apr 4 Farm Planter; May 2 Keepsake Box; Jun 6 Goalie Game; Jul 4 Go Kart; Aug 1 Rocket Game; Sep 5 School Bus Organizer; Oct 3 Witch Candy Box; Nov 7 Dump Truck; Dec 5 Holiday Train; Jan 2 2027 Claw Machine Bank.",
+      "notes": "First Saturday of each month, 9 AM–noon. Free; supplies are limited, so register to reserve a kit.",
       "location_group": "San Rafael",
       "event_name_es": "Taller de manualidades para niños @ Home Depot",
       "description_es": "Taller práctico y gratuito de bricolaje para niños de 5 a 12 años. Cada niño construye un proyecto de madera para llevar a casa, con todas las herramientas y materiales incluidos, y recibe un delantal, un pin de logro y un certificado. Cada mes hay un proyecto diferente (por ejemplo, Goalie Game en junio, Go Kart en julio). Se realiza el primer sábado de cada mes; pueden llegar en cualquier momento de 9 a. m. a mediodía, hasta agotar existencias. Un padre o tutor debe ayudar al niño. Se recomienda registrarse para reservar un kit.",
-      "internal_notes": "Title changed 2026-12-01 at Alexandra's request (was 'Kids Workshop')."
+      "internal_notes": "Title changed 2026-12-01 at Alexandra's request (was 'Kids Workshop'). Notes tidied 2026-12-28 at Alexandra's request: removed the past 2026 project list, the store number and the Nov 21, 2026 extra (passed). An extra 2027 workshop on Sat Nov 20, 2027 appears on an Illinois Kids Club flyer (third party): add it as a dated one-off nearer the time after confirming on homedepot.com."
     },
     {
       "id": 436,
@@ -16680,6 +16680,38 @@
       "website": "https://www.instagram.com/milkweedmillvalley/",
       "internal_notes": "Added 2026-12-28 from a phone session at Alexandra's request ('Just add gear day'), from Milkweed's own Instagram January flyer ('What's happening at Milkweed: January'): Sat 9, Gear Demo Day, 9 AM, free, full demo of car seats and strollers before the store opens, purchase gear same day and receive a $50 Milkweed gift card. Jan 9 2027 is a Saturday. No end time given. A store promotion (flagged to Alexandra as adult/sales-focused; she approved). Same flyer: Music with Megan Jan 2 and 16 already covered by 1353; Little Folkies Fri Jan 15/22/29 ($35/class or $330 semester) not added at her call.",
       "id": 2426
+    },
+    {
+      "id": 2427,
+      "organization": "The Home Depot",
+      "venue": "The Home Depot — Napa",
+      "event_name": "Kids Craft Workshop @ Home Depot",
+      "type": "Kids Programs",
+      "day": "Saturday",
+      "time": "9:00 AM – 12:00 PM",
+      "time_of_day": "Morning",
+      "town": "Napa",
+      "address": "225 Soscol Ave, Napa, CA 94559",
+      "ages": "5–12 yrs",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Both",
+      "cadence": "Monthly",
+      "season_start": "",
+      "season_end": "",
+      "event_date": "",
+      "expires": "",
+      "status": "Active",
+      "featured": false,
+      "description": "Free hands-on DIY workshop for kids ages 5–12. Each child builds a take-home wood project with all tools and materials provided, and gets a Kids Workshops apron, an achievement pin, and a certificate. A different take-home project each month (e.g., Goalie Game in June, Go Kart in July). Held the first Saturday of each month, drop in anytime 9 a.m.–noon, while supplies last. A parent or guardian should help their child. Registration recommended to reserve a kit.",
+      "registration": "Not required",
+      "website": "https://www.homedepot.com/c/kids-workshop",
+      "notes": "First Saturday of each month, 9 AM–noon. Free; supplies are limited, so register to reserve a kit.",
+      "location_group": "Napa",
+      "event_name_es": "Taller de manualidades para niños @ Home Depot",
+      "description_es": "Taller práctico y gratuito de bricolaje para niños de 5 a 12 años. Cada niño construye un proyecto de madera para llevar a casa, con todas las herramientas y materiales incluidos, y recibe un delantal, un pin de logro y un certificado. Cada mes hay un proyecto diferente (por ejemplo, Goalie Game en junio, Go Kart en julio). Se realiza el primer sábado de cada mes; pueden llegar en cualquier momento de 9 a. m. a mediodía, hasta agotar existencias. Un padre o tutor debe ayudar al niño. Se recomienda registrarse para reservar un kit.",
+      "internal_notes": "Added 2026-12-28 from a phone session at Alexandra's request ('yes add Napa'), copied from Marin record 435. Napa store #6652 page (homedepot.com/l/Napa/CA/Napa/94559/6652, read 2026-12-28) says the Kids Workshop (claw machine bank) is on January 2nd, 9 to 12 noon or while supplies last. Prompted by an Illinois Kids Club flyer reposted by a Napa account (first Saturday monthly; extra Nov 20, 2027).",
+      "county": "Napa"
     }
   ]
 }
