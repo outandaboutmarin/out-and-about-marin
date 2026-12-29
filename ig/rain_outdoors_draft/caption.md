@@ -12,7 +12,7 @@ Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v10 (current: v
 
 When life gives you lemons, make lemonade. When Marin gives you rain, go outside! Pull on the rain boots: salmon swimming upstream, waterfalls that only run after a storm, misty redwoods and puddles made for stomping.
 
-14 outdoor spots across Southern, Central and Northern Marin that are even better in the wet. Save this for the next drizzle, and send it to your puddle-jumping crew 💙
+Check out these spots for puddle-jumping with your littles! 14 of them across Southern, Central and Northern Marin, all even better in the wet. Save this for the next drizzle, and send it to your puddle-jumping crew 💙
 
 Raincation inspo from @mjazzy and @candaceinseason.
 
