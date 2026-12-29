@@ -17,3 +17,10 @@ def ART():
             f'<g transform="translate(800,60) scale(1.1)">{boot(0)}</g>'
             f'<g transform="translate(905,700) rotate(-14) scale(1.25)">{LEMON}</g>'
             +drop(470,470)+drop(990,470)+drop(1045,620)+drop(560,640)+drop(1000,860)+drop(700,960,.8))
+
+def ART_BAND():
+    # v9: the same flat gray shapes, sized for v7's art band (about 1000 x 400)
+    return (f'<g transform="translate(70,96) scale(.95)">{boot(-10)}</g>'
+            f'<g transform="translate(360,80) scale(.95)">{boot(0)}</g>'
+            f'<g transform="translate(790,250) rotate(-8) scale(.9)">{LEMON}</g>'
+            +drop(150,-40,.8)+drop(330,-20,.8)+drop(640,-50,.8)+drop(860,20,.8)+drop(940,120,.8)+drop(620,140,.8))
