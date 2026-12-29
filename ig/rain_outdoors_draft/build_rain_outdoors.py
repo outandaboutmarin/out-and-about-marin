@@ -28,9 +28,9 @@ WEST=[("Muir Beach|A cove, a lagoon and Redwood Creek","Muir Beach","Steps from 
 ("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas","Short creekside path"),
 ("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas","~2 mi loop")]
 NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rain","Novato","~1.5 mi round trip"),
-("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato","~1 mi loop"),
-("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato","~2 mi out and back"),
-("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato","Short lakeside paths"),
+("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato","~2.5 mi loop"),
+("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato","Flat, up to ~3.8 mi"),
+("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato","~1.7 mi loop"),
 ("Deer Island Open Space|A gentle loop above the wetlands","Novato","~1.8 mi loop")]
 def listslide(meta,title,rows,page):
     trs="".join(f'<tr><td class="n">{n.split("|")[0]}<span class="what">{html.escape(n.split("|")[1])}</span></td><td class="w">{html.escape(w)}<span class="what">{html.escape(d)}</span></td></tr>' for n,w,d in rows)

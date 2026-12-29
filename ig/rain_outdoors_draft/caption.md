@@ -6,7 +6,7 @@ No safety slide or line (Alexandra 2026-12-29). Spots chosen by Claude from her 
 
 Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v10 (current: v2 layout, kicker "Raincation guide!" (list slides: "Raincation guide"), flat yellow boots and lemon), v9 (v7 layout with the gray v8 art), v8 (gray silhouettes in the Nov 22 umbrella style; kicker "Lemons? Make lemonade.", headline "Rain's in. Boots on. Go outside."). Set VERSION in the builder.
 
-(Credit handles: @em_jazzzy confirmed by Alexandra 2026-12-29. @candaceinseason is still as heard from her voice message: CONFIRM before posting.)
+(Credit handles: @em_jazzzy confirmed by Alexandra 2026-12-29. @candaceinseason confirmed by Alexandra 2026-12-29.)
 
 ## Caption
 
