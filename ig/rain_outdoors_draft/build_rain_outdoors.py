@@ -36,21 +36,23 @@ def listslide(meta,title,rows,page):
 <div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
 <div class="page">{page} / 5</div></div>'''
 
-def boot(x,y,c="#E0574F",dark="#B23A35"):
-    # kids' rain boot: flared shaft, round toe, chunky treaded sole, pull-on loop handles
+def boot(x,y,c="#F7C51E",dark="#C9960A"):
+    # classic kids' rain boot: bright yellow, pull-on handle holes at the top, rounded toe cap, chunky sole
     return f'''<g transform="translate({x},{y}) scale(.8)">
-<path d="M58 4 C58 -40 108 -40 108 4" fill="none" stroke="{dark}" stroke-width="11" stroke-linecap="round"/>
-<path d="M-6 0 L112 0 L104 128 Q110 150 142 156 C182 164 192 186 190 206 L2 206 L6 130 Z" fill="{c}" stroke="{dark}" stroke-width="5" stroke-linejoin="round"/>
-<rect x="-10" y="-6" width="126" height="22" rx="9" fill="#F4F1EA" opacity=".9"/>
-<path d="M22 36 L18 150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".45"/>
-<rect x="-4" y="200" width="200" height="26" rx="11" fill="{dark}"/>
-<path d="M18 226 v-8 M48 226 v-8 M78 226 v-8 M108 226 v-8 M138 226 v-8 M168 226 v-8" stroke="#7E2723" stroke-width="5"/>
+<path d="M4 6 C-30 6 -30 46 4 46" fill="none" stroke="{dark}" stroke-width="10" stroke-linecap="round"/><path d="M100 6 C134 6 134 46 100 46" fill="none" stroke="{dark}" stroke-width="10" stroke-linecap="round"/>
+<path d="M0 0 L104 0 L100 128 Q106 150 140 156 C180 164 192 186 190 206 L4 206 L6 130 Z" fill="{c}" stroke="{dark}" stroke-width="5" stroke-linejoin="round"/>
+<path d="M2 14 L102 14" stroke="{dark}" stroke-width="5"/>
+
+<path d="M112 160 C160 160 186 180 188 202 L120 202 Q112 182 112 160Z" fill="{dark}" opacity=".35"/>
+<path d="M24 56 L20 150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".5"/>
+<rect x="-2" y="200" width="198" height="26" rx="11" fill="#2C3A5E"/>
+<path d="M18 226 v-8 M48 226 v-8 M78 226 v-8 M108 226 v-8 M138 226 v-8 M168 226 v-8" stroke="#0E1C40" stroke-width="5"/>
 </g>'''
 def art():
     rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,140),(960,80),(1010,200),(740,260),(990,330),(660,380)])
     lemon=f'''<g transform="translate(870,270) rotate(-20) scale(.85)"><ellipse rx="120" ry="88" fill="{LEMON}"/><path d="M-120 0 q-22 -6 -26 0 q4 6 26 0 M120 0 q22 -6 26 0 q-4 6 -26 0" fill="{LEMON}"/>
 <path d="M2 -84 C0 -104 -8 -122 -22 -140" fill="none" stroke="#6B4A2E" stroke-width="9" stroke-linecap="round"/><path d="M-10 -118 q36 -46 90 -36 q-30 46 -90 36z" fill="{PINE}"/><path d="M-10 -118 q40 -20 80 -32" fill="none" stroke="#2E5242" stroke-width="3"/><path d="M-14 -126 q-44 -30 -86 -12 q34 34 86 12z" fill="#5B8A73"/></g>'''
-    return rain+lemon+boot(470,252)+boot(605,262)
+    return rain+lemon+'<ellipse cx="610" cy="446" rx="190" ry="16" fill="#3A4A72" opacity=".8"/>'+boot(462,252)+boot(612,262)
 cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <svg style="position:absolute;inset:0" width="1080" height="1350">{art()}</svg>
 <div style="position:relative;margin-top:60px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
