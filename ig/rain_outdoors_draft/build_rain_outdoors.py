@@ -4,7 +4,7 @@ src=open('../holiday_weekend_dec25/build_holiday_weekend.py',encoding='utf-8').r
 exec(src[src.index('NAVY='):src.index('ALLW=')],globals())
 exec(src[src.index('def flake'):src.index('def dayslide')].replace('CSS=f','CSS0=f'),globals())
 end=re.search(r"brand2=.*?end=f'''(.*?)'''",src,re.S).group(1)
-T=5
+T=6
 end=eval("f'''"+end+"'''",{**globals(),'brand2':'Out<small>AND</small>About Marin'})
 LEMON="#E9C34A"
 CSS=CSS0+"""
@@ -16,12 +16,16 @@ SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valle
 ("Old Mill Park|Redwoods, a rushing creek and, some winters, salmon","Mill Valley"),
 ("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley"),
 ("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito"),
-("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach")]
-CENTRAL=[("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas"),
-("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas"),
+("Schoonmaker Beach|A little bay beach for puddles and pebbles","Sausalito")]
+CENTRAL=[("Dawn Falls|A creekside redwood trail to a rain-fed waterfall","Larkspur"),
+("China Camp State Park|Shoreline, marsh birds and muddy trails","San Rafael"),
+("Phoenix Lake|A flat loop around a brimming lake","Ross"),
+("Cascade Falls|A short walk to a waterfall that roars after rain","Fairfax")]
+WEST=[("Muir Beach|A cove, a lagoon and Redwood Creek","Muir Beach"),
+("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach"),
 ("Roy's Redwoods|A quiet redwood grove and meadow","San Geronimo"),
-("Cascade Falls|A short walk to a waterfall that roars after rain","Fairfax"),
-("Phoenix Lake|A flat loop around a brimming lake","Ross")]
+("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas"),
+("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas")]
 NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rain","Novato"),
 ("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato"),
 ("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato"),
@@ -36,7 +40,7 @@ def listslide(meta,title,rows,page):
 <div class="dayhead"><div class="badge"><b>SPOTS</b><span>{len(rows)}</span></div><div><div class="meta">{meta}</div><div class="region">{title}</div></div></div>
 <table>{trs}</table>
 <div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
-<div class="page">{page} / 5</div></div>'''
+<div class="page">{page} / 6</div></div>'''
 
 from rain_art import LEMON, BOOT  # v6 art
 from rain_art_v7 import ART as ART7  # v7 art (current)
@@ -56,9 +60,9 @@ cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule"></div>
-<div class="sub" style="font-size:46px;line-height:1.3">16 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:46px;line-height:1.3">20 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
-<div class="page">1 / 5</div></div>'''
+<div class="page">1 / 6</div></div>'''
 cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div style="position:relative;margin-top:10px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
 <svg style="position:absolute;left:0;top:150px" width="1080" height="450"><g transform="translate(40,80) scale(.96)">{ART7()}</g></svg>
@@ -67,9 +71,9 @@ cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:64px;line-height:1.18;opacity:.95;margin-top:22px">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:100px;margin-top:20px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule" style="margin:30px 0"></div>
-<div class="sub" style="font-size:44px;line-height:1.3">16 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:44px;line-height:1.3">20 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
-<div class="page">1 / 5</div></div>'''
+<div class="page">1 / 6</div></div>'''
 cover8=f'''<div class="slide dark cover">
 <svg style="position:absolute;inset:0" width="1080" height="1350">{ART8()}</svg>
 <div class="brand" style="position:absolute;left:78px;top:72px;font-size:78px;letter-spacing:-.5px">Out <small style="font-size:46px;letter-spacing:2px">AND</small> About Marin</div>
@@ -78,11 +82,12 @@ cover8=f'''<div class="slide dark cover">
 <div style="position:absolute;left:78px;top:1068px;width:200px;height:4px;background:#F4F1EA"></div>
 <div class="sub" style="position:absolute;left:78px;top:1100px;font-size:54px;line-height:1.2">Your rainy-day outdoor plan</div>
 <div class="kicker" style="position:absolute;left:78px;top:1232px;font-size:44px;letter-spacing:7px;opacity:.85">Swipe for ideas</div>
-<div class="page" style="right:68px;bottom:62px;font-size:44px;opacity:.9">1 / 5</div></div>'''
+<div class="page" style="right:68px;bottom:62px;font-size:44px;opacity:.9">1 / 6</div></div>'''
 cover9=cover7.replace(ART7(),ART9())
 cover10=cover6.replace(art(),ART10())
 cover={6:cover6,7:cover7,8:cover8,9:cover9,10:cover10}[VERSION]
-slides=[cover,listslide("MILL VALLEY · SAUSALITO · STINSON","Southern Marin",SOUTH,2),
- listslide("LAGUNITAS · FAIRFAX · ROSS","Central Marin",CENTRAL,3),
- listslide("NOVATO","Northern Marin",NORTH,4),end]
+slides=[cover,listslide("MILL VALLEY · SAUSALITO","Southern Marin",SOUTH,2),
+ listslide("LARKSPUR · SAN RAFAEL · ROSS · FAIRFAX","Central Marin",CENTRAL,3),
+ listslide("MUIR BEACH · STINSON · LAGUNITAS","West Marin",WEST,4),
+ listslide("NOVATO","Northern Marin",NORTH,5),end]
 open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
