@@ -1558,3 +1558,7 @@ publishing** — there is no staging.
 - **Reading tips:** Metta's live schedule is public JSON, one week per request: `mettayoga.marianatek.com/api/customer/v1/classes?min_start_date=&max_start_date=&page_size=200` (max 7 days). Glofox's day view can show the previous day's class for a moment: wait and re-read before reporting a change.
 - **Listings fixed:** 2241 linked to a book club (event 2812); now the hike's own page. 2267 has its time (11 AM - 2 PM), email RSVP and what to bring. Holiday weekend #5 scheduled Thu Dec 31, 4 PM (492923841).
 - **Privacy:** sponsor terms removed from the public files at Alexandra's request; they now live only in the private sponsor workbook. Rule added to CLAUDE.md.
+
+## 2026-12-29 (desktop): sponsor invoicing
+
+- Invoicing tracker set up; see the sponsor folder in Dropbox. Next steps are in `open_items.md` item 22. Nothing private is recorded here (privacy rule in CLAUDE.md).
