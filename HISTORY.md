@@ -1545,3 +1545,6 @@ publishing** — there is no staging.
   - "Miller Grove", from her first list, was never identified and is not on the slides.
 - Health 2026-12-29: 521 events, max id 2427; notes, bilingual, location and pill lints 0; duplicate scan 5 findings, none new (e.g. 2308 vs 175, Bolinas Jan 9); `check_docs.py` clean.
 
+## 2026-12-29 (desktop, phone sync)
+
+- Phone inbox applied. The Cave's two rows added to the adventure sheet and `adventure_io.py` (sheet Program `Sunday Open Gym`, mapped to Open Gym); rebuild gives the same 26 places. Raincation slides and builder copied to Dropbox `Instagram slides\raincation_dec29`.

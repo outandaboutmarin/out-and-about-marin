@@ -54,6 +54,7 @@ CATEGORY = {
     "Tumbling Tots open gym": "Open Gym",
     "Toddler Open Gym": "Open Gym",
     "Open Gym": "Open Gym",
+    "Sunday Open Gym": "Open Gym",
     "Museum": "Museum/Attraction",
 }
 CATEGORY_ES = {
@@ -83,6 +84,14 @@ ALL_DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 # checked against the place's own website on 2026-10-22 and the sheet was out
 # of date. Places with no `hours` here matched their website that day.
 OVERRIDES = {
+    # Added from a phone session 2026-12-28 (Alexandra); Sunday gymnastics open gym, from inthecave.com/open-gym.
+    # The Sunday evening parkour open gym is 13+ and left out.
+    "the-cave-corte-madera": dict(
+        days=["Sun"],
+        hoursEs="Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)"),
+    "the-cave-san-rafael": dict(
+        days=["Sun"],
+        hoursEs="Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)"),
     # Added from a phone session 2026-11-19 (Alexandra) from realjumpcity.com/park-locations/san-rafael;
     # the sheet needs a row named exactly "Jump! City San Rafael".
     "jump-city-san-rafael": dict(
@@ -190,6 +199,8 @@ AGES = {
     "flying-dutchman-gymnastics": "0 to 4 (toddler session), then all ages",
 }
 AGES_ES = {
+    "the-cave-corte-madera": "6 años en adelante",
+    "the-cave-san-rafael": "6 años en adelante",
     "jump-city-san-rafael": "Niños de al menos 24 pulgadas (61 cm) de estatura",
     "the-social-klub": "0 a 7 años",
     "little-marin": "9 meses a 6 años",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "places": [
     {
       "id": "the-social-klub",
@@ -451,6 +451,58 @@
       "lastVerified": "2026-11-19"
     },
     {
+      "id": "the-cave-corte-madera",
+      "name": "The Cave (Corte Madera)",
+      "program": "Sunday Open Gym",
+      "category": "Open Gym",
+      "categoryEs": "Gimnasio abierto",
+      "town": "Corte Madera",
+      "locationGroup": "Marin/Corte Madera",
+      "region": "Marin",
+      "days": [
+        "Sun"
+      ],
+      "hours": "Sun 9 to 11am (gymnastics open gym, ages 6+)",
+      "hoursEs": "Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)",
+      "address": "412 Tamal Plaza, Corte Madera, CA 94925",
+      "ages": "6 and up",
+      "agesEs": "6 años en adelante",
+      "cost": "$32.70 drop-in",
+      "booking": "Drop-in; create an account on The Cave's website first (adults sign the waiver)",
+      "indoorOutdoor": "Indoor",
+      "phone": "(415) 927-1630",
+      "website": "https://www.inthecave.com/open-gym/?mks=outabout",
+      "description": "Sunday morning open gym: kids 6 and up get the run of the whole gymnastics floor, with vault, tumble track, trampoline, beams, bars, spring floor and plenty of mats. Come to practice skills or just play with friends.",
+      "descriptionEs": "Gimnasio abierto los domingos por la mañana: los niños de 6 años en adelante pueden usar todo el piso de gimnasia, con salto, pista de tumbling, trampolín, vigas, barras, piso elástico y muchas colchonetas. Ven a practicar o simplemente a jugar con amigos.",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "the-cave-san-rafael",
+      "name": "The Cave (San Rafael)",
+      "program": "Sunday Open Gym",
+      "category": "Open Gym",
+      "categoryEs": "Gimnasio abierto",
+      "town": "San Rafael",
+      "locationGroup": "Marin/San Rafael",
+      "region": "Marin",
+      "days": [
+        "Sun"
+      ],
+      "hours": "Sun 9 to 11am (gymnastics open gym, ages 6+)",
+      "hoursEs": "Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)",
+      "address": "25 Dodie St, San Rafael, CA 94901",
+      "ages": "6 and up",
+      "agesEs": "6 años en adelante",
+      "cost": "$32.70 drop-in",
+      "booking": "Drop-in; create an account on The Cave's website first (adults sign the waiver)",
+      "indoorOutdoor": "Indoor",
+      "phone": "(415) 927-1630",
+      "website": "https://www.inthecave.com/open-gym/?mks=outabout",
+      "description": "Sunday morning open gym: kids 6 and up get the run of the whole gymnastics floor, with vault, tumble track, trampoline, beams, bars, spring floor and plenty of mats. Come to practice skills or just play with friends.",
+      "descriptionEs": "Gimnasio abierto los domingos por la mañana: los niños de 6 años en adelante pueden usar todo el piso de gimnasia, con salto, pista de tumbling, trampolín, vigas, barras, piso elástico y muchas colchonetas. Ven a practicar o simplemente a jugar con amigos.",
+      "lastVerified": "2026-12-28"
+    },
+    {
       "id": "children-s-museum-of-sonoma-county",
       "name": "Children's Museum of Sonoma County",
       "program": "Museum admission",
@@ -718,58 +770,6 @@
       "description": "A family railroad park in Sonoma since 1958. Ride the small-scale train through the park, then try the classic amusement rides. You pay by the ride, so a short visit is easy.",
       "descriptionEs": "Un parque familiar con tren en Sonoma desde 1958. Den un paseo en el tren a escala por el parque y luego prueben los juegos mecánicos clásicos. Se paga por viaje, así que una visita corta es fácil.",
       "lastVerified": "2026-10-25"
-    },
-    {
-      "id": "the-cave-corte-madera",
-      "name": "The Cave (Corte Madera)",
-      "program": "Sunday Open Gym",
-      "category": "Open Gym",
-      "categoryEs": "Gimnasio abierto",
-      "town": "Corte Madera",
-      "locationGroup": "Marin/Corte Madera",
-      "region": "Marin",
-      "days": [
-        "Sun"
-      ],
-      "hours": "Sun 9 to 11am (gymnastics open gym, ages 6+)",
-      "hoursEs": "Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)",
-      "address": "412 Tamal Plaza, Corte Madera, CA 94925",
-      "ages": "6 and up",
-      "agesEs": "6 años en adelante",
-      "cost": "$32.70 drop-in",
-      "booking": "Drop-in; create an account on The Cave's website first (adults sign the waiver)",
-      "indoorOutdoor": "Indoor",
-      "phone": "(415) 927-1630",
-      "website": "https://www.inthecave.com/open-gym/?mks=outabout",
-      "description": "Sunday morning open gym: kids 6 and up get the run of the whole gymnastics floor, with vault, tumble track, trampoline, beams, bars, spring floor and plenty of mats. Come to practice skills or just play with friends.",
-      "descriptionEs": "Gimnasio abierto los domingos por la mañana: los niños de 6 años en adelante pueden usar todo el piso de gimnasia, con salto, pista de tumbling, trampolín, vigas, barras, piso elástico y muchas colchonetas. Ven a practicar o simplemente a jugar con amigos.",
-      "lastVerified": "2026-12-28"
-    },
-    {
-      "id": "the-cave-san-rafael",
-      "name": "The Cave (San Rafael)",
-      "program": "Sunday Open Gym",
-      "category": "Open Gym",
-      "categoryEs": "Gimnasio abierto",
-      "town": "San Rafael",
-      "locationGroup": "Marin/San Rafael",
-      "region": "Marin",
-      "days": [
-        "Sun"
-      ],
-      "hours": "Sun 9 to 11am (gymnastics open gym, ages 6+)",
-      "hoursEs": "Dom 9 a 11 a. m. (gimnasio abierto de gimnasia, desde 6 años)",
-      "address": "25 Dodie St, San Rafael, CA 94901",
-      "ages": "6 and up",
-      "agesEs": "6 años en adelante",
-      "cost": "$32.70 drop-in",
-      "booking": "Drop-in; create an account on The Cave's website first (adults sign the waiver)",
-      "indoorOutdoor": "Indoor",
-      "phone": "(415) 927-1630",
-      "website": "https://www.inthecave.com/open-gym/?mks=outabout",
-      "description": "Sunday morning open gym: kids 6 and up get the run of the whole gymnastics floor, with vault, tumble track, trampoline, beams, bars, spring floor and plenty of mats. Come to practice skills or just play with friends.",
-      "descriptionEs": "Gimnasio abierto los domingos por la mañana: los niños de 6 años en adelante pueden usar todo el piso de gimnasia, con salto, pista de tumbling, trampolín, vigas, barras, piso elástico y muchas colchonetas. Ven a practicar o simplemente a jugar con amigos.",
-      "lastVerified": "2026-12-28"
     }
   ]
 }
