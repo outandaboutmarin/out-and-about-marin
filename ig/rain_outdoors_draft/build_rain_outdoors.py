@@ -12,6 +12,7 @@ td.n{padding-left:38px}
 .region{font-family:'Playfair Display',serif;font-style:italic;font-size:104px;line-height:.95}
 """
 SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valley"),
+("Cascade Falls|A short creekside walk to a waterfall","Mill Valley"),
 ("Old Mill Park|Redwoods, a rushing creek and, some winters, salmon","Mill Valley"),
 ("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley"),
 ("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito"),
@@ -29,7 +30,7 @@ NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rai
 def listslide(meta,title,rows,page):
     trs="".join(f'<tr><td class="n">{n.split("|")[0]}<span class="what">{html.escape(n.split("|")[1])}</span></td><td class="w">{html.escape(w)}</td></tr>' for n,w in rows)
     drops="".join(f'<path d="M{x} {y} q-9 17 0 22 q9 -5 0 -22z" fill="#9AAAC9" opacity=".8"/>' for x,y in [(60,40),(120,110),(30,150),(140,20)])
-    return f'''<div class="slide light" style="--rh:150px;--fs:37px;padding:118px 70px 0">
+    return f'''<div class="slide light" style="--rh:{150 if len(rows)<=5 else 122}px;--fs:{37 if len(rows)<=5 else 35}px;padding:118px 70px 0">
 
 <div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Raincation guide</div></div>
 <div class="dayhead"><div class="badge"><b>SPOTS</b><span>{len(rows)}</span></div><div><div class="meta">{meta}</div><div class="region">{title}</div></div></div>
@@ -55,7 +56,7 @@ cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule"></div>
-<div class="sub" style="font-size:46px;line-height:1.3">15 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:46px;line-height:1.3">16 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
 cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
@@ -66,7 +67,7 @@ cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:64px;line-height:1.18;opacity:.95;margin-top:22px">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:100px;margin-top:20px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule" style="margin:30px 0"></div>
-<div class="sub" style="font-size:44px;line-height:1.3">15 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:44px;line-height:1.3">16 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
 cover8=f'''<div class="slide dark cover">
