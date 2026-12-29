@@ -10,7 +10,7 @@ Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v10 (current: v
 
 ## Caption
 
-They say, when life gives you lemons, make lemonade. So when Marin gives you rain, go outside! Pull on the rain boots: salmon swimming upstream, waterfalls that only run after a storm, misty redwoods and puddles made for stomping.
+They say, when life gives you lemons, make lemonade. So when Marin gives you rain, pull on those rain boots and go outside! Think salmon swimming upstream, waterfalls that only run after a storm, misty redwoods and puddles made for stomping.
 
 Check out these spots for puddle-jumping with your littles! 14 of them across Southern, Central and Northern Marin, all even better in the wet. Save this for the next drizzle, and send it to your puddle-jumping crew 💙
 
