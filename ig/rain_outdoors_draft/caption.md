@@ -20,4 +20,4 @@ Raincation inspo from @em_jazzzy and @candaceinseason.
 
 ## First comment
 
-Puddle-jumper or puddle-avoider? Tell us which one you've got at home!
+Did we miss your family's go-to rain spot? Drop it below!

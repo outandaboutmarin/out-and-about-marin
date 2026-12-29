@@ -11,36 +11,37 @@ CSS=CSS0+"""
 td.n{padding-left:38px}
 .region{font-family:'Playfair Display',serif;font-style:italic;font-size:104px;line-height:.95}
 """
-SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valley"),
-("Cascade Falls (Mill Valley)|A short creekside walk to a waterfall","Mill Valley"),
-("Old Mill Park|Redwoods, a rushing creek and, some winters, salmon","Mill Valley"),
-("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley"),
-("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito"),
-("Schoonmaker Beach|A little bay beach for puddles and pebbles","Sausalito")]
-CENTRAL=[("Dawn Falls|A creekside redwood trail to a rain-fed waterfall","Larkspur"),
-("China Camp State Park|Shoreline, marsh birds and muddy trails","San Rafael"),
-("Loch Lomond Marina|A flat marina walk with boats, birds and puddles","San Rafael"),
-("Phoenix Lake|A flat loop around a brimming lake","Ross"),
-("Cascade Falls (Fairfax)|A flat creekside walk to falls that roar after rain","Fairfax")]
-WEST=[("Muir Beach|A cove, a lagoon and Redwood Creek","Muir Beach"),
-("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach"),
-("Roy's Redwoods|A quiet redwood grove and meadow","San Geronimo"),
-("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas"),
-("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas")]
-NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rain","Novato"),
-("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato"),
-("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato"),
-("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato"),
-("Deer Island Open Space|A gentle loop above the wetlands","Novato")]
+SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valley","0.5–2 mi loops"),
+("Cascade Falls (Mill Valley)|A short creekside walk to a waterfall","Mill Valley","~0.5 mi round trip"),
+("Old Mill Park|Redwoods, a rushing creek and, some winters, salmon","Mill Valley","Short stroll"),
+("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley","~3.4 mi round trip"),
+("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito","Steps from parking"),
+("Schoonmaker Beach|A little bay beach for puddles and pebbles","Sausalito","Steps from parking")]
+CENTRAL=[("Dawn Falls|A creekside redwood trail to a rain-fed waterfall","Larkspur","~2 mi round trip"),
+("China Camp State Park|Shoreline, marsh birds and muddy trails","San Rafael","Steps to the beach"),
+("Loch Lomond Marina|A flat marina walk with boats, birds and puddles","San Rafael","~0.5 mi"),
+("Phoenix Lake|A flat loop around a brimming lake","Ross","~2.8 mi loop"),
+("Cascade Falls (Fairfax)|A flat creekside walk to falls that roar after rain","Fairfax","~1.5 mi round trip")]
+WEST=[("Muir Beach|A cove, a lagoon and Redwood Creek","Muir Beach","Steps from parking"),
+("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach","Steps from parking"),
+("Roy's Redwoods|A quiet redwood grove and meadow","San Geronimo","~2 mi loop"),
+("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas","Short creekside path"),
+("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas","~2 mi loop")]
+NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rain","Novato","~1.5 mi round trip"),
+("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato","~1 mi loop"),
+("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato","~2 mi out and back"),
+("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato","Short lakeside paths"),
+("Deer Island Open Space|A gentle loop above the wetlands","Novato","~1.8 mi loop")]
 def listslide(meta,title,rows,page):
-    trs="".join(f'<tr><td class="n">{n.split("|")[0]}<span class="what">{html.escape(n.split("|")[1])}</span></td><td class="w">{html.escape(w)}</td></tr>' for n,w in rows)
+    trs="".join(f'<tr><td class="n">{n.split("|")[0]}<span class="what">{html.escape(n.split("|")[1])}</span></td><td class="w">{html.escape(w)}<span class="what">{html.escape(d)}</span></td></tr>' for n,w,d in rows)
     drops="".join(f'<path d="M{x} {y} q-9 17 0 22 q9 -5 0 -22z" fill="#9AAAC9" opacity=".8"/>' for x,y in [(60,40),(120,110),(30,150),(140,20)])
     return f'''<div class="slide light" style="--rh:{150 if len(rows)<=5 else 122}px;--fs:{37 if len(rows)<=5 else 35}px;padding:118px 70px 0">
 
 <div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Raincation guide</div></div>
 <div class="dayhead"><div class="badge"><b>SPOTS</b><span>{len(rows)}</span></div><div><div class="meta">{meta}</div><div class="region">{title}</div></div></div>
 <table>{trs}</table>
-<div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
+<div style="margin-top:12px;font-size:24px;color:#5A6580;text-align:right">Walking distances are approximate.</div>
+<div class="cta" style="margin-top:14px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
 <div class="page">{page} / 6</div></div>'''
 
 from rain_art import LEMON, BOOT  # v6 art
