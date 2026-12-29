@@ -684,8 +684,8 @@ Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingu
 
 ## 2026-11-28 (desktop): The Phoenix and Metta Featured cards launched
 
-- Alexandra: "launch everything for the Phoenix and Metta, now live. We will start billing as of 12/1."
-- `ads.json`: Metta's start moved from 12/01 to 2026-11-28 (end 2027-02-28); new ad `phoenix-bookshop` (live 2026-11-28, no end; $80/month from 12/01), built from mockup v9.
+- Alexandra: "launch everything for the Phoenix and Metta, now live."
+- `ads.json`: Metta's start moved from 12/01 to 2026-11-28 (end 2027-02-28); new ad `phoenix-bookshop` (live 2026-11-28, no end), built from mockup v9.
 - `index.html` (build 2026-11-28.1): optional ads.json `feature` block for a sponsor's featured event (tile name/meta, lead position, a top image in place of the logo, and a Featured event section with a Sign up button), shown until `feature.until`, then the normal card returns by itself; `tile_icon_fill` for a round logo that fills the icon. Phoenix's feature (The Artist's Way, Jan 12) runs to 2027-01-11. Checked on Nov 28 and Jan 15: no console errors.
 - The phone inbox entry for the Phoenix card is applied.
 - Later the same day: **Metta's live card did not match approved mockup v11** (it used the standard sponsor layout and I had dropped the $59 intro-offer line). Alexandra: "The purpose of the mockups are that they should look exactly like what is going to go live." Both sponsor cards rebuilt to match their mockups exactly (build 2026-11-28.3) with new optional ads.json fields: `order` (section order, incl. a separate `contact` section), `hours_style: "table"` (rows with `name`/`place`/`sub` give v11's four-column class table; rows without `name` give a two-column hours table), `locations` (several Where rows), `tag_style: "pill"` (outlined pills); Phoenix tile tint 0% (white, as v9). Checked side by side with the mockup PNGs.
@@ -695,7 +695,7 @@ Health at the end: `events.json` 622 events, max id 2194; notes-lint and bilingu
 ## 2026-11-27 (desktop): Metta Mama Yoga Studio goes live
 
 - Alexandra approved all of it: the 12 weekly partner classes (ids 2168-2179, from mettayogastudio.com/mama), the Fall Kids Yoga Series (2167, added earlier the same day) and the v11 Featured card.
-- Featured ad `metta-mama` in `ads.json`, live 2026-12-01 to 2027-02-28 (3-month Featured Partner); **billing starts 12/01/2026**; fee $200 for the 3 months.
+- Featured ad `metta-mama` in `ads.json`, live 2026-12-01 to 2027-02-28 (3-month Featured Partner).
 - `index.html` (build 2026-11-27.1): new optional ad fields, all backward-compatible: `tile_border`, `tile_border_w`, `tile_tint`, `tile_glow` (per-sponsor tile styling), offer `url`/`url_label`, `about_strong` (bold About line), `tags_link` (link under Details). Checked with the date set to Dec 2: tile, card, both links, no console errors.
 - Source #54 added to `sources/marin.md`: every week, check class times, days, locations and adds/removals, and propose new events from the page.
 
@@ -1556,3 +1556,4 @@ publishing** — there is no staging.
 - **The Phoenix:** added 2431 (pop-up grand opening, Sat Jan 16, Time TBA); 2125 ends 8 PM; Featured card has a 'January 4 - 10: Closed' hours row. **`hours_style: table` cards never show `hours_note`**, so put closures in the hours table.
 - **Reading tips:** Metta's live schedule is public JSON, one week per request: `mettayoga.marianatek.com/api/customer/v1/classes?min_start_date=&max_start_date=&page_size=200` (max 7 days). Glofox's day view can show the previous day's class for a moment: wait and re-read before reporting a change.
 - **Listings fixed:** 2241 linked to a book club (event 2812); now the hike's own page. 2267 has its time (11 AM - 2 PM), email RSVP and what to bring. Holiday weekend #5 scheduled Thu Dec 31, 4 PM (492923841).
+- **Privacy:** sponsor terms removed from the public files at Alexandra's request; they now live only in the private sponsor workbook. Rule added to CLAUDE.md.
