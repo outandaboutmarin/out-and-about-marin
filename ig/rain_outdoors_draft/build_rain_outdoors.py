@@ -1,0 +1,61 @@
+# Rain outdoors carousel, drafted 2026-12-29 on the phone. Reuses CSS + end slide from holiday weekend #4.
+import html, re
+src=open('../holiday_weekend_dec25/build_holiday_weekend.py',encoding='utf-8').read()
+exec(src[src.index('NAVY='):src.index('ALLW=')],globals())
+exec(src[src.index('def flake'):src.index('def dayslide')].replace('CSS=f','CSS0=f'),globals())
+end=re.search(r"brand2=.*?end=f'''(.*?)'''",src,re.S).group(1)
+T=5
+end=eval("f'''"+end+"'''",{**globals(),'brand2':'Out<small>AND</small>About Marin'})
+LEMON="#E9C34A"
+CSS=CSS0+"""
+td.n{padding-left:38px}
+.region{font-family:'Playfair Display',serif;font-style:italic;font-size:104px;line-height:.95}
+"""
+SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valley"),
+("Old Mill Park|Redwoods, a rushing creek and a playground","Mill Valley"),
+("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley"),
+("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito"),
+("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach")]
+CENTRAL=[("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rain","Lagunitas"),
+("Samuel P. Taylor State Park|Redwoods along a full, fast creek","Lagunitas"),
+("Roy's Redwoods|A quiet redwood grove and meadow","San Geronimo"),
+("Cascade Falls|A short walk to a waterfall that roars after rain","Fairfax"),
+("Phoenix Lake|A flat loop around a brimming lake","Ross")]
+NORTH=[("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato"),
+("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato"),
+("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato"),
+("Deer Island Open Space|A gentle loop above the wetlands","Novato")]
+def listslide(meta,title,rows,page):
+    trs="".join(f'<tr><td class="n">{n.split("|")[0]}<span class="what">{html.escape(n.split("|")[1])}</span></td><td class="w">{html.escape(w)}</td></tr>' for n,w in rows)
+    drops="".join(f'<path d="M{x} {y} q-9 17 0 22 q9 -5 0 -22z" fill="#9AAAC9" opacity=".8"/>' for x,y in [(60,40),(120,110),(30,150),(140,20)])
+    return f'''<div class="slide light" style="--rh:150px;--fs:37px;padding:118px 70px 0">
+
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Rainy-day plan</div></div>
+<div class="dayhead"><div class="badge"><b>SPOTS</b><span>{len(rows)}</span></div><div><div class="meta">{meta}</div><div class="region">{title}</div></div></div>
+<table>{trs}</table>
+<div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
+<div class="page">{page} / 5</div></div>'''
+
+def boot(x,y,flip=1):
+    return f'''<g transform="translate({x},{y}) scale({flip*.78},.78)"><path d="M-40 -150 h70 v120 q0 18 18 24 l40 12 q22 8 22 30 v14 h-150 z" fill="#E7EEF7" stroke="#C9D4E6" stroke-width="4" stroke-linejoin="round"/>
+<rect x="-46" y="-162" width="82" height="22" rx="8" fill="#B9C7DE"/><rect x="-40" y="34" width="150" height="14" rx="6" fill="#9AAAC9"/></g>'''
+def art():
+    rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,140),(960,80),(1010,200),(740,260),(990,330),(660,380)])
+    lemon=f'''<g transform="translate(870,270) rotate(-20) scale(.85)"><ellipse rx="120" ry="88" fill="{LEMON}"/><path d="M-120 0 q-22 -6 -26 0 q4 6 26 0 M120 0 q22 -6 26 0 q-4 6 -26 0" fill="{LEMON}"/>
+<path d="M10 -86 q30 -40 76 -34 q-24 40 -76 34z" fill="{PINE}"/></g>'''
+    return rain+lemon+boot(540,392)+boot(640,400)
+cover=f'''<div class="slide dark cover" style="padding:90px 76px">
+<svg style="position:absolute;inset:0" width="1080" height="1350">{art()}</svg>
+<div style="position:relative;margin-top:60px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
+<div class="kicker" style="position:absolute;left:76px;top:270px;font-size:46px;line-height:1.35;letter-spacing:7px">Rainy-day<br>plan</div>
+<div style="position:absolute;left:76px;right:60px;top:470px">
+<div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
+<h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>
+<div class="rule"></div>
+<div class="sub" style="font-size:46px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
+<div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
+<div class="page">1 / 5</div></div>'''
+slides=[cover,listslide("MILL VALLEY · SAUSALITO · STINSON","Southern Marin",SOUTH,2),
+ listslide("LAGUNITAS · FAIRFAX · ROSS","Central Marin",CENTRAL,3),
+ listslide("NOVATO","Northern Marin",NORTH,4),end]
+open("deck.html","w").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
