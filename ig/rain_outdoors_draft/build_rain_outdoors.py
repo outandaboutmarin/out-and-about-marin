@@ -50,8 +50,8 @@ def boot(x,y,c="#F7C51E",dark="#C9960A"):
 </g>'''
 def art():
     rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,140),(960,80),(1010,200),(740,260),(990,330),(660,380)])
-    lemon=f'''<g transform="translate(870,270) rotate(-20) scale(.85)"><ellipse rx="120" ry="88" fill="{LEMON}"/><path d="M-120 0 q-22 -6 -26 0 q4 6 26 0 M120 0 q22 -6 26 0 q-4 6 -26 0" fill="{LEMON}"/>
-<path d="M2 -84 C0 -104 -8 -122 -22 -140" fill="none" stroke="#6B4A2E" stroke-width="9" stroke-linecap="round"/><path d="M-10 -118 q36 -46 90 -36 q-30 46 -90 36z" fill="{PINE}"/><path d="M-10 -118 q40 -20 80 -32" fill="none" stroke="#2E5242" stroke-width="3"/><path d="M-14 -126 q-44 -30 -86 -12 q34 34 86 12z" fill="#5B8A73"/></g>'''
+    lemon=f'''<g transform="translate(860,300) rotate(-20) scale(.72)"><ellipse rx="120" ry="88" fill="{LEMON}"/><path d="M-120 0 q-22 -6 -26 0 q4 6 26 0" fill="{LEMON}"/>
+<path d="M114 -2 C140 -4 160 -10 176 -20" fill="none" stroke="#6B4A2E" stroke-width="9" stroke-linecap="round"/><path d="M168 -14 q22 -56 80 -64 q-12 54 -80 64z" fill="{PINE}"/><path d="M168 -14 q30 -34 70 -56" fill="none" stroke="#2E5242" stroke-width="3"/><path d="M172 -12 q48 -6 78 30 q-50 14 -78 -30z" fill="#5B8A73"/></g>'''
     return rain+lemon+'<ellipse cx="610" cy="446" rx="190" ry="16" fill="#3A4A72" opacity=".8"/>'+boot(462,252)+boot(612,262)
 cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <svg style="position:absolute;inset:0" width="1080" height="1350">{art()}</svg>
