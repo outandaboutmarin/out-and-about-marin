@@ -39,7 +39,8 @@ def listslide(meta,title,rows,page):
 from rain_art import LEMON, BOOT  # v6 art
 from rain_art_v7 import ART as ART7  # v7 art (current)
 from rain_art_v8 import ART as ART8, ART_BAND as ART9  # v8 art; v9 = v7 layout with v8 gray art (current)
-VERSION=9
+from rain_art_v10 import ART as ART10  # v10 = v2 layout, flat yellow art (current)
+VERSION=10
 def art():
     rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,120),(960,70),(1010,330),(740,250),(660,380)])
     puddle='<ellipse cx="600" cy="432" rx="185" ry="15" fill="#3A4A72" opacity=".85"/>'
@@ -77,7 +78,8 @@ cover8=f'''<div class="slide dark cover">
 <div class="kicker" style="position:absolute;left:78px;top:1232px;font-size:44px;letter-spacing:7px;opacity:.85">Swipe for ideas</div>
 <div class="page" style="right:68px;bottom:62px;font-size:44px;opacity:.9">1 / 5</div></div>'''
 cover9=cover7.replace(ART7(),ART9())
-cover={6:cover6,7:cover7,8:cover8,9:cover9}[VERSION]
+cover10=cover6.replace(art(),ART10())
+cover={6:cover6,7:cover7,8:cover8,9:cover9,10:cover10}[VERSION]
 slides=[cover,listslide("MILL VALLEY · SAUSALITO · STINSON","Southern Marin",SOUTH,2),
  listslide("LAGUNITAS · FAIRFAX · ROSS","Central Marin",CENTRAL,3),
  listslide("NOVATO","Northern Marin",NORTH,4),end]
