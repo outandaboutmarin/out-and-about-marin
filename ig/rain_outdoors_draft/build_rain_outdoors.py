@@ -38,7 +38,8 @@ def listslide(meta,title,rows,page):
 
 from rain_art import LEMON, BOOT  # v6 art
 from rain_art_v7 import ART as ART7  # v7 art (current)
-VERSION=7
+from rain_art_v8 import ART as ART8  # v8 art (current)
+VERSION=8
 def art():
     rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,120),(960,70),(1010,330),(740,250),(660,380)])
     puddle='<ellipse cx="600" cy="432" rx="185" ry="15" fill="#3A4A72" opacity=".85"/>'
@@ -66,7 +67,16 @@ cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:44px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
-cover=cover7 if VERSION==7 else cover6
+cover8=f'''<div class="slide dark cover">
+<svg style="position:absolute;inset:0" width="1080" height="1350">{ART8()}</svg>
+<div class="brand" style="position:absolute;left:78px;top:72px;font-size:78px;letter-spacing:-.5px">Out <small style="font-size:46px;letter-spacing:2px">AND</small> About Marin</div>
+<div class="kicker" style="position:absolute;left:78px;top:390px;font-size:44px;letter-spacing:7px;opacity:.9">Lemons? Make lemonade.</div>
+<h1 style="position:absolute;left:78px;right:60px;top:478px;font-size:166px;line-height:.98">Rain&rsquo;s in.<br>Boots on.<br><i>Go outside.</i></h1>
+<div style="position:absolute;left:78px;top:1068px;width:200px;height:4px;background:#F4F1EA"></div>
+<div class="sub" style="position:absolute;left:78px;top:1100px;font-size:54px;line-height:1.2">Your rainy-day outdoor plan</div>
+<div class="kicker" style="position:absolute;left:78px;top:1232px;font-size:44px;letter-spacing:7px;opacity:.85">Swipe for ideas</div>
+<div class="page" style="right:68px;bottom:62px;font-size:44px;opacity:.9">1 / 5</div></div>'''
+cover={6:cover6,7:cover7,8:cover8}[VERSION]
 slides=[cover,listslide("MILL VALLEY · SAUSALITO · STINSON","Southern Marin",SOUTH,2),
  listslide("LAGUNITAS · FAIRFAX · ROSS","Central Marin",CENTRAL,3),
  listslide("NOVATO","Northern Marin",NORTH,4),end]

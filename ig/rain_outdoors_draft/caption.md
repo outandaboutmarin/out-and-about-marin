@@ -4,6 +4,8 @@ Companion to the Dec 26 indoor rainy-day post. 5 slides: cover, Southern / Centr
 Rebuild: `python3 build_rain_outdoors.py` (reads ../holiday_weekend_dec25/build_holiday_weekend.py), then `NODE_PATH=$(npm root -g) node render_slides.js`. app_home.png taken for 2027-01-02.
 No safety slide or line (Alexandra 2026-12-29). Spots chosen by Claude from her list plus additions; "Miller Grove" not yet identified.
 
+Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v8 (current: gray silhouettes in the Nov 22 umbrella style; kicker "Lemons? Make lemonade.", headline "Rain's in. Boots on. Go outside."). Set VERSION in the builder.
+
 ## Caption
 
 When life gives you lemons, make lemonade. When Marin gives you rain, go outside! Pull on the rain boots: salmon swimming upstream, waterfalls that only run after a storm, misty redwoods and puddles made for stomping.
