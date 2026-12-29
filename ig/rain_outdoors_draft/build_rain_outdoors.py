@@ -12,7 +12,7 @@ td.n{padding-left:38px}
 .region{font-family:'Playfair Display',serif;font-style:italic;font-size:104px;line-height:.95}
 """
 SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valley"),
-("Old Mill Park|Redwoods, a rushing creek and a playground","Mill Valley"),
+("Old Mill Park|Redwoods, a rushing creek and, some winters, salmon","Mill Valley"),
 ("Tennessee Valley|A wide, easy path down to the ocean","Mill Valley"),
 ("Rodeo Beach &amp; Lagoon|Storm waves and lagoon birds","Sausalito"),
 ("Stinson Beach|Big puddles and tide-line treasures","Stinson Beach")]
@@ -21,7 +21,8 @@ CENTRAL=[("Leo T. Cronin Fish Viewing Area|Coho salmon swim upstream after a rai
 ("Roy's Redwoods|A quiet redwood grove and meadow","San Geronimo"),
 ("Cascade Falls|A short walk to a waterfall that roars after rain","Fairfax"),
 ("Phoenix Lake|A flat loop around a brimming lake","Ross")]
-NORTH=[("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato"),
+NORTH=[("Indian Valley Waterfall Trail|A short walk to falls that gush after rain","Novato"),
+("Olompali State Historic Park|Creeks, oak woods and old ranch buildings","Novato"),
 ("Rush Creek Open Space|A marsh path full of ducks and egrets","Novato"),
 ("Stafford Lake Park|A lakeside path made for puddle-stomping","Novato"),
 ("Deer Island Open Space|A gentle loop above the wetlands","Novato")]
@@ -54,7 +55,7 @@ cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule"></div>
-<div class="sub" style="font-size:46px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:46px;line-height:1.3">15 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
 cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
@@ -65,7 +66,7 @@ cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:64px;line-height:1.18;opacity:.95;margin-top:22px">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:100px;margin-top:20px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule" style="margin:30px 0"></div>
-<div class="sub" style="font-size:44px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:44px;line-height:1.3">15 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
 cover8=f'''<div class="slide dark cover">
