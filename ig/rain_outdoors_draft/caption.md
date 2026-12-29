@@ -6,7 +6,7 @@ No safety slide or line (Alexandra 2026-12-29). Spots chosen by Claude from her 
 
 Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v10 (current: v2 layout, kicker "Raincation guide!" (list slides: "Raincation guide"), flat yellow boots and lemon), v9 (v7 layout with the gray v8 art), v8 (gray silhouettes in the Nov 22 umbrella style; kicker "Lemons? Make lemonade.", headline "Rain's in. Boots on. Go outside."). Set VERSION in the builder.
 
-(Credit handles as heard from Alexandra's voice message, 2026-12-29: CONFIRM the exact spelling before posting.)
+(Credit handles: @emjazzz read from Em-J's profile screenshot 2026-12-29 (her link is linktr.ee/emjazzz; the handle itself was hidden behind the Back Tap banner). @candaceinseason is still as heard from Alexandra's voice message: CONFIRM before posting.)
 
 ## Caption
 
@@ -14,7 +14,7 @@ Raincation is here! They say, when life gives you lemons, make lemonade. So when
 
 Check out these spots for puddle-jumping with your littles! 21 of them across Southern, Central, West and Northern Marin, all even better in the wet. Save this for the next drizzle, and send it to your puddle-jumping crew 💙
 
-Raincation inspo from @mjazzy and @candaceinseason.
+Raincation inspo from @emjazzz and @candaceinseason.
 
 #marincounty #marinkids #marinmoms
 
