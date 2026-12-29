@@ -19,6 +19,7 @@ SOUTH=[("Muir Woods|Misty redwoods (reserve parking or the shuttle)","Mill Valle
 ("Schoonmaker Beach|A little bay beach for puddles and pebbles","Sausalito")]
 CENTRAL=[("Dawn Falls|A creekside redwood trail to a rain-fed waterfall","Larkspur"),
 ("China Camp State Park|Shoreline, marsh birds and muddy trails","San Rafael"),
+("Loch Lomond Marina|A flat marina walk with boats, birds and puddles","San Rafael"),
 ("Phoenix Lake|A flat loop around a brimming lake","Ross"),
 ("Cascade Falls|A short walk to a waterfall that roars after rain","Fairfax")]
 WEST=[("Muir Beach|A cove, a lagoon and Redwood Creek","Muir Beach"),
@@ -60,7 +61,7 @@ cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule"></div>
-<div class="sub" style="font-size:46px;line-height:1.3">20 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:46px;line-height:1.3">21 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
 <div class="page">1 / 6</div></div>'''
 cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
@@ -71,7 +72,7 @@ cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:64px;line-height:1.18;opacity:.95;margin-top:22px">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:100px;margin-top:20px">When Marin gives you rain, <i>go outside.</i></h1>
 <div class="rule" style="margin:30px 0"></div>
-<div class="sub" style="font-size:44px;line-height:1.3">20 outdoor spots that are even better in the wet.</div>
+<div class="sub" style="font-size:44px;line-height:1.3">21 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
 <div class="page">1 / 6</div></div>'''
 cover8=f'''<div class="slide dark cover">
