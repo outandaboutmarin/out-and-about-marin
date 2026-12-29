@@ -36,13 +36,15 @@ def listslide(meta,title,rows,page):
 <div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
 <div class="page">{page} / 5</div></div>'''
 
-from rain_art import LEMON, BOOT
+from rain_art import LEMON, BOOT  # v6 art
+from rain_art_v7 import ART as ART7  # v7 art (current)
+VERSION=7
 def art():
     rain="".join(f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>' for x,y in [(700,120),(790,60),(880,120),(960,70),(1010,330),(740,250),(660,380)])
     puddle='<ellipse cx="600" cy="432" rx="185" ry="15" fill="#3A4A72" opacity=".85"/>'
     return (rain+puddle+f'<g transform="translate(468,250) scale(.55)">{BOOT("a")}</g><g transform="translate(598,258) scale(.55)">{BOOT("b")}</g>'
             +f'<g transform="translate(838,292) rotate(-18) scale(.56)">{LEMON}</g>')
-cover=f'''<div class="slide dark cover" style="padding:90px 76px">
+cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <svg style="position:absolute;inset:0" width="1080" height="1350">{art()}</svg>
 <div style="position:relative;margin-top:60px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
 <div class="kicker" style="position:absolute;left:76px;top:270px;font-size:46px;line-height:1.35;letter-spacing:7px">Rainy-day<br>plan</div>
@@ -53,6 +55,18 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="sub" style="font-size:46px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
 <div class="kicker" style="margin-top:34px;opacity:.9;font-size:38px">Swipe for ideas</div></div>
 <div class="page">1 / 5</div></div>'''
+cover7=f'''<div class="slide dark cover" style="padding:90px 76px">
+<div style="position:relative;margin-top:10px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
+<svg style="position:absolute;left:0;top:150px" width="1080" height="450"><g transform="translate(40,80) scale(.96)">{ART7()}</g></svg>
+<div style="position:absolute;left:76px;right:60px;top:612px">
+<div class="kicker" style="font-size:36px;letter-spacing:7px;opacity:.9">Rainy-day plan</div>
+<div class="sub" style="font-size:64px;line-height:1.18;opacity:.95;margin-top:22px">When life gives you lemons, make lemonade.</div>
+<h1 style="font-size:100px;margin-top:20px">When Marin gives you rain, <i>go outside.</i></h1>
+<div class="rule" style="margin:30px 0"></div>
+<div class="sub" style="font-size:44px;line-height:1.3">14 outdoor spots that are even better in the wet.</div>
+<div class="kicker" style="margin-top:22px;opacity:.9;font-size:34px">Swipe for ideas</div></div>
+<div class="page">1 / 5</div></div>'''
+cover=cover7 if VERSION==7 else cover6
 slides=[cover,listslide("MILL VALLEY · SAUSALITO · STINSON","Southern Marin",SOUTH,2),
  listslide("LAGUNITAS · FAIRFAX · ROSS","Central Marin",CENTRAL,3),
  listslide("NOVATO","Northern Marin",NORTH,4),end]
