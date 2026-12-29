@@ -1,18 +1,18 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-28
-Time: 20:05:08
+Time: 00:13:11
 
-Total events in events.json: 520
-Active events: 443
+Total events in events.json: 522
+Active events: 445
 Temp. closed: 0
 
 Events by type:
-  Community Event: 71
+  Community Event: 72
   Farmers Market: 18
   Festival: 6
   Fitness: 27
   Grown-Ups Only!: 70
-  Kids Programs: 111
+  Kids Programs: 112
   Library: 151
   Music and Movies: 66
 
@@ -29,10 +29,10 @@ Events by town:
   Marin City: 4
   Marin County: 1
   Marshall: 1
-  Mill Valley: 51
+  Mill Valley: 52
   Montrose: 12
   Muir Beach: 5
-  Napa: 11
+  Napa: 12
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
