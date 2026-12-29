@@ -1,23 +1,20 @@
 import html
 NAVY="#0E1C40"; GOLD="#D4B26A"; RED="#B0413E"; PINE="#3E6B57"
-ELF=[("Shop hours","Downtown Elf Hunt|Find elves hidden in shops","San Rafael")]
 LIGHTS="Holiday Light Spectacular|"
-FRI=[("6:15 AM","New Year's Sunrise Hike|Guided, all ages. Register first; weather may cancel","San Rafael"),
-("5–9 PM",LIGHTS+"Walk-through light show, free","San Rafael")]
-SAT=[("9 AM–noon","Kids Craft Workshop|Free build at Home Depot. Register for a kit","San Rafael"),
+FRI=[("6:15 AM","New Year's Sunrise Hike|Register first; weather may cancel","San Rafael")]
+SAT=[("9 AM–noon","Kids Craft Workshop|Free at Home Depot. Register first","San Rafael"),
 ("10 AM","Music with Megan|Free sing-along at Milkweed, ages 0–5","Mill Valley"),
 ("10 AM–3 PM","Lego Saturday|Free drop-in play at Northgate Library","San Rafael"),
 ("10:30 AM","Book Passage Storytime|Free stories at the bookstore","Corte Madera"),
-("11 AM–2 PM","Second Day Bike|Guided island ride. Bring bikes, RSVP first","Angel Island"),
+("11 AM–2 PM","Second Day Bike|Guided ride. Bring bikes, RSVP first","Angel Island"),
 ("Noon–3 PM","Nike Missile Site|Free open house in the Headlands","Sausalito"),
 ("1 PM","Read to a Dog|Free. Call the library for a spot","Novato"),
-("3 PM","Nausicaä at The Lark|Studio Ghibli film, best for older kids","Larkspur"),
-("5–9 PM",LIGHTS+"Second-to-last night, free","San Rafael")]+ELF
+("3 PM","Nausicaä at The Lark|Studio Ghibli, for older kids","Larkspur")]
 SUN=[("6:30 AM","Cars and Coffee|Classic cars at Vintage Oaks, free","Novato"),
 ("9–11 AM","Open Gym at The Cave|Gymnastics gym, ages 6 and up","2 locations"),
 ("10 AM–2 PM","Redwoods and Salmon|Free naturalist walk. Register first","San Geronimo"),
-("10 AM, 5:10 PM","Nausicaä at The Lark|Studio Ghibli film, best for older kids","Larkspur"),
-("5–9 PM",LIGHTS+"Last night of the season, free","San Rafael")]+ELF
+("10 AM, 5:10 PM","Nausicaä at The Lark|Studio Ghibli, for older kids","Larkspur"),
+("5–9 PM",LIGHTS+"Last night! Free light show","San Rafael")]
 def flake(x,y,s,c,o=1,w=2):
     arms="".join(f'<g transform="rotate({a})"><line x1="0" y1="0" x2="0" y2="-{s}"/><line x1="0" y1="-{s*.55}" x2="-{s*.22}" y2="-{s*.75}"/><line x1="0" y1="-{s*.55}" x2="{s*.22}" y2="-{s*.75}"/></g>' for a in range(0,360,60))
     return f'<g transform="translate({x},{y})" stroke="{c}" stroke-width="{w}" stroke-linecap="round" fill="none" opacity="{o}">{arms}</g>'
@@ -68,8 +65,9 @@ body{{background:#555;font-family:'Jost',sans-serif}}
 table{{width:100%;border-collapse:collapse;background:#E5E8F0;border-radius:22px;overflow:hidden}}
 td{{padding:0 0;line-height:1.2;font-size:calc(var(--fs) - 2px);border-top:1px solid #C9CFDC;height:var(--rh)}}
 tr:first-child td{{border-top:none}}
-td.t{{padding-left:38px;width:268px;color:#2C3A5E;font-weight:500;white-space:nowrap;padding-right:22px}}
+td.t{{padding-left:38px;width:262px;color:#2C3A5E;font-weight:500;white-space:nowrap;padding-right:22px}}
 td.n{{font-weight:500;font-size:var(--fs);padding-right:14px}}
+tr.dh td{{height:50px;background:#CFD6E6;padding-left:38px;font-size:25px;letter-spacing:4px;font-weight:600;color:#0E1C40}}
 .what{{display:block;font-size:calc(var(--fs) - 8px);font-weight:400;color:#5A6580;margin-top:3px}}
 td.w{{text-align:right;padding-right:36px;color:#1F2B4D;font-weight:400;white-space:nowrap}}
 .cta{{margin-top:28px;border:3px dashed {NAVY};border-radius:20px;padding:26px 36px;display:flex;justify-content:space-between;font-size:30px}}
@@ -81,7 +79,8 @@ def dayslide(abbr,num,name,rows,label,page,total,cont="",rh=None,fs=None):
     # 2026-12-02 (Alexandra): short lists can pass rh/fs to fill the slide instead of
     # leaving space at the bottom; the table is sized to match the fullest slide (22 x 37 px).
     rh=rh or rh_auto; fs=fs or fs_auto
-    trs="".join(f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n.split("|")[0])}<span class="what">{html.escape(n.split("|")[1]) if "|" in n else ""}</span></td><td class="w">{html.escape(w)}</td></tr>' for t,n,w in rows)
+    head=lambda x:f'<tr class="dh"><td colspan="3">{html.escape(x)}</td></tr>'
+    trs="".join(head(r[1]) if r[0]=="HEAD" else f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n.split("|")[0])}<span class="what">{html.escape(n.split("|")[1]) if "|" in n else ""}</span></td><td class="w">{html.escape(w)}</td></tr>' for r in rows for t,n,w in [r])
     bow=f'<svg class="bow" width="96" height="76" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
     deco=f'<svg style="position:absolute;right:40px;top:210px" width="160" height="200">{flake(110,60,34,"#C7CEDD",1,3)}{flake(40,150,20,"#C7CEDD",1,2.5)}</svg>'
     return f'''<div class="slide light" style="--rh:{rh}px;--fs:{fs}px;padding:118px 70px 0">{garland(1080,False)}{deco}
@@ -89,7 +88,7 @@ def dayslide(abbr,num,name,rows,label,page,total,cont="",rh=None,fs=None):
 <div class="dayhead"><div class="badge">{bow}<b>{abbr}</b><span>{num}</span></div><div><div class="meta">JAN {num} · {label}</div><div class="dayname">{name}{cont}</div></div></div>
 <table>{trs}</table>
 <div class="cta"><span>+ Costs, ages &amp; addresses</span><b>IN THE WEB APP →</b></div></div>'''
-T=5
+T=4
 import math
 def burst(x,y,r,c,n=12,w=5):
     g=""
@@ -106,7 +105,7 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div style="position:absolute;left:76px;right:50px;top:612px">
 <h1>New year.<br><i>One last sparkle.</i></h1>
 <div class="rule"></div>
-<div class="sub">The last nights of the light show, a sunrise hike, storytime, Lego and Studio Ghibli.</div>
+<div class="sub">The last night of the light show, a sunrise hike, storytime, Lego and Studio Ghibli.</div>
 <div class="kicker" style="margin-top:44px;opacity:.85">Fri 1 to Sun 3 January</div></div>
 <div class="page">1 / {T}</div></div>'''
 brand2='<span>Out <small>AND</small> About Marin</span>'
@@ -120,8 +119,7 @@ end=f'''<div class="slide dark" style="text-align:left">
 <div style="font-family:'Playfair Display',serif;font-size:44px;line-height:1.3;margin-top:40px">and we'll send you the link to the web app!</div></div>
 <div style="position:absolute;bottom:62px;left:76px;font-size:40px;font-weight:600;letter-spacing:1px">www.outandaboutmarin.com</div></div>'''
 slides=[cover,
- dayslide("FRI","1","Friday",FRI,f"NEW YEAR'S DAY · {len(FRI)} EVENTS",2,T,rh=375,fs=38),
- dayslide("SAT","2","Saturday",SAT,f"{len(SAT)} EVENTS",3,T,rh=76,fs=30),
- dayslide("SUN","3","Sunday",SUN,f"{len(SUN)} EVENTS",4,T,rh=126,fs=33),
+ dayslide("FRI","1","Fri + Sat",[("HEAD","FRIDAY, JAN 1 · NEW YEAR'S DAY","")]+FRI+[("HEAD","SATURDAY, JAN 2","")]+SAT,f"{len(FRI+SAT)} EVENTS",2,T,rh=73,fs=30).replace("<b>FRI</b><span>1</span>",'<b>JAN</b><span style="font-size:52px">1–2</span>').replace(">JAN 1 ·",">JAN 1 AND 2 ·"),
+ dayslide("SUN","3","Sunday",SUN,f"{len(SUN)} EVENTS",3,T,rh=151,fs=33),
  end]
 open("deck.html","w",encoding="utf-8").write(f'''<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>''')
