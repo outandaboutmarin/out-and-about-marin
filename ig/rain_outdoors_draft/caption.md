@@ -6,18 +6,18 @@ No safety slide or line (Alexandra 2026-12-29). Spots chosen by Claude from her 
 
 Cover versions: v6 (shaded drawings), v7 (flat yellow drawings), v10 (current: v2 layout, kicker "Raincation guide!" (list slides: "Raincation guide"), flat yellow boots and lemon), v9 (v7 layout with the gray v8 art), v8 (gray silhouettes in the Nov 22 umbrella style; kicker "Lemons? Make lemonade.", headline "Rain's in. Boots on. Go outside."). Set VERSION in the builder.
 
+(Credit handles as heard from Alexandra's voice message, 2026-12-29: CONFIRM the exact spelling before posting.)
+
 ## Caption
 
 When life gives you lemons, make lemonade. When Marin gives you rain, go outside! Pull on the rain boots: salmon swimming upstream, waterfalls that only run after a storm, misty redwoods and puddles made for stomping.
 
 14 outdoor spots across Southern, Central and Northern Marin that are even better in the wet. Save this for the next drizzle, and send it to your puddle-jumping crew 💙
 
+Raincation inspo from @mjazzy and @candaceinseason.
+
 #marincounty #marinkids #marinmoms
 
 ## First comment
 
 Puddle-jumper or puddle-avoider? Tell us which one you've got at home!
-
-Raincation inspo from @mjazzy and @candaceinseason 💙
-
-(Handles as heard from Alexandra's voice message, 2026-12-29: CONFIRM the exact spelling before posting.)
