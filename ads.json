@@ -691,6 +691,7 @@
         "es": "Horario de la tienda"
       },
       "hours": [
+        {"days": {"en": "January 4 – 10", "es": "4 – 10 de enero"}, "time": {"en": "Closed", "es": "Cerrado"}},
         {
           "days": {
             "en": "Wednesday – Saturday",
@@ -764,7 +765,7 @@
       "website": "https://www.phoenixusedbookshop.com/",
       "website_label": "website",
       "instagram": "phoenixusedbookshop",
-      "internal_notes": "Live 2026-11-28 at Alexandra's go ('launch everything for the Phoenix and Metta, now live; billing as of 12/1'). Featured Partner, $80/month, billing from 12/01/2026; no end date. Built from mockup v9 (round-3 feedback 2026-11-25, OAA Sponsorship and Partners/The Phoenix Bookshop). Until feature.until (2027-01-11) the tile leads the strip as 'The Artist's Way · Mill Valley' and the card opens on their Artist's Way graphic + Featured event; after that it falls back to the store card (wordmark logo, 'Used books for kids · Larkspur'). Tile: 5px orange-gold border #D98E04, no glow. Partner listings 2124, 2125, 2127. Sweep source #20. 2026-11-28: layout set to match mockup v9 exactly (Alexandra: mockups must look exactly like what goes live): Featured event, About, Store hours (two-column table), Where, Contact, Details pills.",
+      "internal_notes": "Live 2026-11-28 at Alexandra's go ('launch everything for the Phoenix and Metta, now live; billing as of 12/1'). Featured Partner, $80/month, billing from 12/01/2026; no end date. Built from mockup v9 (round-3 feedback 2026-11-25, OAA Sponsorship and Partners/The Phoenix Bookshop). Until feature.until (2027-01-11) the tile leads the strip as 'The Artist's Way · Mill Valley' and the card opens on their Artist's Way graphic + Featured event; after that it falls back to the store card (wordmark logo, 'Used books for kids · Larkspur'). Tile: 5px orange-gold border #D98E04, no glow. Partner listings 2124, 2125, 2127. Sweep source #20. 2026-11-28: layout set to match mockup v9 exactly (Alexandra: mockups must look exactly like what goes live): Featured event, About, Store hours (two-column table), Where, Contact, Details pills. 2026-12-29 (sponsor review; Alexandra: 'Yes, make them'): row 'January 4-10: Closed' added to the hours table (this table layout does not show hours_note). Remove the row after Jan 10.",
       "hours_style": "table",
       "locations": [
         {
