@@ -2778,7 +2778,7 @@ function mapDbUser(dbUser) {
         <p style="display:flex;align-items:baseline;gap:0.55rem;margin:0 0 0.6rem;line-height:1.5;font-size:1.05rem"><span aria-hidden="true" style="flex:none;width:0.45rem;height:0.45rem;border-radius:50%;background:var(--navy);transform:translateY(-0.15em)"></span><span><a href="https://tidelinemarin.com/" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline">Tideline Marin</a> (<span data-es="pronóstico gratis de cuándo se inundan o cierran los puntos de Marin">free forecast of when Marin's flood spots will flood or close</span>)</span></p>
       </div>
     </div>
-    <div class="about-section" style="margin-bottom:0.75rem" id="holidaySection" data-until="2027-01-31">
+    <div class="about-section" style="margin-bottom:0.75rem" id="holidaySection" data-until="2026-12-28">
       <div class="about-title" data-es="🎄 Actividades navideñas (toda la temporada)">🎄 Holiday Happenings (all season long)</div>
       <div class="about-text">
         <div class="hol-wrap"><table class="hol-grid">
@@ -6569,7 +6569,7 @@ function swimInitTopScrollSync() {
 // if a newer build is live it reloads, so a tab left open never runs old code against new data.
 // That is what put Colorado events in the Marin feed on 2026-10-10 (pre-region page + new events.json).
 // Reloads at most once per remote build (sessionStorage guard), so CDN lag cannot cause a loop.
-const APP_BUILD = '2026-12-24.1';
+const APP_BUILD = '2026-12-29.1';
 let lastBuildCheck = 0;
 function checkForNewBuild(force) {
   const now = Date.now();
