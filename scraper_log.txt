@@ -1,17 +1,17 @@
 Out AND About Marin — Scraper Run Report
 Date: 2026-12-29
-Time: 17:19:42
+Time: 21:51:35
 
-Total events in events.json: 521
-Active events: 444
+Total events in events.json: 525
+Active events: 448
 Temp. closed: 0
 
 Events by type:
-  Community Event: 71
+  Community Event: 72
   Farmers Market: 18
   Festival: 6
-  Fitness: 27
-  Grown-Ups Only!: 70
+  Fitness: 28
+  Grown-Ups Only!: 72
   Kids Programs: 112
   Library: 151
   Music and Movies: 66
@@ -21,7 +21,7 @@ Events by town:
   Belvedere: 1
   Bolinas: 4
   Calistoga: 32
-  Corte Madera: 22
+  Corte Madera: 24
   Dolores: 10
   Fairfax: 15
   Inverness: 4
@@ -29,7 +29,7 @@ Events by town:
   Marin City: 4
   Marin County: 1
   Marshall: 1
-  Mill Valley: 52
+  Mill Valley: 53
   Montrose: 12
   Muir Beach: 5
   Napa: 12
@@ -42,7 +42,7 @@ Events by town:
   Ross: 5
   San Anselmo: 12
   San Geronimo: 6
-  San Rafael: 78
+  San Rafael: 79
   Sausalito: 26
   St. Helena: 20
   Telluride: 29
