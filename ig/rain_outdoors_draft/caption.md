@@ -1,6 +1,6 @@
-# Rainy-day OUTDOOR carousel, drafted 2026-12-29 on the phone (NOT scheduled)
+# Rainy-day OUTDOOR carousel, drafted 2026-12-29 on the phone (SCHEDULED Tue Dec 29, 5:00 PM PT, Metricool 492683110)
 
-Companion to the Dec 26 indoor rainy-day post. 5 slides: cover, Southern / Central / Northern Marin, app end slide.
+Companion to the Dec 26 indoor rainy-day post. 6 slides: cover, Southern / Central / West / Northern Marin (21 spots), app end slide.
 Rebuild: `python3 build_rain_outdoors.py` (reads ../holiday_weekend_dec25/build_holiday_weekend.py), then `NODE_PATH=$(npm root -g) node render_slides.js`. app_home.png taken for 2027-01-02.
 No safety slide or line (Alexandra 2026-12-29). Spots chosen by Claude from her list plus additions; "Miller Grove" not yet identified.
 
