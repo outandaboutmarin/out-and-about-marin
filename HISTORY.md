@@ -1555,3 +1555,4 @@ publishing** — there is no staging.
 - **Metta:** added 2428, 2429 (Mindful Dads, May 2 and Oct 17 2027) and 2430 (Infant Massage, May 8 2027); 2174 skips Sat Jan 9.
 - **The Phoenix:** added 2431 (pop-up grand opening, Sat Jan 16, Time TBA); 2125 ends 8 PM; Featured card has a 'January 4 - 10: Closed' hours row. **`hours_style: table` cards never show `hours_note`**, so put closures in the hours table.
 - **Reading tips:** Metta's live schedule is public JSON, one week per request: `mettayoga.marianatek.com/api/customer/v1/classes?min_start_date=&max_start_date=&page_size=200` (max 7 days). Glofox's day view can show the previous day's class for a moment: wait and re-read before reporting a change.
+- **Listings fixed:** 2241 linked to a book club (event 2812); now the hike's own page. 2267 has its time (11 AM - 2 PM), email RSVP and what to bring. Holiday weekend #5 scheduled Thu Dec 31, 4 PM (492923841).
