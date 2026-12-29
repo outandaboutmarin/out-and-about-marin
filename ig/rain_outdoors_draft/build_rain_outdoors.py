@@ -30,7 +30,7 @@ def listslide(meta,title,rows,page):
     drops="".join(f'<path d="M{x} {y} q-9 17 0 22 q9 -5 0 -22z" fill="#9AAAC9" opacity=".8"/>' for x,y in [(60,40),(120,110),(30,150),(140,20)])
     return f'''<div class="slide light" style="--rh:150px;--fs:37px;padding:118px 70px 0">
 
-<div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Rainy-day plan</div></div>
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Raincation guide</div></div>
 <div class="dayhead"><div class="badge"><b>SPOTS</b><span>{len(rows)}</span></div><div><div class="meta">{meta}</div><div class="region">{title}</div></div></div>
 <table>{trs}</table>
 <div class="cta" style="margin-top:30px"><span>+ More outdoor ideas</span><b>IN THE WEB APP →</b></div>
@@ -49,7 +49,7 @@ def art():
 cover6=f'''<div class="slide dark cover" style="padding:90px 76px">
 <svg style="position:absolute;inset:0" width="1080" height="1350">{art()}</svg>
 <div style="position:relative;margin-top:60px;font-size:54px" class="brand">Out <small>AND</small> About Marin</div>
-<div class="kicker" style="position:absolute;left:76px;top:270px;font-size:46px;line-height:1.35;letter-spacing:7px">Rainy-day<br>plan</div>
+<div class="kicker" style="position:absolute;left:76px;top:270px;font-size:46px;line-height:1.35;letter-spacing:7px">Raincation<br>guide!</div>
 <div style="position:absolute;left:76px;right:60px;top:470px">
 <div class="sub" style="font-size:68px;line-height:1.2;opacity:.95">When life gives you lemons, make lemonade.</div>
 <h1 style="font-size:108px;margin-top:26px">When Marin gives you rain, <i>go outside.</i></h1>

@@ -13,6 +13,6 @@ LEMON=f'''<path fill="{Y}" d="M-142 4 C-150 0 -152 -8 -146 -12 C-140 -16 -134 -1
 def drop(x,y): return f'<path d="M{x} {y} q-10 19 0 25 q10 -6 0 -25z" fill="#7383AD" opacity=".8"/>'
 def ART():
     return ("".join(drop(x,y) for x,y in [(700,120),(790,60),(880,120),(960,70),(1010,330),(740,250),(660,380)])
-            +'<ellipse cx="590" cy="432" rx="175" ry="14" fill="#3A4A72" opacity=".85"/>'
-            +f'<g transform="translate(450,232) scale(.62)">{boot(-8)}</g><g transform="translate(600,250) scale(.62)">{boot(0)}</g>'
+            +'<ellipse cx="618" cy="428" rx="160" ry="14" fill="#3A4A72" opacity=".85"/>'
+            +f'<g transform="translate(486,232) scale(.6)">{boot(-8)}</g><g transform="translate(628,250) scale(.6)">{boot(0)}</g>'
             +f'<g transform="translate(860,292) rotate(-18) scale(.6)">{LEMON}</g>')
