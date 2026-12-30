@@ -1,8 +1,9 @@
 import html
 NAVY="#0E1C40"; GOLD="#D4B26A"; RED="#B0413E"; PINE="#3E6B57"
 LIGHTS="Holiday Light Spectacular|"
-FRI=[("6:15 AM","New Year's Sunrise Hike|Register first; weather may cancel","San Rafael")]
-SAT=[("9 AM–noon","Kids Craft Workshop|Free at Home Depot. Register first","San Rafael"),
+FRI=[("10:45 AM","First Day Hike|Free ranger walk. 10 AM ferry, ages 7+","Angel Island")]
+SAT=[("6:15 AM","New Year's Sunrise Hike|Moved to today. Register first","San Rafael"),
+("9 AM–noon","Kids Craft Workshop|Free at Home Depot. Register first","San Rafael"),
 ("10 AM","Music with Megan|Free sing-along at Milkweed, ages 0–5","Mill Valley"),
 ("10 AM–3 PM","Lego Saturday|Free drop-in play at Northgate Library","San Rafael"),
 ("10:30 AM","Book Passage Storytime|Free stories at the bookstore","Corte Madera"),
