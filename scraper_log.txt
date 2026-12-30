@@ -1,18 +1,18 @@
 Out AND About Marin — Scraper Run Report
-Date: 2026-12-29
-Time: 21:51:35
+Date: 2026-12-30
+Time: 17:03:44
 
-Total events in events.json: 525
-Active events: 448
+Total events in events.json: 528
+Active events: 451
 Temp. closed: 0
 
 Events by type:
-  Community Event: 72
+  Community Event: 73
   Farmers Market: 18
   Festival: 6
-  Fitness: 28
-  Grown-Ups Only!: 72
-  Kids Programs: 112
+  Fitness: 30
+  Grown-Ups Only!: 71
+  Kids Programs: 113
   Library: 151
   Music and Movies: 66
 
@@ -36,7 +36,7 @@ Events by town:
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 40
+  Novato: 43
   Point Reyes Station: 4
   Ridgway: 10
   Ross: 5
@@ -53,6 +53,7 @@ Events by town:
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
+  🔔 PAGE CHANGED: Mill Valley Public Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
