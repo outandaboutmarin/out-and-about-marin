@@ -16858,8 +16858,8 @@
       "description": "Kitsch + Sync teams up with Pure Barre Novato: parents get a barre workout in while the kids play.",
       "description_es": "Kitsch + Sync se une a Pure Barre Novato: los padres hacen una clase de barre mientras los niños juegan.",
       "registration": "Required in advance through Pure Barre's booking page",
-      "notes": "Register in advance.",
-      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day. Title 'with babysitting' per Alexandra 2026-12-30. Class is $50, $20 with Kitsch + Sync's promo code; the code is NOT published (rule: only codes Alexandra confirms). End time not given.",
+      "notes": "Register in advance. Use promo code PopUp when booking: it brings the class from $50 to $20.",
+      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day. Title 'with babysitting' per Alexandra 2026-12-30. Class is $50, $20 with Kitsch + Sync's promo code; code PopUp published 2026-12-30 on Alexandra's OK. End time not given.",
       "id": 2433
     },
     {
@@ -16869,7 +16869,7 @@
       "address": "1757 Grant Ave, Novato, CA 94945",
       "location_group": "Novato",
       "indoor_outdoor": "Indoor",
-      "status": "Active",
+      "status": "Inactive",
       "featured": false,
       "website": "https://kitschandsync.com/",
       "partner": true,
@@ -16900,7 +16900,7 @@
       "description": "Eat at Kitsch + Sync and support Our Lady of Loretto School: 20% of all food and drink sales goes back to the school.",
       "description_es": "Come en Kitsch + Sync y apoya a la escuela Our Lady of Loretto: el 20% de todas las ventas de comida y bebida se dona a la escuela.",
       "registration": "Not required",
-      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day.",
+      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day. RETIRED 2026-12-30: Alexandra asked to take it down (school fundraiser, not a family outing).",
       "id": 2434
     },
     {
@@ -16983,8 +16983,8 @@
       "description": "A second chance this month for a little parent \"me time\": a Pure Barre Novato class while the kids play at Kitsch + Sync.",
       "description_es": "Una segunda oportunidad este mes para un rato para ti: una clase de Pure Barre Novato mientras los niños juegan en Kitsch + Sync.",
       "registration": "Required in advance through Pure Barre's booking page",
-      "notes": "Register in advance.",
-      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day. Same pricing and registration as the Jan 15 session (promo code not published). End time not given.",
+      "notes": "Register in advance. Use promo code PopUp when booking: it brings the class from $50 to $20.",
+      "internal_notes": "Source: Kitsch + Sync's January event list, emailed to Alexandra and pasted in chat 2026-12-30; added on her go the same day. Same pricing and registration as the Jan 15 session (code PopUp published 2026-12-30 on Alexandra's OK). End time not given.",
       "id": 2436
     }
   ]
