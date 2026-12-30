@@ -1,6 +1,6 @@
 # Holiday weekend #5 carousel (Fri Jan 1 - Sun Jan 3, New Year's weekend), drafted 2026-12-29 on the desktop
 
-SCHEDULED Thu Dec 31, 4:00 PM PT (Metricool 495113922, was 492923841; slide 2 and caption updated 2026-12-30), approved by Alexandra 2026-12-29. Recheck the sunrise hike (2241) before 4 PM that day.
+SCHEDULED Thu Dec 31, 4:00 PM PT (Metricool 495119668, was 492923841; slide 2, caption and New Year decorations on slides 2-4 updated 2026-12-30), approved by Alexandra 2026-12-29. Recheck the sunrise hike (2241) before 4 PM that day.
 Rebuild: `python build_holiday_weekend.py`, then `python render_slides.py`. Builder copied from holiday weekend #4; the cover has fireworks instead of the tree. app_home.png taken for 2027-01-03 (Dec 31 showed holiday alerts).
 4 slides: cover, Fri + Sat (1 + 9), Sun (5), end slide; 14 different happenings (Elf Hunt removed and the light show kept on Sunday only, Alexandra 2026-12-29).
 
