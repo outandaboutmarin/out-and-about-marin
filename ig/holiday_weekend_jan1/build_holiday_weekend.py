@@ -34,6 +34,22 @@ def garland(width,dark):
         c=cols[i%len(cols)]
         bulbs+=f'<g transform="translate({x:.0f},{y+6:.0f}) rotate({(i%3-1)*12})"><rect x="-8" y="-9" width="16" height="13" rx="3" fill="#8892A8"/><ellipse cx="0" cy="19" rx="14.5" ry="21" fill="{c}"/></g>'
     return f'<svg class="garland" width="{width}" height="140" viewBox="0 0 {width} 140">{path}{bulbs}</svg>'
+def confetti(width,height=120,seed=7,cols=None,dark=False):
+    # New Year's confetti and curly streamers along the top (replaces the holiday lights, 2026-12-30)
+    import random
+    r=random.Random(seed); cols=cols or [GOLD,NAVY,"#7383AD","#B8C0D2",GOLD]
+    g=""
+    for i in range(46):
+        x=r.uniform(10,width-10); y=r.uniform(8,height-12); c=r.choice(cols); a=r.uniform(0,180)
+        k=r.random()
+        if k<.5: g+=f'<rect x="{x:.0f}" y="{y:.0f}" width="{r.uniform(9,15):.0f}" height="{r.uniform(5,8):.0f}" rx="1.5" fill="{c}" transform="rotate({a:.0f} {x:.0f} {y:.0f})"/>'
+        elif k<.8: g+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(3.5,6):.1f}" fill="{c}"/>'
+        else: g+=f'<path d="M{x-9:.0f} {y:.0f} l4.5 -7 l4.5 7 l4.5 -7 l4.5 7" stroke="{c}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate({a:.0f} {x:.0f} {y:.0f})"/>'
+    for x0,c in [(width*.16,GOLD),(width*.47,"#7383AD"),(width*.80,GOLD)]:
+        g+=f'<path d="M{x0:.0f} -5 c 30 18 -28 34 2 52 c 30 18 -28 34 2 52" stroke="{c}" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>'
+    return f'<svg class="garland" width="{width}" height="{height+10}" viewBox="0 0 {width} {height+10}">{g}</svg>'
+def sparkle(x,y,s,c):
+    return f'<path transform="translate({x},{y}) scale({s})" d="M0 -20 C2 -6 6 -2 20 0 C6 2 2 6 0 20 C-2 6 -6 2 -20 0 C-6 -2 -2 -6 0 -20 Z" fill="{c}"/>'
 def tree(x,y,s,c,o,sw=3):
     return f'<g transform="translate({x},{y}) scale({s})" fill="none" stroke="{c}" stroke-width="{sw/s:.2f}" stroke-linejoin="round" opacity="{o}"><path d="M0 -120 L45 -60 L22 -60 L60 -10 L30 -10 L70 40 L-70 40 L-30 -10 L-60 -10 L-22 -60 L-45 -60 Z"/><line x1="0" y1="40" x2="0" y2="62"/><path d="M0 -138 l5 11 12 1 -9 8 3 12 -11 -7 -11 7 3 -12 -9 -8 12 -1z" fill="url(#silver)" stroke="#FFFFFF" stroke-width="{0.8/s:.2f}"/><g stroke="#FFFFFF" stroke-linecap="round" stroke-width="{1.4/s:.2f}" opacity=".9"><line x1="18" y1="-146" x2="18" y2="-134"/><line x1="12" y1="-140" x2="24" y2="-140"/><line x1="-20" y1="-150" x2="-20" y2="-142"/><line x1="-24" y1="-146" x2="-16" y2="-146"/><line x1="-16" y1="-118" x2="-16" y2="-112"/><line x1="-19" y1="-115" x2="-13" y2="-115"/><line x1="22" y1="-120" x2="22" y2="-114"/><line x1="19" y1="-117" x2="25" y2="-117"/></g></g>'
 CSS=f"""
@@ -82,9 +98,9 @@ def dayslide(abbr,num,name,rows,label,page,total,cont="",rh=None,fs=None):
     rh=rh or rh_auto; fs=fs or fs_auto
     head=lambda x:f'<tr class="dh"><td colspan="3">{html.escape(x)}</td></tr>'
     trs="".join(head(r[1]) if r[0]=="HEAD" else f'<tr><td class="t">{html.escape(t)}</td><td class="n">{html.escape(n.split("|")[0])}<span class="what">{html.escape(n.split("|")[1]) if "|" in n else ""}</span></td><td class="w">{html.escape(w)}</td></tr>' for r in rows for t,n,w in [r])
-    bow=f'<svg class="bow" width="96" height="76" viewBox="0 0 58 46"><path d="M29 20 C14 2 2 6 6 18 C9 27 22 24 29 20 Z M29 20 C44 2 56 6 52 18 C49 27 36 24 29 20 Z" fill="{RED}"/><path d="M27 21 L18 44 M31 21 L40 44" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="20" r="6" fill="#8E2F2C"/></svg>'
-    deco=f'<svg style="position:absolute;right:40px;top:210px" width="160" height="200">{flake(110,60,34,"#C7CEDD",1,3)}{flake(40,150,20,"#C7CEDD",1,2.5)}</svg>'
-    return f'''<div class="slide light" style="--rh:{rh}px;--fs:{fs}px;padding:118px 70px 0">{garland(1080,False)}{deco}
+    bow=f'<svg class="bow" width="96" height="76" viewBox="0 0 96 76">{sparkle(56,36,1.5,GOLD)}{sparkle(24,14,.6,"#7383AD")}{sparkle(86,66,.5,GOLD)}</svg>'
+    deco=f'<svg style="position:absolute;right:30px;top:190px" width="190" height="210">{burst(112,66,58,GOLD,12,3.5)}{burst(40,160,30,"#7383AD",10,3)}{sparkle(170,150,.55,GOLD)}</svg>'
+    return f'''<div class="slide light" style="--rh:{rh}px;--fs:{fs}px;padding:118px 70px 0">{confetti(1080)}{deco}
 <div style="display:flex;justify-content:space-between;align-items:center"><div class="brand">Out <small>AND</small> About Marin</div><div class="kicker" style="font-size:25px">Holiday weekend</div></div>
 <div class="dayhead"><div class="badge">{bow}<b>{abbr}</b><span>{num}</span></div><div><div class="meta">JAN {num} · {label}</div><div class="dayname">{name}{cont}</div></div></div>
 <table>{trs}</table>
@@ -110,7 +126,8 @@ cover=f'''<div class="slide dark cover" style="padding:90px 76px">
 <div class="kicker" style="margin-top:44px;opacity:.85">Fri 1 to Sun 3 January</div></div>
 <div class="page">1 / {T}</div></div>'''
 brand2='<span>Out <small>AND</small> About Marin</span>'
-end=f'''<div class="slide dark" style="text-align:left">
+endfx=f'<svg style="position:absolute;inset:0" width="1080" height="1350">{burst(905,150,95,GOLD,14,5)}{burst(1010,330,45,"#7383AD",10,4)}{burst(720,250,40,"#D9DEE7",10,3.5)}{sparkle(770,60,.8,GOLD)}{sparkle(600,250,.55,"#D9DEE7")}{sparkle(560,1150,.7,GOLD)}{sparkle(470,1190,.45,"#D9DEE7")}{burst(150,1150,40,"#7383AD",10,3.5)}{sparkle(250,1110,.5,GOLD)}</svg>'
+end=f'''<div class="slide dark" style="text-align:left">{endfx}
 <div style="position:absolute;right:-10px;top:300px;width:430px;height:950px;transform:rotate(8deg);border:14px solid #05080F;border-radius:62px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 3px #3A4A72;background:#fff"><img src="app_home.png" style="width:100%;display:block"></div>
 <div style="position:absolute;left:76px;top:80px;display:flex;align-items:center;gap:26px"><img src="logo_white.png" style="width:96px"><div class="brand" style="font-size:58px">{brand2}</div></div>
 <div style="position:absolute;left:76px;top:300px;width:540px">
