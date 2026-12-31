@@ -638,49 +638,40 @@
         "es": "Libros usados para niños y adolescentes, 0–16 · Larkspur"
       },
       "feature": {
-        "until": "2027-01-11",
+        "until": "2027-01-16",
         "first": true,
         "tile_name": {
-          "en": "The Artist's Way · Mill Valley",
-          "es": "The Artist's Way · Mill Valley"
+          "en": "New year, new books",
+          "es": "Año nuevo, libros nuevos"
         },
         "tile_meta": {
           "en": "The Phoenix",
           "es": "The Phoenix"
         },
         "tile_after": {
-          "en": "Jan 12",
-          "es": "12 ene"
+          "en": "Larkspur + Mill Valley",
+          "es": "Larkspur + Mill Valley"
         },
-        "image": "assets/ads/phoenix_artists_way.jpg",
+        "image": "assets/ads/phoenix_new_year_2027.jpg",
         "image_alt": {
-          "en": "Missing your creative spark? The Artist's Way, Winter 2027, Mill Valley, CA",
-          "es": "¿Te falta la chispa creativa? The Artist's Way, invierno 2027, Mill Valley, CA"
+          "en": "New year, new books: buy 5, get the 6th free through Sunday, January 3, at The Phoenix in Larkspur. Closed January 4 to 10, back January 13. Then The Phoenix Pop Up @ Mystic Mill Valley opens January 14.",
+          "es": "Año nuevo, libros nuevos: compra 5 y llévate el sexto gratis hasta el domingo 3 de enero en The Phoenix en Larkspur. Cerrado del 4 al 10 de enero, vuelve el 13 de enero. Luego abre The Phoenix Pop Up @ Mystic Mill Valley el 14 de enero."
         },
         "label": {
-          "en": "Featured event",
-          "es": "Evento destacado"
+          "en": "Featured news",
+          "es": "Noticias destacadas"
         },
         "title": {
-          "en": "The Artist's Way Group",
-          "es": "Grupo The Artist's Way"
+          "en": "New year, new books",
+          "es": "Año nuevo, libros nuevos"
         },
         "meta": {
-          "en": "Mill Valley · Starts Jan 12",
-          "es": "Mill Valley · Empieza el 12 de enero"
-        },
-        "meta_strong": {
-          "en": "Only 7 spots",
-          "es": "Solo 7 lugares"
+          "en": "Buy 5, get the 6th free · through Sun, Jan 3",
+          "es": "Compra 5 y llévate el sexto gratis · hasta el dom. 3 de enero"
         },
         "text": {
-          "en": "Missing your creative spark? Join a small group working through Julia Cameron's The Artist's Way together, every other Tuesday from 6:30 to 8 pm at The Phoenix Pop Up @ Mystic Mill Valley, 31 Sunnyside Ave. Six sessions, Jan 12 – Mar 23. $225 for the series, or $265 with a book + journal. Early-bird pricing ($195 / $235) through Dec 31.",
-          "es": "¿Te falta la chispa creativa? Únete a un grupo pequeño que trabaja junto el libro The Artist's Way de Julia Cameron, un martes sí y otro no de 6:30 a 8 pm en The Phoenix Pop Up @ Mystic Mill Valley, 31 Sunnyside Ave. Seis sesiones, del 12 de enero al 23 de marzo. $225 por la serie, o $265 con libro y cuaderno. Precio anticipado ($195 / $235) hasta el 31 de diciembre."
-        },
-        "url": "https://www.phoenixusedbookshop.com/workshops",
-        "url_label": {
-          "en": "Sign up",
-          "es": "Inscríbete"
+          "en": "Buy 5 books, get the 6th free, now through Sunday, January 3, at The Phoenix in Larkspur (501 Magnolia Ave). The discount comes off automatically at the register, so mix and match any books. The Larkspur shop then closes Monday, January 4 through Sunday, January 10 while they get the new Mill Valley location ready, and reopens Wednesday, January 13. The Phoenix Pop Up @ Mystic Mill Valley (31 Sunnyside Ave) opens Thursday, January 14, with a grand opening on Saturday, January 16.",
+          "es": "Compra 5 libros y llévate el sexto gratis, desde ahora hasta el domingo 3 de enero, en The Phoenix en Larkspur (501 Magnolia Ave). El descuento se aplica automáticamente en la caja, así que puedes combinar los libros que quieras. Luego la tienda de Larkspur cierra del lunes 4 al domingo 10 de enero mientras preparan la nueva tienda en Mill Valley, y vuelve a abrir el miércoles 13 de enero. The Phoenix Pop Up @ Mystic Mill Valley (31 Sunnyside Ave) abre el jueves 14 de enero, con su gran inauguración el sábado 16 de enero."
         }
       },
       "venue": "The Phoenix Used Bookshop",
@@ -691,7 +682,26 @@
         "es": "Horario de la tienda"
       },
       "hours": [
-        {"days": {"en": "January 4 – 10", "es": "4 – 10 de enero"}, "time": {"en": "Closed", "es": "Cerrado"}},
+        {
+          "days": {
+            "en": "January 4 – 10",
+            "es": "4 – 10 de enero"
+          },
+          "time": {
+            "en": "Closed",
+            "es": "Cerrado"
+          }
+        },
+        {
+          "days": {
+            "en": "Wednesday, January 13",
+            "es": "Miércoles 13 de enero"
+          },
+          "time": {
+            "en": "Reopens",
+            "es": "Vuelve a abrir"
+          }
+        },
         {
           "days": {
             "en": "Wednesday – Saturday",
@@ -765,15 +775,20 @@
       "website": "https://www.phoenixusedbookshop.com/",
       "website_label": "website",
       "instagram": "phoenixusedbookshop",
-      "internal_notes": "Live 2026-11-28 at Alexandra's go ('launch everything for the Phoenix and Metta, now live'). Featured Partner; no end date. Built from mockup v9 (round-3 feedback 2026-11-25, OAA Sponsorship and Partners/The Phoenix Bookshop). Until feature.until (2027-01-11) the tile leads the strip as 'The Artist's Way · Mill Valley' and the card opens on their Artist's Way graphic + Featured event; after that it falls back to the store card (wordmark logo, 'Used books for kids · Larkspur'). Tile: 5px orange-gold border #D98E04, no glow. Partner listings 2124, 2125, 2127. Sweep source #20. 2026-11-28: layout set to match mockup v9 exactly (Alexandra: mockups must look exactly like what goes live): Featured event, About, Store hours (two-column table), Where, Contact, Details pills. 2026-12-29 (sponsor review; Alexandra: 'Yes, make them'): row 'January 4-10: Closed' added to the hours table (this table layout does not show hours_note). Remove the row after Jan 10.",
+      "internal_notes": "Live 2026-11-28 at Alexandra's go ('launch everything for the Phoenix and Metta, now live'). Featured Partner; no end date. Built from mockup v9 (round-3 feedback 2026-11-25, OAA Sponsorship and Partners/The Phoenix Bookshop). Until feature.until (2027-01-11) the tile leads the strip as 'The Artist's Way · Mill Valley' and the card opens on their Artist's Way graphic + Featured event; after that it falls back to the store card (wordmark logo, 'Used books for kids · Larkspur'). Tile: 5px orange-gold border #D98E04, no glow. Partner listings 2124, 2125, 2127. Sweep source #20. 2026-11-28: layout set to match mockup v9 exactly (Alexandra: mockups must look exactly like what goes live): Featured event, About, Store hours (two-column table), Where, Contact, Details pills. 2026-12-29 (sponsor review; Alexandra: 'Yes, make them'): row 'January 4-10: Closed' added to the hours table (this table layout does not show hours_note). Remove the row after Jan 10. | 2026-12-31 (Alexandra: 'Yes, put it live', from The Phoenix's New Year email + square graphic): feature swapped to 'New year, new books' (sale through Jan 3, closed Jan 4-10, reopens Jan 13, Mystic pop-up opens Jan 14, grand opening Jan 16) until 2027-01-16; graphic padded to 3:2 so it is not cropped (phoenix_new_year_2027.jpg). The Artist's Way kept as an 'Also coming up' offers box: REMOVE it after Jan 12 (its first session). Remove the 'January 4-10 Closed' and 'Reopens Jan 13' hours rows after Jan 13. Mystic pop-up added under Where.",
       "hours_style": "table",
       "locations": [
         {
           "name": "The Phoenix Used Bookshop",
           "address": "501 Magnolia Ave, Larkspur, CA 94939"
+        },
+        {
+          "name": "The Phoenix Pop Up @ Mystic Mill Valley (opens Jan 14)",
+          "address": "31 Sunnyside Ave, Mill Valley, CA 94941"
         }
       ],
       "order": [
+        "offers",
         "about",
         "hours",
         "where",
@@ -781,7 +796,28 @@
         "tags"
       ],
       "tag_style": "pill",
-      "tile_tint": "0%"
+      "tile_tint": "0%",
+      "offers_label": {
+        "en": "Also coming up",
+        "es": "También próximamente"
+      },
+      "offers": [
+        {
+          "title": {
+            "en": "The Artist's Way Group · starts Tue, Jan 12 · Only 7 spots",
+            "es": "Grupo The Artist's Way · empieza el mar. 12 de enero · Solo 7 lugares"
+          },
+          "sub": {
+            "en": "Missing your creative spark? Join a small group working through Julia Cameron's The Artist's Way, every other Tuesday from 6:30 to 8 pm at The Phoenix Pop Up @ Mystic Mill Valley. Six sessions, Jan 12 – Mar 23. $225 for the series, or $265 with a book + journal.",
+            "es": "¿Te falta la chispa creativa? Únete a un grupo pequeño que trabaja el libro The Artist's Way de Julia Cameron, un martes sí y otro no de 6:30 a 8 pm en The Phoenix Pop Up @ Mystic Mill Valley. Seis sesiones, del 12 de enero al 23 de marzo. $225 por la serie, o $265 con libro y cuaderno."
+          },
+          "url": "https://www.phoenixusedbookshop.com/workshops",
+          "url_label": {
+            "en": "Sign up →",
+            "es": "Inscríbete →"
+          }
+        }
+      ]
     }
   ]
 }
