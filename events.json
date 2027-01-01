@@ -365,11 +365,11 @@
       "description": "Spanish music, movement, and stories for very young children and their caregivers.",
       "registration": "Not required",
       "website": "https://marinlibrary.org",
-      "notes": "skip: 2026-12-21 | skip: 2026-12-28 | skip: 2027-01-04 | ALERT[2027-01-11]: No session listed for Monday, January 11. | skip: 2027-01-18",
+      "notes": "skip: 2026-12-21 | skip: 2026-12-28 | skip: 2027-01-04 | ALERT[2027-01-11]: No session listed for Monday, January 11. | skip: 2027-01-18 | ALERT[2027-01-25]: No session listed for Monday, January 25. | ALERT[2027-02-01]: No session listed for Monday, February 1.",
       "location_group": "West Marin",
       "event_name_es": "¡Canta Conmigo!",
       "description_es": "Canciones en español, movimiento y juego para niños de 0 a 3 años y sus cuidadores en Point Reyes. ¡Ven a cantar con nosotros!",
-      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: skip: 2027-01-04 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing. Closed January 18."
+      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-21, 2026-12-28: no listing on the library's own calendar (holiday break). 2026-12-15 (Dec 8 sweep Record Fixes, Alexandra \"Apply all 10\"): notes added: skip: 2027-01-04 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing. Closed January 18. 2026-12-31 (Dec 31 sweep, Alexandra approved in chat): not on the library's calendar yet; notices added."
     },
     {
       "id": 14,
@@ -3620,8 +3620,8 @@
       "event_name_es": "Час сказок / Cuentacuentos en Ruso",
       "description_es": "Cuentacuentos semanal en ruso para niños pequeños — canciones, cuentos y rimas.",
       "id": 717,
-      "internal_notes": "Confirmed weekly on Saturdays throughout the sweep window. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: five Saturdays marked cancelled in the MCFL feed. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-26, 2027-01-02: no listing on the library's own calendar (holiday break). 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing.",
-      "notes": "ALERT[2026-11-14]: Cancelled Saturday, November 14: the library has cancelled this session. | ALERT[2026-11-21]: Cancelled Saturday, November 21: the library has cancelled this session. | ALERT[2026-11-28]: Cancelled Saturday, November 28: the library has cancelled this session. | ALERT[2026-12-05]: Cancelled Saturday, December 5: the library has cancelled this session. | ALERT[2026-12-12]: Cancelled Saturday, December 12: the library has cancelled this session. | ALERT[2026-12-19]: Cancelled Saturday, December 19: the library has cancelled this session. | skip: 2026-12-26 | skip: 2027-01-02 | ALERT[2027-01-09]: No session listed for Saturday, January 9. | ALERT[2027-01-16]: No session listed for Saturday, January 16."
+      "internal_notes": "Confirmed weekly on Saturdays throughout the sweep window. 2026-10-29 sweep (daily_sweep_2026-10-29_review.xlsx), Alexandra approved: five Saturdays marked cancelled in the MCFL feed. 2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): skip 2026-12-26, 2027-01-02: no listing on the library's own calendar (holiday break). 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing. 2026-12-31 (Dec 31 sweep, Alexandra approved in chat): not on the library's calendar yet; notices added.",
+      "notes": "ALERT[2026-11-14]: Cancelled Saturday, November 14: the library has cancelled this session. | ALERT[2026-11-21]: Cancelled Saturday, November 21: the library has cancelled this session. | ALERT[2026-11-28]: Cancelled Saturday, November 28: the library has cancelled this session. | ALERT[2026-12-05]: Cancelled Saturday, December 5: the library has cancelled this session. | ALERT[2026-12-12]: Cancelled Saturday, December 12: the library has cancelled this session. | ALERT[2026-12-19]: Cancelled Saturday, December 19: the library has cancelled this session. | skip: 2026-12-26 | skip: 2027-01-02 | ALERT[2027-01-09]: No session listed for Saturday, January 9. | ALERT[2027-01-16]: No session listed for Saturday, January 16. | ALERT[2027-01-23]: No session listed for Saturday, January 23. | ALERT[2027-01-30]: No session listed for Saturday, January 30."
     },
     {
       "season_start": "06/26",
@@ -4270,11 +4270,11 @@
       "description": "Weekly chess club for kids at the South Novato Library. 1-2 PM.",
       "registration": "Not required",
       "website": "https://marinlibrary.bibliocommons.com/v2/events",
-      "notes": "Confirmed weekly across five occurrences (Sep 3, 10, 17, 24 and Oct 1). | ALERT[2026-11-26]: Cancelled Thursday, November 26: the library has cancelled this session. | ALERT[2026-12-31]: No session listed for Thursday, December 31. | ALERT[2027-01-07]: No session listed for Thursday, January 7. | ALERT[2027-01-14]: No session listed for Thursday, January 14.",
+      "notes": "Confirmed weekly across five occurrences (Sep 3, 10, 17, 24 and Oct 1). | ALERT[2026-11-26]: Cancelled Thursday, November 26: the library has cancelled this session. | ALERT[2026-12-31]: No session listed for Thursday, December 31. | ALERT[2027-01-07]: No session listed for Thursday, January 7. | ALERT[2027-01-14]: No session listed for Thursday, January 14. | ALERT[2027-01-21]: No session listed for Thursday, January 21. | ALERT[2027-01-28]: No session listed for Thursday, January 28.",
       "location_group": "Novato",
       "event_name_es": "Club de Ajedrez para Niños",
       "description_es": "Club semanal de ajedrez para niños en la Biblioteca de South Novato. 1-2 p.m.",
-      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-26 (the library has cancelled this session). 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing."
+      "internal_notes": "2026-11-19 (Nov 19 sweep, Alexandra 'follow your recommendation'): ALERTs 2026-11-26 (the library has cancelled this session). 2026-12-24 (Dec 24 sweep, Alexandra approved): Still not posted a week after last sweep. You agreed to add notices for anything still missing. 2026-12-31 (Dec 31 sweep, Alexandra approved in chat): not on the library's calendar yet; notices added."
     },
     {
       "id": 876,
