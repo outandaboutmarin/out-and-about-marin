@@ -6,4 +6,6 @@ commits.** See "Phone inbox" in CLAUDE.md. Skip any entry the target file alread
 
 ## Pending
 
+- **Logo with the name, added 2027-01-01 (phone):** copy `brand/oaa_logo_name_navy.png` (for light backgrounds) and `brand/oaa_logo_name_white.png` (for dark backgrounds) from the repo into `Dropbox\01. Out AND About Files\OAA marketing\QR code, logo, etc\`. Both are transparent PNGs, 1201 x 380, Marin shape + "Out AND About Marin" in Playfair Display Bold (the app's heading font). Add a line to CLAUDE.md's "Where the non-repo files live" logo paragraph.
+
 (none)
