@@ -10167,7 +10167,7 @@
     },
     {
       "season_start": "01/05",
-      "season_end": "01/31",
+      "season_end": "04/06",
       "status": "Seasonal - Inactive",
       "notes": "",
       "cadence": "Seasonal",
@@ -10193,11 +10193,11 @@
       "registration": "Not required",
       "website": "https://millvalleylibrary.libcal.com/calendar",
       "id": 1941,
-      "internal_notes": "Added 2026-11-04 (sweep question 17): January continuation of id 1416, whose season cannot cross New Year (rule 16). Extend the end date when the library posts February."
+      "internal_notes": "Added 2026-11-04 (sweep question 17): January continuation of id 1416, whose season cannot cross New Year (rule 16). Extend the end date when the library posts February. 2027-01-01 (Alexandra approved): season end 01/31 -> 04/06; LibCal lists the 11:15 session every week through then. Extend again when the library posts more."
     },
     {
       "season_start": "01/06",
-      "season_end": "01/31",
+      "season_end": "04/07",
       "status": "Seasonal - Inactive",
       "notes": "",
       "cadence": "Seasonal",
@@ -10223,7 +10223,7 @@
       "registration": "Not required",
       "website": "https://millvalleylibrary.libcal.com/calendar",
       "id": 1942,
-      "internal_notes": "Added 2026-11-04 (sweep question 17): January continuation of id 1417, whose season cannot cross New Year (rule 16). Extend the end date when the library posts February."
+      "internal_notes": "Added 2026-11-04 (sweep question 17): January continuation of id 1417, whose season cannot cross New Year (rule 16). Extend the end date when the library posts February. 2027-01-01 (Alexandra approved): season end 01/31 -> 04/07; LibCal lists the 11:15 session every week through then. Extend again when the library posts more."
     },
     {
       "id": 1954,
@@ -13113,7 +13113,7 @@
       "location_group": "Mill Valley",
       "type": "Grown-Ups Only!",
       "ages": "Adults",
-      "cost": "$225 series ($195 by Dec 31)",
+      "cost": "$225 series",
       "active_sedentary": "Sedentary",
       "cadence": "One-off",
       "event_date": "2027-01-12",
@@ -13125,8 +13125,8 @@
       "description_es": "Seis noches de martes con un grupo pequeño para recuperar tu chispa creativa, trabajando con el libro clásico de Julia Cameron, The Artist's Way.",
       "registration": "Required: sign up on The Phoenix's website (7 spots)",
       "website": "https://www.phoenixusedbookshop.com/workshops",
-      "notes": "Session 1 of 6: January 12 and 26, February 9 and 23, March 9 and 23. Just 7 spots. A premium ticket adds a hardcover copy of the book and a journal: $265, or $235 by December 31.",
-      "internal_notes": "Added 2026-12-15 from the Dec 15 sweep workbook (source #20), approved by Alexandra. SPONSOR, NEW on The Phoenix's events and workshops pages. One listing for the series start, like 2256. Their Featured card already promotes it; this adds it to the calendar. Two pages say 6:30-8:00 PM; the calendar entry says it ends at 7:30 PM. Needs your go-ahead before it goes live.",
+      "notes": "Session 1 of 6: January 12 and 26, February 9 and 23, March 9 and 23. Just 7 spots. A premium ticket adds a hardcover copy of the book and a journal: $265.",
+      "internal_notes": "Added 2026-12-15 from the Dec 15 sweep workbook (source #20), approved by Alexandra. SPONSOR, NEW on The Phoenix's events and workshops pages. One listing for the series start, like 2256. Their Featured card already promotes it; this adds it to the calendar. Two pages say 6:30-8:00 PM; the calendar entry says it ends at 7:30 PM. Needs your go-ahead before it goes live. 2027-01-01 (Alexandra approved): early-bird price removed; it ended December 31.",
       "logo": "assets/ads/phoenix_logo.png",
       "season_start": "",
       "season_end": ""

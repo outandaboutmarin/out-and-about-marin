@@ -1569,4 +1569,5 @@ publishing** — there is no staging.
 - **Sources not fully read:** Enjoy Mill Valley (#9, human check) and the Learning Bus January schedule (#42, not posted).
 - **Lark times:** its ticket calendar (`larktheater.net/agile/calendar/wp-lark-agiletix-global.min.html`) and its film page disagreed for Feb 7, 14 and 20; the ticket calendar was used. The dog film festival (2481) has no price yet.
 - **Phone sync, Dec 31:** The Phoenix entry applied to open item 21 and the inbox emptied. **Full sync, Jan 1:** the phone had nothing waiting and no branch held unmerged work.
-- **Overnight, Jan 1:** the daily update removed 14 ended events and switched 1416 and 1417 to Seasonal - Inactive, because their placeholder season ended Dec 31. LibCal lists both 11:15 sessions through Jan 27, so they should come back (58zj).
+- **Overnight, Jan 1:** the daily update removed 14 ended events and switched 1416 and 1417 to Seasonal - Inactive, because their placeholder season ended Dec 31. That is normal: 1941 and 1942 are their January continuations, so never reactivate 1416/1417 alongside them.
+- **Jan 1, approved by Alexandra:** 1941 and 1942 extended to Apr 6 and Apr 7 (the last dates on LibCal); The Artist's Way (2315) early-bird price removed.
