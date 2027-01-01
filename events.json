@@ -16407,7 +16407,7 @@
       "internal_notes": "Added 2026-12-30 (Alexandra: 'Yes'), after a marin_buzz screenshot. Confirmed on the State Parks events feed (CSP_Events ArcGIS layer, 'Angel Island 2027 First Day Hike', status Approved): Jan 1 10:45 AM-12:45 PM, 3 miles, ages 7 and up, free, no registration, 10 AM Tiburon ferry, 3:20 PM return. Mt Tam and Olompali First Day hikes are listed as Cancelled there."
     },
     {
-      "status": "Active",
+      "status": "Inactive",
       "featured": false,
       "cadence": "One-off",
       "season_start": "",
@@ -16423,7 +16423,7 @@
       "description": "Start the year with a ranger-led hike through the history of Olompali State Historic Park. About 3 miles.",
       "description_es": "Empieza el año con una caminata guiada por un guardaparques por la historia del Olompali State Historic Park. Unas 3 millas.",
       "notes": "No registration needed. Under 18 with an adult. Parking is $8 per vehicle.",
-      "internal_notes": "Added 2026-12-31 from the Dec 31 sweep workbook (source #1), approved by Alexandra.",
+      "internal_notes": "Added 2026-12-31 from the Dec 31 sweep workbook (source #1), approved by Alexandra. RETIRED 2027-01-01: State Parks' events feed shows it Cancelled (changed Dec 30, before it was added).",
       "organization": "California State Parks",
       "venue": "Olompali State Historic Park",
       "type": "Community Event",
