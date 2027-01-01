@@ -1562,3 +1562,11 @@ publishing** — there is no staging.
 ## 2026-12-29 (desktop): sponsor invoicing
 
 - Invoicing tracker set up; see the sponsor folder in Dropbox. Next steps are in `open_items.md` item 22. Nothing private is recorded here (privacy rule in CLAUDE.md).
+
+## 2026-12-31 to 2027-01-01 (desktop)
+
+- **Marin sweep Dec 31 - Feb 1** processed (commits e23b3d5, 9fe27cb): 44 events (2438-2481) and all 30 record fixes. Skipped by Alexandra: Senior Stroll ("our demographic is young families"), JCC yoga Jan 24 and 29, Larkspur D&D (ages 12-18). Waiting: Swel Club "Pep" Talk address, San Rafael Lunar New Year hunt 2027.
+- **Sources not fully read:** Enjoy Mill Valley (#9, human check) and the Learning Bus January schedule (#42, not posted).
+- **Lark times:** its ticket calendar (`larktheater.net/agile/calendar/wp-lark-agiletix-global.min.html`) and its film page disagreed for Feb 7, 14 and 20; the ticket calendar was used. The dog film festival (2481) has no price yet.
+- **Phone sync, Dec 31:** The Phoenix entry applied to open item 21 and the inbox emptied. **Full sync, Jan 1:** the phone had nothing waiting and no branch held unmerged work.
+- **Overnight, Jan 1:** the daily update removed 14 ended events and switched 1416 and 1417 to Seasonal - Inactive, because their placeholder season ended Dec 31. LibCal lists both 11:15 sessions through Jan 27, so they should come back (58zj).
