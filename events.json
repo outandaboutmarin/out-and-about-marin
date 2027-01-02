@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "events": [
     {
       "id": 1,
@@ -17769,6 +17769,37 @@
       "website": "https://larktheater.net/showtimes/",
       "location_group": "Larkspur/Greenbrae/Kentfield",
       "id": 2481
+    },
+    {
+      "id": 2482,
+      "organization": "San Rafael Public Library",
+      "venue": "San Rafael Public Library - Pickleweed",
+      "event_name": "Pickleweed Library Reopens!",
+      "type": "Library",
+      "day": "Tuesday",
+      "time": "11:00 AM",
+      "time_of_day": "Morning",
+      "town": "San Rafael",
+      "address": "50 Canal Street, San Rafael, CA 94901",
+      "ages": "All ages",
+      "cost": "Free",
+      "indoor_outdoor": "Indoor",
+      "active_sedentary": "Sedentary",
+      "cadence": "One-off",
+      "season_start": "",
+      "season_end": "",
+      "event_date": "2027-01-05",
+      "expires": "2027-01-05",
+      "status": "Active",
+      "featured": false,
+      "description": "After a long renovation, the Pickleweed Library in the Canal opens its doors again. Come see the fully remodeled branch, including a brand-new Children's Room with new furniture, a cozy space for families to read and play together, and a colorful mural created by Canal youth with Youth in Arts. New hours: Tuesday and Wednesday 11 AM-7 PM, Thursday to Saturday 10 AM-5 PM.",
+      "registration": "Not required",
+      "website": "https://sanrafael.gov/san-rafael-pickleweed-library-set-to-reopen-january-2027/",
+      "notes": "A bigger grand reopening celebration is being planned for later.",
+      "location_group": "San Rafael",
+      "event_name_es": "¡Reabre la Biblioteca Pickleweed!",
+      "description_es": "Después de una larga renovación, la Biblioteca Pickleweed en el Canal vuelve a abrir sus puertas. Vengan a conocer la sucursal totalmente remodelada, con una nueva sala infantil con muebles nuevos, un espacio acogedor para que las familias lean y jueguen juntas, y un mural lleno de color creado por jóvenes del Canal con Youth in Arts. Nuevo horario: martes y miércoles de 11 AM a 7 PM, de jueves a sábado de 10 AM a 5 PM.",
+      "internal_notes": "Added 2027-01-01 (phone session) from a Marin IJ Instagram post, confirmed on the City of San Rafael's own announcement (Dec 10, 2026): reopens Tue Jan 5, 2027, 11am, 50 Canal St. The city says a grand reopening celebration is being planned, date not yet announced: add it when posted. No Pickleweed storytimes or kids' programs were on the library's event feed (sanrafael.gov wp-json events, category 1712) as of 2027-01-01; id 32 (old Thursday storytime) stays Inactive until one is posted."
     }
   ]
 }
