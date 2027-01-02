@@ -1,26 +1,26 @@
 Out AND About Marin — Scraper Run Report
-Date: 2027-01-01
-Time: 21:42:37
+Date: 2027-01-02
+Time: 16:20:38
 
-Total events in events.json: 554
-Active events: 477
+Total events in events.json: 552
+Active events: 475
 Temp. closed: 0
 
 Events by type:
-  Community Event: 82
+  Community Event: 81
   Farmers Market: 18
   Festival: 5
-  Fitness: 31
+  Fitness: 29
   Grown-Ups Only!: 73
   Kids Programs: 111
-  Library: 164
+  Library: 165
   Music and Movies: 70
 
 Events by town:
-  Angel Island: 9
+  Angel Island: 8
   Belvedere: 1
   Bolinas: 4
-  Calistoga: 30
+  Calistoga: 29
   Corte Madera: 24
   Dolores: 10
   Fairfax: 17
@@ -36,13 +36,13 @@ Events by town:
   Naturita: 2
   Nicasio/San Geronimo: 2
   Norwood: 18
-  Novato: 42
+  Novato: 41
   Point Reyes Station: 5
   Ridgway: 10
   Ross: 5
   San Anselmo: 12
   San Geronimo: 6
-  San Rafael: 88
+  San Rafael: 89
   Sausalito: 26
   St. Helena: 19
   Stinson Beach: 1
@@ -54,6 +54,7 @@ Events by town:
 
 Library pages changed — review recommended:
   🔔 PAGE CHANGED: Belvedere-Tiburon Library
+  🔔 PAGE CHANGED: Mill Valley Public Library
   🔔 PAGE CHANGED: San Rafael Public Library — Downtown
   🔔 PAGE CHANGED: MCFL — Civic Center Library
   🔔 PAGE CHANGED: MCFL — Corte Madera Library
